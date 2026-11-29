@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "intro": "Hugging Face and Google Cloud have announced a new billing integration to streamline access to AI infrastructure. This collaboration simplifies payment management for developers using both platforms.",
+  "must_know": [
+    {
+      "cluster_id": "f2859ae84a8b7ebb",
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "summary": "Hugging Face users can now pay for their Hugging Face Hub subscriptions and services directly through their Google Cloud billing account.",
+      "why_it_matters": "This integration streamlines enterprise procurement by allowing teams to manage AI infrastructure costs through their existing cloud provider.",
+      "topic_ids": [
+        "tools",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/hub-gcp-marketplace"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/aws-marketplace"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/panel-on-hugging-face"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/huggingface-and-amd"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/hub-duckdb"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/hugging-face-endpoints-on-azure"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/fetch-eap-case-study"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/inference-update"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/arxiv"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/spaces_3dmoljs"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/vision-transformers"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/decision-transformers"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/streamlit-spaces"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/pytorch-xla"
+        },
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+        }
+      ]
+    }
+  ],
+  "sections": {},
+  "continuing": []
+}

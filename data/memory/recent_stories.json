@@ -1,52 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-board-appointments",
-      "urls": [
-        "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
-        "https://openai.com/index/update-on-the-openai-foundation",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNam1INzlZQzRkd0NpWWJaZ1NkOVJFMnhKdjdfcjUtSnBiWnlfSENOR3lwUnpYcU16UnJQLTBBVFVMUnctbUs4Z3pRUHN5TkNsb1VJLW5Vc25HbUVidkVuVlY0VWNsV0lHYVdPWXAyMkV3VWpoSXBMQl9WTk1vWEU1RHhPaS0wcldoMndnWEpkQTQ5dGIyOWc?oc=5"
-      ],
-      "title": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC",
-      "first_seen": "2026-11-22",
-      "last_shipped": "2026-11-22",
-      "last_summary": "David Velez and Robin Vince have joined the boards of the OpenAI Foundation and OpenAI Group PBC. The Foundation also announced plans to allocate at least $1 billion toward social impact, health, and AI resilience initiatives.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "google-search-ui-update",
-      "urls": [
-        "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar"
-      ],
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "first_seen": "2026-11-22",
-      "last_shipped": "2026-11-22",
-      "last_summary": "Google has updated its search homepage to provide direct access to AI chat history, removing the traditional search button in the process.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "meta-emissions-revaluation",
-      "urls": [
-        "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers"
-      ],
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "first_seen": "2026-11-22",
-      "last_shipped": "2026-11-22",
-      "last_summary": "Meta is re-evaluating its 2030 net-zero sustainability goals, citing a surge in record emissions driven by the energy demands of its AI data centers.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "pandex-ai-law-compliance",
-      "urls": [
-        "https://www.pandex.io"
-      ],
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "first_seen": "2026-11-22",
-      "last_shipped": "2026-11-22",
-      "last_summary": "Pandex has emerged as a platform focused on implementing European legal standards for AI agents using Model Context Protocol (MCP).",
-      "was_must_know": false
-    },
-    {
       "event_key": "nvidia-executive-sentiment",
       "urls": [
         "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias"
@@ -425,6 +379,31 @@
       "last_shipped": "2026-11-28",
       "last_summary": "Prospero is a new lightweight, native AI coding harness built with ImGui. It emphasizes a bloat-free experience for developers integrating AI into their coding environment.",
       "was_must_know": false
+    },
+    {
+      "event_key": "hugging-face-google-cloud-billing",
+      "urls": [
+        "https://huggingface.co/blog/hub-gcp-marketplace",
+        "https://huggingface.co/blog/aws-marketplace",
+        "https://huggingface.co/blog/panel-on-hugging-face",
+        "https://huggingface.co/blog/huggingface-and-amd",
+        "https://huggingface.co/blog/hub-duckdb",
+        "https://huggingface.co/blog/hugging-face-endpoints-on-azure",
+        "https://huggingface.co/blog/fetch-eap-case-study",
+        "https://huggingface.co/blog/inference-update",
+        "https://huggingface.co/blog/arxiv",
+        "https://huggingface.co/blog/spaces_3dmoljs",
+        "https://huggingface.co/blog/vision-transformers",
+        "https://huggingface.co/blog/decision-transformers",
+        "https://huggingface.co/blog/streamlit-spaces",
+        "https://huggingface.co/blog/pytorch-xla",
+        "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+      ],
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "first_seen": "2026-11-29",
+      "last_shipped": "2026-11-29",
+      "last_summary": "Hugging Face users can now pay for their Hugging Face Hub subscriptions and services directly through their Google Cloud billing account.",
+      "was_must_know": true
     }
   ]
 }
