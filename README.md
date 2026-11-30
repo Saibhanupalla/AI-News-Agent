@@ -71,3 +71,8 @@ repository secrets, never in the repo.
   `uv run python -m pipeline run --date YYYY-MM-DD` (or dispatch the workflow).
 - **Dry run without a key**: `uv run python -m pipeline run --date today --no-llm`
   prints the clusters that survived the gates.
+- **Gemini errors**: the run makes two Gemini calls (annotate, then editorial). Each is
+  retried up to 3 attempts with exponential backoff + jitter on transient errors
+  (429, 500, 502, 503, 504); other 4xx errors fail the run immediately. A retry re-sends
+  the same request, so a day still costs two logical calls. If all attempts fail, the run
+  fails and no edition is committed; rerun the day as above.

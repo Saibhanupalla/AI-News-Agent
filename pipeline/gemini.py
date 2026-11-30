@@ -1,15 +1,63 @@
 """Real Gemini implementation of the LLM seam. Only this module talks to Google."""
 
 import json
+import logging
 import os
+import random
+import time
+from collections.abc import Callable
 from pathlib import Path
+from typing import Any
 
 from pipeline.config import REPO_ROOT
 from pipeline.llm import ClusterAnnotation, EditorialDecision
 from pipeline.models import TOPIC_IDS, TOPIC_LABELS, Cluster
 
+logger = logging.getLogger(__name__)
+
 ANNOTATE_MODEL = "gemini-3.1-flash-lite"
 EDITORIAL_MODEL = "gemini-3.1-flash-lite"
+
+# Gemini answers "503 UNAVAILABLE: model is experiencing high demand" often enough
+# to fail roughly one daily run in eight. Retrying re-sends the same request; the
+# pipeline still makes at most two logical calls per day (annotate + editorial),
+# each with up to MAX_ATTEMPTS tries. Other 4xx (bad schema, auth, missing model)
+# never succeed on retry, so they fail immediately.
+MAX_ATTEMPTS = 3
+BACKOFF_BASE_SECONDS = 5.0
+TRANSIENT_STATUS_CODES = frozenset({429, 500, 502, 503, 504})
+
+
+def is_transient(error: Exception) -> bool:
+    from google.genai import errors
+
+    return isinstance(error, errors.APIError) and error.code in TRANSIENT_STATUS_CODES
+
+
+def call_with_retry(
+    call: Callable[[], Any],
+    *,
+    attempts: int = MAX_ATTEMPTS,
+    sleep: Callable[[float], None] = time.sleep,
+) -> Any:
+    """Run `call`, retrying transient Gemini errors with exponential backoff + jitter."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return call()
+        except Exception as error:
+            if attempt == attempts or not is_transient(error):
+                raise
+            delay = BACKOFF_BASE_SECONDS * 2 ** (attempt - 1)
+            delay += random.uniform(0, BACKOFF_BASE_SECONDS)
+            logger.warning(
+                "Gemini transient error (attempt %d/%d), retrying in %.1fs: %s",
+                attempt,
+                attempts,
+                delay,
+                error,
+            )
+            sleep(delay)
+    raise AssertionError("unreachable")
 
 
 class MissingApiKeyError(RuntimeError):
@@ -78,14 +126,28 @@ Stories:
 class GeminiClient:
     """Implements the LLMClient protocol with two batched structured-output calls."""
 
-    def __init__(self, api_key: str | None = None) -> None:
-        from google import genai
+    def __init__(
+        self,
+        api_key: str | None = None,
+        *,
+        client: Any = None,
+        sleep: Callable[[float], None] = time.sleep,
+    ) -> None:
+        if client is None:
+            from google import genai
 
-        self._client = genai.Client(api_key=api_key or load_api_key(REPO_ROOT / ".env"))
+            client = genai.Client(api_key=api_key or load_api_key(REPO_ROOT / ".env"))
+        self._client = client
+        self._sleep = sleep
+
+    def _generate(self, **kwargs: Any) -> Any:
+        return call_with_retry(
+            lambda: self._client.models.generate_content(**kwargs), sleep=self._sleep
+        )
 
     def annotate_clusters(self, clusters: list[Cluster]) -> list[ClusterAnnotation]:
         payload = json.dumps([_cluster_payload(c) for c in clusters], indent=1)
-        response = self._client.models.generate_content(
+        response = self._generate(
             model=ANNOTATE_MODEL,
             contents=ANNOTATE_PROMPT + payload,
             config={
@@ -109,7 +171,7 @@ class GeminiClient:
             }
             for c in clusters
         ]
-        response = self._client.models.generate_content(
+        response = self._generate(
             model=EDITORIAL_MODEL,
             contents=EDITORIAL_PROMPT + json.dumps(stories, indent=1),
             config={

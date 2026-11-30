@@ -61,6 +61,75 @@ def test_short_title_does_not_swallow_headlines_containing_it() -> None:
     assert titles_match("Universe", "Universe")
 
 
+# Real OpenAI Blog titles from the 2026-11-20 edition's single "story" that cited 81
+# sources: single-link matching chained them through the shared "Introducing GPT-".
+NOV_20_CHAIN = [
+    "Introducing GPT-Live",
+    "Introducing new capabilities to GPT-Rosalind",
+    "Introducing GPT-5.5",
+    "Introducing GPT-Rosalind for life sciences research",
+    "Introducing GPT-5.4 mini and nano",
+    "Introducing GPT-5.4",
+    "Introducing GPT-5.3-Codex-Spark",
+    "Introducing GPT-5.3-Codex",
+    "Introducing the Codex app",
+    "Introducing GPT-5.2-Codex",
+    "Introducing GPT-5.2",
+    "Introducing upgrades to Codex",
+    "Introducing GPT-5 for developers",
+    "Introducing GPT-5",
+    "Introducing OpenAI for Australia",
+    "Introducing OpenAI for Countries",
+]
+
+
+def test_distinct_launches_do_not_chain_into_one_story() -> None:
+    articles = [
+        article(title, f"https://openai.com/index/{i}", source="OpenAI Blog")
+        for i, title in enumerate(NOV_20_CHAIN)
+    ]
+    clusters = cluster_articles(articles)
+    assert max(len(c.articles) for c in clusters) <= 2
+    assert len(clusters) >= len(NOV_20_CHAIN) - 2
+
+
+def test_subset_title_does_not_swallow_longer_headline() -> None:
+    # token_set_ratio scores these 100 / 86; they are different launches.
+    assert not titles_match("Introducing GPT-5.4", "Introducing GPT-5.4 mini and nano")
+    assert not titles_match("Introducing GPT-Live", "Introducing new capabilities to GPT-Rosalind")
+    assert not titles_match("Introducing the Codex app", "Introducing upgrades to Codex")
+
+
+def test_different_version_numbers_are_different_stories() -> None:
+    assert not titles_match("Introducing GPT-5.2", "Introducing GPT-5.4")
+    assert not titles_match("Introducing GPT-5", "Introducing GPT-5.5")
+    assert not titles_match(
+        "Anthropic raises $4B in new round", "Anthropic raises $40B in new round"
+    )
+
+
+def test_years_do_not_block_a_match() -> None:
+    # {18, 2026} vs {18, 9} would fail the number check if years counted.
+    assert titles_match(
+        "Apple sets iPhone 18 launch event date for 2026",
+        "Apple sets iPhone 18 launch event date for September 9",
+    )
+
+
+def test_cluster_requires_match_with_every_member(monkeypatch) -> None:
+    # A~B and B~C but not A~C: single-link put all three together.
+    linked = {frozenset({"A", "B"}), frozenset({"B", "C"})}
+    monkeypatch.setattr(
+        "pipeline.cluster.titles_match", lambda x, y: x == y or frozenset({x, y}) in linked
+    )
+    a = article("A", "https://a.example.com/a")
+    b = article("B", "https://b.example.com/b")
+    c = article("C", "https://c.example.com/c")
+    clusters = cluster_articles([a, b, c])
+    assert sorted(len(cl.articles) for cl in clusters) == [1, 2]
+    assert [x.title for x in clusters[0].articles] == ["A", "B"]
+
+
 def test_tracking_param_urls_collapse() -> None:
     a = article("Cerebra raises $400M", "https://wire.example.com/cerebra?utm_source=rss")
     b = article("Cerebra raises $400M", "https://wire.example.com/cerebra?fbclid=zzz")
