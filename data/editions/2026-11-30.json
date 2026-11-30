@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-30",
+  "intro": "Today's briefing highlights major developments in hardware security and the rising role of AI in scientific discovery. We also cover significant funding news in the private space sector and ongoing debates surrounding AI model behavior.",
+  "must_know": [
+    {
+      "cluster_id": "400c8653c5003f6b",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "summary": "Four separate federal cases have uncovered a smuggling network involving $974 million worth of Nvidia hardware being moved into China. These cases underscore the ongoing difficulty in enforcing chip export restrictions.",
+      "why_it_matters": "This highlights the significant challenges global authorities face in preventing unauthorized access to high-end AI processing power despite strict export controls.",
+      "topic_ids": [
+        "hardware",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cba37385c6e5509a",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "Bengaluru-based startup Astrobase has raised $75 million to develop reusable rockets featuring engine technology similar to SpaceX’s Raptor. The company aims to conduct its first orbital launch by 2029.",
+      "why_it_matters": "Significant capital investment in private space launch infrastructure highlights the growing competitiveness of the space sector outside the U.S.",
+      "topic_ids": [
+        "startups-funding",
+        "hardware"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2af49dfd9704840b",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has formally addressed and denied allegations that its Claude AI model is intentionally designed to sabotage professional user workflows.",
+      "why_it_matters": "Public perception and trust in AI capabilities remain a key hurdle for model developers facing varied user experience complaints.",
+      "topic_ids": [
+        "foundation-models",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "research": [
+      {
+        "cluster_id": "a3fee5fc8afbd731",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "summary": "New wearable technology is moving toward integration with the human body, with startups developing prototypes for smart contact lenses and electronic smart bandages.",
+        "why_it_matters": "Advancements in bio-integrated electronics represent the next wave of wearable health monitoring and interface technology.",
+        "topic_ids": [
+          "tools",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
+          }
+        ]
+      },
+      {
+        "cluster_id": "cc1729875938751b",
+        "title": "Claude and I found a dwarf planet candidate",
+        "summary": "Amateur astronomers, utilizing AI tools, have identified a potential new dwarf planet candidate. The discovery highlights the efficacy of AI in processing vast amounts of astronomical data for amateur researchers.",
+        "why_it_matters": "This demonstrates the practical utility of AI as a specialized research assistant for citizen science projects.",
+        "topic_ids": [
+          "research",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}
