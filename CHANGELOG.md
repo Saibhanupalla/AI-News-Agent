@@ -1,0 +1,104 @@
+# Changelog
+
+All notable changes to this project. Format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/); newest first. Dates are UTC
+commit dates. The daily bot's `Edition: YYYY-MM-DD` commits are summarized per month.
+
+## 2026-11-30
+
+### Fixed
+
+- **Clustering merged unrelated stories** (`b55db7a`). A title joined a cluster if it
+  matched *any one* member, so clusters chained (A~B, B~C, ...) into one "story". On
+  top of that, `token_set_ratio` scores a title whose words are a subset of another's at
+  ~100, and lab-blog boilerplate ("Introducing ...") was enough to link unrelated
+  launches. Worst case: the 2026-11-20 edition published one story citing 81 sources
+  (62 OpenAI Blog posts plus DeepMind, Hugging Face and Hacker News items). A title must
+  now match every distinct title already in the cluster, pass `token_sort_ratio >= 65`
+  as well as `token_set_ratio >= 80`, boilerplate words are ignored, and titles that
+  cite different numbers or versions ("GPT-5.2" vs "GPT-5.4") never match (years are
+  ignored for this check).
+  - Measured on the one real raw dump available (`data/raw/2026-08-24.json`, 2,276
+    articles, local only): before 1,890 clusters, largest 35 articles, 8 clusters with
+    10+ articles; after 2,133 clusters, largest 8, none with 10+.
+  - Measured on the 88 archived editions by re-clustering each published story's own
+    sources: largest story 81 sources before, 4 after; editions with a story citing
+    10+ sources 36 before, 0 after (5+ sources: 51 before, 0 after). Editions store no
+    member titles, so 1,175 titles came from the raw dump, 719 were rebuilt from URL
+    slugs, and 226 opaque Google News links could not be judged and stayed single.
+  - Trade-off: of 50 published stories with 2-4 judgeable sources, 45 now split. Most
+    were wrong merges (e.g. hubs like "AI and compute" or "Frontier Model Forum"), but
+    roughly a third look like genuine same-event coverage (e.g. a full headline vs a
+    terse "gemini 3.5 transcribe" slug), so some days may now show a story twice.
+    Same-outlet templated headlines ("X on Hugging Face Inference Providers") still
+    merge. Freshness is still judged by a cluster's newest member (unchanged).
+- **No retry on Gemini 503** (`b55db7a`). 12 of 101 Daily edition runs failed, every
+  one on `ServerError: 503 UNAVAILABLE` ("model is currently experiencing high
+  demand"): 10 in the annotate call, 2 in the editorial call. Each of the two calls now
+  retries 429/500/502/503/504 up to 3 attempts with exponential backoff (5 s, 10 s) plus
+  jitter. Other 4xx and non-API errors fail immediately. Retries re-send the same
+  request, so a day still makes two logical Gemini calls (at most 6 HTTP attempts).
+
+### Added
+
+- Regression tests for chaining (real titles from the 2026-11-20 mega-story), subset
+  swallowing, version numbers, year handling, and complete-link grouping (`b55db7a`).
+- Gemini retry tests with a fake client and real `google.genai` error classes; no
+  network (`b55db7a`). Suite: 58 tests before, 77 after (2 network/LLM tests deselected
+  by default both times).
+- README note on Gemini retry behaviour (`b55db7a`).
+
+### Measured today
+
+- 88 editions published Aug 24 - Nov 29 2026, 85 by the scheduled run and 3 by manual
+  reruns (Aug 24 first publish, Sep 11 and Sep 18 after 503 failures). 10 days have no
+  edition: Sep 15, Sep 21, Oct 1, Oct 14, Oct 18, Nov 1, Nov 10, Nov 11, Nov 26, Nov 27.
+- 89 of 101 Daily edition runs succeeded (85 of 97 scheduled, 4 of 4 manual). All 12
+  failures were Gemini 503s.
+- Cron is `0 0 * * *` (05:30 IST), but scheduled runs actually started between 06:39
+  and 15:06 IST; most (60 of 97) started 08:00-09:59 IST.
+- Nov 29 run log: 2,627 articles -> 2,140 clusters -> 129 after freshness -> 6 after
+  the quality gate. The committed edition contains 1 story.
+
+## 2026-08 - 2026-11 (bot)
+
+- Daily editions published: Nov 2026 (24 commits), Oct 2026 (28 commits), Sep 2026
+  (28 commits), Aug 2026 (8 commits, from Aug 24).
+
+## 2026-08-24
+
+### Fixed
+
+- `702e9b1` Daily edition workflow now registers in GitHub Actions (dropped the
+  `inputs` context that kept `daily.yml` from parsing on schedule); `GEMINI_API_KEY`
+  can be read from `.env` for local runs.
+
+### Changed
+
+- `bec48c6` PHASES.md status: all phases built, remaining go-live steps listed.
+
+### Added
+
+- `7528067` Phase 9: daily cron workflow (00:00 UTC) with dry-run mode, a guard that
+  fails the run on zero ingested articles, and deploy docs in the README.
+- `766ca6f` Phase 8: onboarding topic picker, `localStorage` topic filtering and a
+  "Rest of today" section, with personalization tests.
+- `7a5a067` Phase 7: Astro briefing site with Must know / sections / continuing
+  views, archive page, per-date edition permalinks, empty-state handling, and
+  build-output tests in CI.
+- `1fad8b1` Phase 6: Gemini structured-output client (annotate + editorial calls on
+  `gemini-3.1-flash-lite`), edition builder, golden 2026-08-24 edition fixture.
+- `5d517b6` Phase 5: quality gate (evergreen/listicle patterns, single-source weight
+  floor, multi-source bonus, 15-cluster cap), heuristic topic tags over 8 topics, feed
+  health logging, and the short-title clustering fix (1-2 word titles need a
+  near-exact match).
+- `5bc6276` Phase 4: freshness gate (per-feed max age, 7-day shipped-URL check,
+  `possible_update` label for similar titles) backed by a rolling 7-day story memory.
+- `44b9287` Phase 3: same-day clustering by canonical URL then fuzzy title, with
+  stable cluster ids.
+- `03cda14` Phase 2: RSS ingest and normalization (canonical URLs, tracking-param
+  stripping) that skips failing feeds instead of aborting.
+- `8a45541` Phase 1: hermetic test harness with fixture feeds, a stub fetcher and a
+  fake LLM; Pydantic models and the LLM client seam.
+- `19213ea` Phase 0: uv-managed Python pipeline, Astro + Tailwind site, CI workflow,
+  `data/` layout and 10 curated feeds.
