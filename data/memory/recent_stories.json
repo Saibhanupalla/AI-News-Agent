@@ -1,259 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "astra-law-release",
-      "urls": [
-        "https://openai.com/index/astra-law-6-2",
-        "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZGxGOUdSczR3LVEtcFpFS1M3WlBHV2VFMWt3YmdZWGZfSmYyUmdaeVVLR29tUlo1ZFF5emp4QnhoQzhBUU5XX2t0UjBVZ0FKeENzZ1RWdTR6ZTRibTlKaGZtNjdRczJLVlN2VE5ORWdnZllZMFFfZlRxNklSNG5HbHhzYzVNUkxwWmRObUtsVVk1S2ZUMjU5ZUJQc1J2ZWlXaG5kbzNDNlNVMEJ6Nzc2SWhQM0Z6Zzc2VVJyVl9OMTBITGZwQmhlUE9qZTdkWTNjZVd2S3RhWm1Pb0drVjh0WkIyN1JkNUJqaFpsYVFhaTMxRDRDNS1QeEJ4MVpHdk9IMjFLeA?oc=5"
-      ],
-      "title": "Astra for Law leads in legal intelligence",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Astra for Law is now available to all ChatGPT Enterprise customers after ranking first in a recent legal evaluation. The tool aims to provide specialized legal intelligence across 24 areas of law.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-jalapeno-launch",
-      "urls": [
-        "https://openai.com/index/jalapeno-first-results",
-        "https://openai.com/index/ai-and-efficiency",
-        "https://huggingface.co/blog/tiiuae/falcon-h1",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREhRRVRFN2V5NmpvYTM5dTlmZkFNRUduOWtZZmRnRUR6VVc2cVhWNGwzS0xaOTJkbURqd2UzbkNDSk9TN0NyRHFjQ2Q3YW1sWTE4R3p0MXRlN0U2ZVJ0QU5KLUVpX2lnWnlKV2Yya05RMjZlZGduMVNsaTcyQlNYbWVPYmhDZ0VOMEw5SFJLUy1UVlA1ZGtOV1NWVm1NQUhv?oc=5"
-      ],
-      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "OpenAI has introduced Jalapeño, a custom inference chip designed to improve speed and power efficiency for AI models. Additionally, research indicates that the compute required to train neural networks has decreased by half every 16 months since 2012.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "openai-biodefense-plan",
-      "urls": [
-        "https://openai.com/index/biodefense-in-the-intelligence-age",
-        "https://openai.com/index/cybersecurity-in-the-intelligence-age",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxVldZNnVrUnVCMzdmajh3NWpLblcwcFAzVDhQdmVha3pYcENyWWNHQ1pWWGFSbnJpMlZ4QndHbFR0ZWl0YWsxYWNIMl83RXpLX1c4SGNidWtWSnRUVm53MzZIa2laQUlPQmVzRGN2NUdVSkk?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Y5bFdTbGFaaDhyeWdsVGdxWnZlUTNzSTFMYzd2NWgxXy1neWpFSU1BdWdkSzhwbkFtdGRGR09VR3hPWk5QcGpLYUVwcHlyV1ZLQXF0Y0Y5MGxYejYzS1FTdXlTaVF1VUJHbTZ0UjZZaUJLakpyZGpQZ1lNSEpzTjVlUUZJS1lMZzNyVEhMNGVDNnpPaDAyU0dpaVlhcEVJME04VUxfMV8zMjBDTWhEQS1ZbUlleTBlalE?oc=5"
-      ],
-      "title": "Biodefense in the Intelligence Age",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "OpenAI has published a five-part action plan for biodefense and cybersecurity in the age of AI. The framework emphasizes protecting critical systems and democratizing AI-powered defensive capabilities.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "richpanel-ai-adoption",
-      "urls": [
-        "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-      ],
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Customer service platform Richpanel is utilizing GPT-6 models to automate 50% of support interactions. The implementation involves AI-driven agents managing support tools and conversation flows.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "deepmind-quantum-research",
-      "urls": [
-        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
-      ],
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Google DeepMind researchers are using agent teams combined with formal verification to discover more efficient quantum algorithms for chemistry and fusion energy applications.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "metr-capabilities-report",
-      "urls": [
-        "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat"
-      ],
-      "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "A report from the nonprofit METR indicates that while AI capabilities are improving exponentially, current models often struggle with complex judgment tasks.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-claude-ship",
-      "urls": [
-        "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes"
-      ],
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Anthropic has released 'Claude Ship', a developer tool that enables AI agents to review, fix, and approve code changes autonomously.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "supertake-funding",
-      "urls": [
-        "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios"
-      ],
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Supertake has raised $20 million to develop AI agents capable of translating market predictions into automated stock portfolio management.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-gemini-integration",
-      "urls": [
-        "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses"
-      ],
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Google is integrating personal data from Drive and Wallet into Gemini's 'AI Mode', allowing the assistant to provide more contextual responses based on individual user activity.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "amazon-decart-acquisition",
-      "urls": [
-        "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips"
-      ],
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Amazon has reportedly acquired Decart’s AI optimization team and technology for $7.5 billion, likely to enhance its internal Trainium chip development.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "meta-sustainability-shift",
-      "urls": [
-        "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious"
-      ],
-      "title": "Meta throws out its net-zero goal — its competitors should be furious",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Meta has officially abandoned its 2030 net-zero sustainability target in its 2026 report, sparking criticism regarding the tech industry's climate commitments.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "sierra-funding",
-      "urls": [
-        "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off"
-      ],
-      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "first_seen": "2026-11-24",
-      "last_shipped": "2026-11-24",
-      "last_summary": "Sierra, a startup focused on AI for customer experience, has reached a $30 billion valuation after a $1.75 billion Series F funding round.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-education-guide",
-      "urls": [
-        "https://openai.com/index/teaching-with-ai",
-        "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGtsRkFMYzBza3lrX1FqczlsOEExM2lEWTBheHJ4SGZHLS1PTDZpRERoN2hmVjhaTHU2ZTN0ZnQ3X2VrcG90ck9hemYwSDM3UWRPYVBkSUlqb1dZNjVvY1dwRTM3dUdNeXhQZUNjZEJrZ202MmlXXy11NkpvemxQNEhoOXpabFFzck1wa1RZWXFGX3BlZGZaRlZleEdZOUc5TW5RVlBOMEZtQ1FLS2NrRlZqTXlwRVdZQlZtbFd6azhLZzNNUlVZbF8yX0ZXRWJISkpjd0RR?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDJUbzNMaFV4ZVFhZ0xkZmpxODY2ZEJUcWpUSE9RZ19fdVVpYjVXN24xQVgyMnpNVlFqZU1GRDYzXzhFb3gyUFJaVUZfNTJPYnk3emcyMmJwalBZMGkxU2FBNXdQV2p5cUVYcmZXOEgxeVdOUWExeWVSamVjNWhmcFJuVUE5V3V0X3hENnk2YlN6MVQyQy1Jal9BeXRUVXZCUGF0c3pBQ2huclFU?oc=5"
-      ],
-      "title": "Teaching with AI",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "OpenAI has published a guide for educators on integrating ChatGPT into classrooms, offering advice on prompts and AI limitations. The release aims to address common concerns regarding academic integrity and AI bias.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "gpt6-protein-design",
-      "urls": [
-        "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-      ],
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "New testing suggests that GPT-6 models possess intrinsic capabilities for protein structure design and sequence generation. Laboratory results indicate successful binding across five tested targets.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "clay-gpt6-integration",
-      "urls": [
-        "https://openai.com/business/customer-stories/clay-plugins-openai"
-      ],
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "Clay has integrated GPT-6 models into its sales software to automate go-to-market research and data analysis. The tool aims to help sales teams better convert data into actionable revenue strategies.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "data-center-gas-power",
-      "urls": [
-        "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas",
-        "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness"
-      ],
-      "title": "The Download: AI’s gas power boom and a consciousness reality check",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "Data center developers facing decade-long waits for grid connections are building behind-the-meter, off-grid natural gas plants to support AI capacity needs.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "rock-weathering-risks",
-      "urls": [
-        "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth"
-      ],
-      "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "New concerns are emerging regarding the environmental trade-offs of enhanced rock weathering for carbon removal. Research suggests that spreading crushed minerals like basalt could potentially impact soil health and crop yields.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ai-agent-benchmark-failure",
-      "urls": [
-        "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life"
-      ],
-      "title": "Even the best AI agents struggle with everyday life",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "A new benchmark indicates that current leading AI agents often fail to perform everyday tasks reliably and safely. These findings underscore the persistent gap between model capabilities and real-world autonomy.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "maple-funding-privacy",
-      "urls": [
-        "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself"
-      ],
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "Startup Maple has raised $5.3 million to develop encrypted AI architectures designed to keep user data private from the provider itself. The technology focuses on secure processing to protect sensitive enterprise information.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-stock-slump",
-      "urls": [
-        "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups"
-      ],
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "Anthropic’s stock has fallen below its IPO price, raising concerns about cooling market sentiment toward high-valuation AI startups. Investors are monitoring the slump for signs of a broader valuation reset in the sector.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "meta-muse-instagram",
-      "urls": [
-        "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms"
-      ],
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "Meta has integrated its Muse AI assistant directly into Instagram Direct Messages. This update removes the friction of switching between apps to access the company's AI tools.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "tidal-ai-music-policy",
-      "urls": [
-        "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming"
-      ],
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "first_seen": "2026-11-25",
-      "last_shipped": "2026-11-25",
-      "last_summary": "Tidal plans to remove millions of AI-generated tracks from its platform to combat the influx of AI slop. The streaming service will continue to permit tracks created with AI assistance, but will block fully generative content.",
-      "was_must_know": false
-    },
-    {
       "event_key": "openai-le-figaro-partnership",
       "urls": [
         "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -437,6 +184,119 @@
       "last_shipped": "2026-11-30",
       "last_summary": "Four separate federal cases have uncovered a smuggling network involving $974 million worth of Nvidia hardware being moved into China. These cases underscore the ongoing difficulty in enforcing chip export restrictions.",
       "was_must_know": true
+    },
+    {
+      "event_key": "google-gemini-4-live-launch",
+      "urls": [
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+        "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+        "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      ],
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Google's Gemini 4 Live introduces voice model improvements that increase response speed by 3x and enable developers to use live video feeds for AI analysis.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-aws-partnership-expansion",
+      "urls": [
+        "https://openai.com/index/openai-aws-reinvent-2026"
+      ],
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "OpenAI and AWS are expanding their strategic partnership to assist enterprises in strengthening cybersecurity and deploying AI systems into production environments.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "google-scientific-literature-tools",
+      "urls": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+      ],
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Google DeepMind has launched new Scientific Literature customizations designed to convert academic papers into verified datasets and manuscripts.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nvidia-china-export-admission",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution"
+      ],
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Nvidia CEO Jensen Huang confirmed during testimony that company chips have been diverted into China, contradicting previous company assertions.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "anthropic-cryptography-findings",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine"
+      ],
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Anthropic has released findings in cryptography that address concerns regarding quantum-resistant security algorithms.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-cryptography-clarification",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
+      ],
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Anthropic's new cryptography research has addressed speculation regarding a breakthrough, confirming its utility for quantum-secure encryption without posing an immediate threat.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "meta-ai-labeling-policy",
+      "urls": [
+        "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+      ],
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Meta is updating its recommendation policies to de-prioritize unlabeled photorealistic AI content on Instagram and Facebook.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "perplexity-ai-hack-attempt",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+      ],
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "Perplexity identified an autonomous AI hacking attempt that utilized an open-source tool called Cairn to target system tokens.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nvidia-jensen-huang-testimony",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+      ],
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "In closed-door testimony, Nvidia CEO Jensen Huang admitted to chip diversion into China and testified regarding political pressures faced by the company's board.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-chatgpt-dots-update",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+      ],
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "first_seen": "2026-12-02",
+      "last_shipped": "2026-12-02",
+      "last_summary": "OpenAI has introduced a 'Dots' agent feature to the ChatGPT Plus subscription and updated the mobile application interface.",
+      "was_must_know": false
     }
   ]
 }

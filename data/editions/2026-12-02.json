@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-02",
+  "intro": "Today's tech landscape is defined by major advancements in voice and video AI models from Google and new revelations regarding chip supply chains. Major players are also deepening enterprise collaborations and refining safety policies across social platforms.",
+  "must_know": [
+    {
+      "cluster_id": "7082d6a350bb5c1f",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "summary": "Google has introduced Gemini 4 Live, featuring faster voice response times and a new live translation capability. The update also includes a proactive video feature for developers to analyze live camera or screen feeds.",
+      "why_it_matters": "Faster, more proactive voice AI capabilities significantly improve the utility of LLMs for real-time interactions.",
+      "topic_ids": [
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+        },
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
+        },
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+        }
+      ]
+    },
+    {
+      "cluster_id": "ed17d2f068dc5f03",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary": "Nvidia CEO Jensen Huang confirmed during testimony that company chips have been diverted into China, contradicting previous company assertions.",
+      "why_it_matters": "This admission highlights ongoing challenges in enforcing export controls on advanced AI hardware.",
+      "topic_ids": [
+        "hardware",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution"
+        }
+      ]
+    },
+    {
+      "cluster_id": "53967b6ffc13e489",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary": "In closed-door testimony, Nvidia CEO Jensen Huang admitted to chip diversion into China and testified regarding political pressures faced by the company's board.",
+      "why_it_matters": "The admission provides official confirmation of systemic failures in hardware trade compliance.",
+      "topic_ids": [
+        "hardware",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "foundation-models": [
+      {
+        "cluster_id": "a62c43d501dd31ed",
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "summary": "Anthropic has released findings in cryptography that address concerns regarding quantum-resistant security algorithms.",
+        "why_it_matters": "The findings help clarify the practical implications of current AI research on data security standards.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine"
+          }
+        ]
+      },
+      {
+        "cluster_id": "bed660c75f46d5cd",
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "summary": "Anthropic's new cryptography research has addressed speculation regarding a breakthrough, confirming its utility for quantum-secure encryption without posing an immediate threat.",
+        "why_it_matters": "This alleviates industry anxiety regarding the impact of AI developments on standard encryption protocols.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
+          }
+        ]
+      },
+      {
+        "cluster_id": "d7a4a1e1febff055",
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "summary": "Google's Gemini 4 Live introduces voice model improvements that increase response speed by 3x and enable developers to use live video feeds for AI analysis.",
+        "why_it_matters": "Optimized latency is crucial for the shift toward more natural, real-time human-AI interaction.",
+        "topic_ids": [
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          }
+        ]
+      }
+    ],
+    "policy": [
+      {
+        "cluster_id": "8f76750868ed567a",
+        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "summary": "Meta is updating its recommendation policies to de-prioritize unlabeled photorealistic AI content on Instagram and Facebook.",
+        "why_it_matters": "This represents an escalation in efforts by big tech to curb the spread of misinformation and unverified AI imagery.",
+        "topic_ids": [
+          "policy",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+          }
+        ]
+      },
+      {
+        "cluster_id": "d93486b9c6974125",
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "summary": "Perplexity identified an autonomous AI hacking attempt that utilized an open-source tool called Cairn to target system tokens.",
+        "why_it_matters": "The rise of autonomous hacking agents poses a new threat vector for AI service providers.",
+        "topic_ids": [
+          "tools",
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+          }
+        ]
+      }
+    ],
+    "big-tech": [
+      {
+        "cluster_id": "0578a492dd719d53",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "summary": "OpenAI and AWS are expanding their strategic partnership to assist enterprises in strengthening cybersecurity and deploying AI systems into production environments.",
+        "why_it_matters": "This deepening integration of OpenAI models into AWS enterprise infrastructure aims to accelerate large-scale corporate AI adoption.",
+        "topic_ids": [
+          "big-tech",
+          "startups-funding"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/index/openai-aws-reinvent-2026"
+          }
+        ]
+      }
+    ],
+    "research": [
+      {
+        "cluster_id": "8a3a6b050a30c2cc",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "summary": "Google DeepMind has launched new Scientific Literature customizations designed to convert academic papers into verified datasets and manuscripts.",
+        "why_it_matters": "Improved data extraction tools could significantly speed up the pace of discovery in scientific research.",
+        "topic_ids": [
+          "research",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Google DeepMind Blog",
+            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "d0f803352d4b5c46",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI has introduced a 'Dots' agent feature to the ChatGPT Plus subscription and updated the mobile application interface.",
+      "why_it_matters": "The continuous update of agentic UI features reflects OpenAI's focus on improving user experience for task-oriented AI.",
+      "topic_ids": [
+        "tools",
+        "foundation-models"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+        }
+      ]
+    }
+  ]
+}
