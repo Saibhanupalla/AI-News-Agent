@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-03",
+  "intro": "Today's briefing focuses on the intense legislative scrutiny facing Nvidia leadership regarding supply chain transparency. We also track a surge of new open-source model releases and significant developments in the AI infrastructure market.",
+  "must_know": [
+    {
+      "cluster_id": "b93f9eeb5bbc17f7",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from the Senate Banking Committee regarding national security, alleged chip smuggling to China, and personal conduct.",
+      "why_it_matters": "The hearing highlights increasing political pressure on semiconductor giants regarding their supply chain compliance and geopolitical impact.",
+      "topic_ids": [
+        "hardware",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+        }
+      ]
+    },
+    {
+      "cluster_id": "9ae93c42f556ae54",
+      "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+      "summary": "Meta has released Muse Spark Open, an open-weight frontier multimodal mixture-of-experts model.",
+      "why_it_matters": "The release provides developers with a powerful new open-weight option for multimodal applications.",
+      "topic_ids": [
+        "foundation-models",
+        "open-source"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/meta-muse-spark-open"
+        },
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      ]
+    },
+    {
+      "cluster_id": "59ee3950ad242807",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "Inference startup Baseten has raised $3 billion, bringing its valuation to $30 billion.",
+      "why_it_matters": "The massive valuation signals continued high investor demand for infrastructure that supports AI model deployment.",
+      "topic_ids": [
+        "startups-funding"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "policy": [
+      {
+        "cluster_id": "94bcc8641b1b8f6d",
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "summary": "A human rights complaint filed with the United Nations alleges that OpenAI is failing to mitigate climate harms caused by its data centers.",
+        "why_it_matters": "This signals a new wave of potential regulatory and legal challenges focused on the environmental footprint of large-scale AI infrastructure.",
+        "topic_ids": [
+          "policy",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+          }
+        ]
+      }
+    ],
+    "hardware": [
+      {
+        "cluster_id": "954a5cab6888cd47",
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "summary": "GPU rental prices remain stable, suggesting that demand for AI compute capacity has not yet hit a market downturn.",
+        "why_it_matters": "GPU rental rates are a key leading indicator for the overall health of the AI investment ecosystem.",
+        "topic_ids": [
+          "hardware",
+          "startups-funding"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
+          }
+        ]
+      }
+    ],
+    "big-tech": [
+      {
+        "cluster_id": "e80007847ac4e2bd",
+        "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+        "summary": "Google introduced Pillowfort, an experimental tool powered by the Gemini 4 model family that enables AI-assisted 2D and 3D game development.",
+        "why_it_matters": "Major tech companies are increasingly targeting the creative industries with specialized generative tools.",
+        "topic_ids": [
+          "tools",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+          }
+        ]
+      }
+    ],
+    "foundation-models": [
+      {
+        "cluster_id": "b0b0d8a03e09294c",
+        "title": "Momentic builds software tests that adapt as products change",
+        "summary": "Momentic has integrated OpenAI's GPT-6 models to power its software testing agents, which automatically adapt to product changes.",
+        "why_it_matters": "Automated testing agents help streamline engineering workflows by managing bug-bashing and failure diagnosis.",
+        "topic_ids": [
+          "tools",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/business/customer-stories/momentic"
+          }
+        ]
+      },
+      {
+        "cluster_id": "c86dc9c84cf7f490",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "summary": "Molmo 3 is a new open vision-language model designed with capabilities for 3D understanding and spatial grounding.",
+        "why_it_matters": "Enhancing vision models with 3D grounding is a critical step for robotics and spatial computing applications.",
+        "topic_ids": [
+          "foundation-models",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hugging Face Blog",
+            "url": "https://huggingface.co/blog/allenai/molmo3"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "29eed7593d93fa84",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "During his Senate testimony, Nvidia CEO Jensen Huang stated that the company lacks the ability to reliably track the end-use of its chips after sale.",
+      "why_it_matters": "This admission underscores the difficulty of enforcing export controls in the high-stakes global semiconductor supply chain.",
+      "topic_ids": [
+        "hardware",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "update",
+      "update_delta": "Jensen Huang specifically identified 'supply chain leakages' as the primary barrier to tracking chip distribution.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
+        }
+      ]
+    },
+    {
+      "cluster_id": "47c21b4c33ee9ca7",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary": "Jensen Huang testified that Nvidia terminated its supply relationship with data center operator Megaspeed in June 2025 due to concerns over chip smuggling to China.",
+      "why_it_matters": "This detail illustrates the concrete actions major vendors are taking under political pressure to comply with export sanctions.",
+      "topic_ids": [
+        "hardware",
+        "policy"
+      ],
+      "story_type": "update",
+      "update_delta": "Nvidia cut ties with Megaspeed in June 2025 because the firm resisted equipment inspection requirements.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025"
+        }
+      ]
+    },
+    {
+      "cluster_id": "b40d859905b8dd26",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "summary": "Senator Elizabeth Warren criticized Nvidia CEO Jensen Huang over the company's China-linked sales and ties to the Trump administration during a recent Senate hearing.",
+      "why_it_matters": "The confrontation frames Nvidia's business practices as central to ongoing debates about national security and political corruption.",
+      "topic_ids": [
+        "policy",
+        "big-tech",
+        "hardware"
+      ],
+      "story_type": "update",
+      "update_delta": "Senator Warren specifically escalated the rhetoric by linking business operational failures to political corruption charges.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties"
+        }
+      ]
+    }
+  ]
+}

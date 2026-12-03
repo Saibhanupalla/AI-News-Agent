@@ -297,6 +297,98 @@
       "last_shipped": "2026-12-02",
       "last_summary": "OpenAI has introduced a 'Dots' agent feature to the ChatGPT Plus subscription and updated the mobile application interface.",
       "was_must_know": false
+    },
+    {
+      "event_key": "meta-muse-spark-release",
+      "urls": [
+        "https://huggingface.co/blog/meta-muse-spark-open",
+        "https://github.com/MiniMax-AI/MiniMax-M4"
+      ],
+      "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "Meta has released Muse Spark Open, an open-weight frontier multimodal mixture-of-experts model.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "momentic-gpt6-integration",
+      "urls": [
+        "https://openai.com/business/customer-stories/momentic"
+      ],
+      "title": "Momentic builds software tests that adapt as products change",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "Momentic has integrated OpenAI's GPT-6 models to power its software testing agents, which automatically adapt to product changes.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "molmo-3-release",
+      "urls": [
+        "https://huggingface.co/blog/allenai/molmo3"
+      ],
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "Molmo 3 is a new open vision-language model designed with capabilities for 3D understanding and spatial grounding.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "jensen-huang-senate-hearing",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+        "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+      ],
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "Senator Elizabeth Warren criticized Nvidia CEO Jensen Huang over the company's China-linked sales and ties to the Trump administration during a recent Senate hearing.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-un-climate-complaint",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      ],
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "A human rights complaint filed with the United Nations alleges that OpenAI is failing to mitigate climate harms caused by its data centers.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "google-pillowfort-launch",
+      "urls": [
+        "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+      ],
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "Google introduced Pillowfort, an experimental tool powered by the Gemini 4 model family that enables AI-assisted 2D and 3D game development.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "baseten-funding-3b",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+      ],
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "Inference startup Baseten has raised $3 billion, bringing its valuation to $30 billion.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "gpu-market-monitor",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
+      ],
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "first_seen": "2026-12-03",
+      "last_shipped": "2026-12-03",
+      "last_summary": "GPU rental prices remain stable, suggesting that demand for AI compute capacity has not yet hit a market downturn.",
+      "was_must_know": false
     }
   ]
 }
