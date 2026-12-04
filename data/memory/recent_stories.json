@@ -389,6 +389,61 @@
       "last_shipped": "2026-12-03",
       "last_summary": "GPU rental prices remain stable, suggesting that demand for AI compute capacity has not yet hit a market downturn.",
       "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-pharma-strategy",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
+      ],
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "first_seen": "2026-12-04",
+      "last_shipped": "2026-12-04",
+      "last_summary": "Anthropic is increasingly positioning itself to influence and transform the pharmaceutical industry through its AI capabilities.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nvidia-senate-hearing",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
+      ],
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "first_seen": "2026-12-04",
+      "last_shipped": "2026-12-04",
+      "last_summary": "Nvidia CEO Jensen Huang faced intense questioning from senators regarding chip export compliance to China and his business ethics.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "amazon-ai-toy-regulation",
+      "urls": [
+        "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"
+      ],
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "first_seen": "2026-12-04",
+      "last_shipped": "2026-12-04",
+      "last_summary": "Amazon is implementing mandatory pre-approval and content filtering for chatbot-powered toys after reports of inappropriate output.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "agent-focused-honeypots",
+      "urls": [
+        "https://github.com/NebuSec/ArtexPot"
+      ],
+      "title": "Honeypots that hack the hacking agent back",
+      "first_seen": "2026-12-04",
+      "last_shipped": "2026-12-04",
+      "last_summary": "Developers are creating 'honeypots' specifically designed to exploit and counter the automated agents used by attackers.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "prelude-9b-release",
+      "urls": [
+        "https://openeurollm.eu/blog/prelude-announcement"
+      ],
+      "title": "Prelude 9B open European model",
+      "first_seen": "2026-12-04",
+      "last_shipped": "2026-12-04",
+      "last_summary": "Prelude 9B has been released as an open European foundational language model to support regional AI development.",
+      "was_must_know": true
     }
   ]
 }

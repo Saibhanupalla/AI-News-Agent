@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "intro": "Today's briefing highlights growing scrutiny on AI hardware leadership and the introduction of new safety regulations for consumer products. We also track the emergence of new open-source foundational models and evolving security research.",
+  "must_know": [
+    {
+      "cluster_id": "cc2b04bff32fdace",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from senators regarding chip export compliance to China and his business ethics.",
+      "why_it_matters": "Highlights increasing legislative scrutiny of AI hardware leaders and their global trade practices.",
+      "topic_ids": [
+        "hardware",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cd3cca152b314f77",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Amazon is implementing mandatory pre-approval and content filtering for chatbot-powered toys after reports of inappropriate output.",
+      "why_it_matters": "Demonstrates the tension between rapid AI toy integration and child safety requirements.",
+      "topic_ids": [
+        "policy",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"
+        }
+      ]
+    },
+    {
+      "cluster_id": "30db554b6557e91b",
+      "title": "Prelude 9B open European model",
+      "summary": "Prelude 9B has been released as an open European foundational language model to support regional AI development.",
+      "why_it_matters": "A significant addition to the open-weights ecosystem, specifically catering to European standards and accessibility.",
+      "topic_ids": [
+        "foundation-models",
+        "open-source"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "big-tech": [
+      {
+        "cluster_id": "72b6645a9cfd86ae",
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "summary": "Anthropic is increasingly positioning itself to influence and transform the pharmaceutical industry through its AI capabilities.",
+        "why_it_matters": "Shows how frontier AI labs are moving beyond general-purpose models into highly regulated vertical industries.",
+        "topic_ids": [
+          "foundation-models",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "46e4d8170562b3f6",
+        "title": "Honeypots that hack the hacking agent back",
+        "summary": "Developers are creating 'honeypots' specifically designed to exploit and counter the automated agents used by attackers.",
+        "why_it_matters": "Represents the next frontier in defensive security as adversaries begin employing AI.",
+        "topic_ids": [
+          "tools",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://github.com/NebuSec/ArtexPot"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}
