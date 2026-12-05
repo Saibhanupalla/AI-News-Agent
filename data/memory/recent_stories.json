@@ -1,111 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-le-figaro-partnership",
-      "urls": [
-        "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-        "https://openai.com/index/openai-and-journalism",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMS0zbEVuLTdjRGlpWEcxZ1BCWHlRV2NWLThXaUVYc2Q1Z1ZUQjN3THlYaXBtRGROaXZzSi13a1pBQm5CRGdvam9JUEswcnF2V0JpeVJWNFJoNnEwakxwdnlQX2ZQbDJGbV9SNjY1TXBuRlhDbDloQVU1TUIxd0xHUF9CTGxPbTdxR1FwazQ1TG1xbk1ZU2d2OGwtNHFPMmRzcFIwampMVDJxUF9EMThRbGZfVTJPWllzQlh3LWszb3ZuN3JIdEUxTA?oc=5"
-      ],
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "Le Groupe Figaro has entered a partnership with OpenAI to incorporate its journalism into ChatGPT through summaries and excerpts. The integration will feature links to original reporting.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ai-organizational-integration",
-      "urls": [
-        "https://openai.com/index/the-future-of-the-firm",
-        "https://openai.com/index/teens-learn-and-plan",
-        "https://openai.com/index/omio",
-        "https://openai.com/index/sea-david-chen",
-        "https://openai.com/index/pvh-future-of-fashion",
-        "https://openai.com/index/gpt-5-mathematical-discovery",
-        "https://openai.com/global-affairs/eu-code-of-practice",
-        "https://openai.com/global-affairs/aft",
-        "https://openai.com/index/wayfair-fiona-tan",
-        "https://openai.com/index/morgan-stanley",
-        "https://deepmind.google/blog/securing-the-future-of-ai-agents",
-        "https://deepmind.google/blog/powering-the-future-of-robotics-in-europe",
-        "https://huggingface.co/blog/cybersecurity-openness",
-        "https://huggingface.co/blog/huggingface/one-year-since-the-deepseek-moment-blog-3",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVV93Wng3VmY0ekVFbWxlUktOcTBzSUN0UEhHWHpMdXdleklaOEYzM3pZYWVzamtmUmc4c3BBV2tSS1RJcFE2YU4wc1p2VkFMZVNla3Izb25ZUTVVM0NIY2pPYlREbW8tMWNKbHlyMUtqclQ4V3Ixb05Qd3BVV3ZYN2NXUFFlWEdQNE1kcTkwWXE0U3FmN05sbGVzY2Vvbnl1dXpwZXJ1Wm9LQ3FDZVEtWlhiZmU2cWN0eWJaNDQ3MC1VbEpEY0VCcTRXSkVQSjZiZWJlajhzQ2J5U0NxUnBCN18xNkZYdlpBVExFWXl1SmQ?oc=5"
-      ],
-      "title": "The future of the firm",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "Major tech companies are highlighting new ways AI is being integrated into organizational workflows and educational tools. This includes new features for ChatGPT aimed at students and enterprise deployments for companies like Omio and Sea Limited.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "swe-lancer-benchmark",
-      "urls": [
-        "https://openai.com/index/swe-lancer",
-        "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      ],
-      "title": "Introducing the SWE-Lancer benchmark",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "The SWE-Lancer benchmark has been introduced to evaluate whether frontier large language models can successfully perform freelance software engineering tasks to earn significant income.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "nvidia-southeast-asia-shipment-pause",
-      "urls": [
-        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
-      ],
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "Nvidia has instructed manufacturing partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia. This move aims to comply with tightening U.S. export controls intended to prevent high-end AI chips from reaching China.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "landlord-ai-eviction-incident",
-      "urls": [
-        "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
-      ],
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "A tenant was reportedly evicted after following incorrect advice from her landlord's AI assistant regarding rent payments. The incident highlights potential risks and liabilities when businesses automate customer communications.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "google-deepcrossattention-research",
-      "urls": [
-        "https://research.google/blog/supercharging-transformer-residual-connections"
-      ],
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "Google researchers have introduced DeepCrossAttention, a technique that improves the efficiency of transformer residual connections. The method reportedly enables comparable model quality while accelerating processing speed by up to 3x.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "sessiongraph-launch",
-      "urls": [
-        "https://sessiongraph.ai/"
-      ],
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "SessionGraph is a new tool designed to visualize coding agent sessions as an interactive graph. It allows users to track and navigate the history of AI coding operations.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "prospero-coding-harness",
-      "urls": [
-        "https://github.com/skeeto/prospero"
-      ],
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "first_seen": "2026-11-28",
-      "last_shipped": "2026-11-28",
-      "last_summary": "Prospero is a new lightweight, native AI coding harness built with ImGui. It emphasizes a bloat-free experience for developers integrating AI into their coding environment.",
-      "was_must_know": false
-    },
-    {
       "event_key": "hugging-face-google-cloud-billing",
       "urls": [
         "https://huggingface.co/blog/hub-gcp-marketplace",
@@ -444,6 +339,85 @@
       "last_shipped": "2026-12-04",
       "last_summary": "Prelude 9B has been released as an open European foundational language model to support regional AI development.",
       "was_must_know": true
+    },
+    {
+      "event_key": "hugging-face-ash-release",
+      "urls": [
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      ],
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "Hugging Face has introduced Ash, a new physical AI model specifically designed for edge computing environments.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "tsmc-arizona-expansion",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+        "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+      ],
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "TSMC is planning to invest an additional $100 billion into its Arizona manufacturing facility to meet rising global chip demand.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "jensen-huang-congressional-testimony",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+        "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+      ],
+      "title": "Jensen Huang’s testimony does not compute",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "Jensen Huang's testimony before Congress regarding allegations of chip smuggling reportedly failed to resolve concerns and may have exacerbated the situation for Nvidia.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "baaja-permitting-law",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill"
+      ],
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "The newly passed Bipartisan American Affordability and Jobs Act introduces significant changes to the permitting process for data centers and startups.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "ai-coding-ads-integration",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
+      ],
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "AI coding platforms like Replit and Emergent are integrating Google Ads to help developers monetize their work, raising concerns about potential platform spam.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "california-human-agent-law",
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent"
+      ],
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "California has passed a regulation requiring large companies to provide customers access to a human agent within 15 minutes, effective by 2027.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-capability-research",
+      "urls": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      ],
+      "title": "Measuring model capabilities for pacing the frontier",
+      "first_seen": "2026-12-05",
+      "last_shipped": "2026-12-05",
+      "last_summary": "Anthropic has published research on frameworks for measuring and managing the capabilities of frontier AI models to ensure safe development pacing.",
+      "was_must_know": false
     }
   ]
 }

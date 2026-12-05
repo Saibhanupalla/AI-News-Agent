@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "intro": "Today's tech landscape is defined by intensified regulatory scrutiny on major AI players and significant expansion in domestic hardware manufacturing. We are also seeing new developments in model safety research and edge computing capabilities.",
+  "must_know": [
+    {
+      "cluster_id": "6603fb0782e1d654",
+      "title": "Jensen Huang’s testimony does not compute",
+      "summary": "Nvidia CEO Jensen Huang faced intense scrutiny from US lawmakers during a series of hearings in Washington, D.C. regarding the company's business practices.",
+      "why_it_matters": "Heightened regulatory attention toward major chipmakers could influence industry trade and supply chain policies.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+        }
+      ]
+    },
+    {
+      "cluster_id": "0924b22abc76a465",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang's testimony before Congress regarding allegations of chip smuggling reportedly failed to resolve concerns and may have exacerbated the situation for Nvidia.",
+      "why_it_matters": "The outcome of these hearings could lead to stricter oversight or reputational risks for dominant AI hardware firms.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger"
+        }
+      ]
+    },
+    {
+      "cluster_id": "8f8f6c91d5e9bb95",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "TSMC is planning to invest an additional $100 billion into its Arizona manufacturing facility to meet rising global chip demand.",
+      "why_it_matters": "A massive capital injection into chip fabrication underscores the urgent global necessity for expanded manufacturing capacity.",
+      "topic_ids": [
+        "hardware",
+        "startups-funding"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "policy": [
+      {
+        "cluster_id": "ae5d33c4c7004819",
+        "title": "Data centers and startups face big changes with new permitting bill",
+        "summary": "The newly passed Bipartisan American Affordability and Jobs Act introduces significant changes to the permitting process for data centers and startups.",
+        "why_it_matters": "Streamlining or modifying permitting laws directly impacts the speed at which AI infrastructure can be deployed.",
+        "topic_ids": [
+          "policy",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill"
+          }
+        ]
+      },
+      {
+        "cluster_id": "c04877f669cfdb49",
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "summary": "California has passed a regulation requiring large companies to provide customers access to a human agent within 15 minutes, effective by 2027.",
+        "why_it_matters": "This represents a legislative pushback against the automated customer service experiences typical of modern AI-driven companies.",
+        "topic_ids": [
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent"
+          }
+        ]
+      }
+    ],
+    "hardware": [
+      {
+        "cluster_id": "17eb56105b51698a",
+        "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+        "summary": "TSMC has officially broken ground on its fifth chip fabrication plant in Arizona, with several high-profile tech leaders in attendance.",
+        "why_it_matters": "The expansion of domestic semiconductor manufacturing is a key priority for US technological sovereignty.",
+        "topic_ids": [
+          "hardware"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+          }
+        ]
+      }
+    ],
+    "foundation-models": [
+      {
+        "cluster_id": "4d233fcb8e8623e4",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "summary": "Hugging Face has introduced Ash, a new physical AI model specifically designed for edge computing environments.",
+        "why_it_matters": "Edge-optimized models are critical for running AI applications on localized devices without relying on cloud infrastructure.",
+        "topic_ids": [
+          "foundation-models",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hugging Face Blog",
+            "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          }
+        ]
+      },
+      {
+        "cluster_id": "a01aee818330be8c",
+        "title": "Measuring model capabilities for pacing the frontier",
+        "summary": "Anthropic has published research on frameworks for measuring and managing the capabilities of frontier AI models to ensure safe development pacing.",
+        "why_it_matters": "Standardized measurement is essential for responsible scaling of increasingly powerful AI systems.",
+        "topic_ids": [
+          "foundation-models",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+          }
+        ]
+      }
+    ],
+    "startups-funding": [
+      {
+        "cluster_id": "adf2b8351cf17f13",
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "summary": "AI coding platforms like Replit and Emergent are integrating Google Ads to help developers monetize their work, raising concerns about potential platform spam.",
+        "why_it_matters": "Monetization features in AI tools change the dynamics between developers and platform providers.",
+        "topic_ids": [
+          "tools",
+          "startups-funding"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}
