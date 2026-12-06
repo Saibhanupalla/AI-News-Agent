@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-06",
+  "intro": "Today's briefing features significant breakthroughs in AI model research and safety evaluation. Additionally, we look at new developments in technical tooling and shifts in international startup investment policies.",
+  "must_know": [
+    {
+      "cluster_id": "be74cb2044710826",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "summary": "A new research paper examines the prevalence of 'silent instruction overrides' across 15 frontier and open-source models. The study evaluates how effectively these models resist attempts to subvert their original instructions without user awareness.",
+      "why_it_matters": "Highlights security and robustness vulnerabilities inherent in current alignment techniques for LLMs.",
+      "topic_ids": [
+        "research",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+        }
+      ]
+    },
+    {
+      "cluster_id": "274e613128a6ef14",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Stanford researchers have introduced 'Plato's Key,' a method for rotation and global scaling that enables large language models to utilize external representations. This approach aims to improve how models access and process shared knowledge.",
+      "why_it_matters": "Offers a potential mechanism to improve cross-model knowledge sharing and efficiency.",
+      "topic_ids": [
+        "research",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+        }
+      ]
+    },
+    {
+      "cluster_id": "a8550e15e7574163",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "summary": "The Indian government has issued new guidance to clarify how overseas investors can claim tax treaty benefits. This follows industry lobbying efforts triggered by tax disputes, notably involving Tiger Global.",
+      "why_it_matters": "Increases fiscal certainty for foreign venture capital firms investing in the Indian startup ecosystem.",
+      "topic_ids": [
+        "policy",
+        "startups-funding"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "tools": [
+      {
+        "cluster_id": "d162c55f8c33d461",
+        "title": "AI Speech Recognition in Unity",
+        "summary": "The Hugging Face blog highlights the integration of AI speech recognition capabilities within the Unity game development environment. This allows developers to incorporate voice-based interaction into their projects.",
+        "why_it_matters": "Provides game developers with accessible ways to integrate voice-controlled features using modern speech-to-text models.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hugging Face Blog",
+            "url": "https://huggingface.co/blog/unity-asr"
+          },
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://microsoft.ai/news/mai-transcribe-2-5"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}

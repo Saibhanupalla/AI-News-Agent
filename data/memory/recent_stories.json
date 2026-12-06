@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "hugging-face-google-cloud-billing",
-      "urls": [
-        "https://huggingface.co/blog/hub-gcp-marketplace",
-        "https://huggingface.co/blog/aws-marketplace",
-        "https://huggingface.co/blog/panel-on-hugging-face",
-        "https://huggingface.co/blog/huggingface-and-amd",
-        "https://huggingface.co/blog/hub-duckdb",
-        "https://huggingface.co/blog/hugging-face-endpoints-on-azure",
-        "https://huggingface.co/blog/fetch-eap-case-study",
-        "https://huggingface.co/blog/inference-update",
-        "https://huggingface.co/blog/arxiv",
-        "https://huggingface.co/blog/spaces_3dmoljs",
-        "https://huggingface.co/blog/vision-transformers",
-        "https://huggingface.co/blog/decision-transformers",
-        "https://huggingface.co/blog/streamlit-spaces",
-        "https://huggingface.co/blog/pytorch-xla",
-        "https://malspark.com/blog/malicious-gguf-models-hugging-face"
-      ],
-      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "first_seen": "2026-11-29",
-      "last_shipped": "2026-11-29",
-      "last_summary": "Hugging Face users can now pay for their Hugging Face Hub subscriptions and services directly through their Google Cloud billing account.",
-      "was_must_know": true
-    },
-    {
       "event_key": "astrobase-series-funding",
       "urls": [
         "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets"
@@ -418,6 +393,51 @@
       "last_shipped": "2026-12-05",
       "last_summary": "Anthropic has published research on frameworks for measuring and managing the capabilities of frontier AI models to ensure safe development pacing.",
       "was_must_know": false
+    },
+    {
+      "event_key": "hugging-face-unity-speech",
+      "urls": [
+        "https://huggingface.co/blog/unity-asr",
+        "https://microsoft.ai/news/mai-transcribe-2-5"
+      ],
+      "title": "AI Speech Recognition in Unity",
+      "first_seen": "2026-12-06",
+      "last_shipped": "2026-12-06",
+      "last_summary": "The Hugging Face blog highlights the integration of AI speech recognition capabilities within the Unity game development environment. This allows developers to incorporate voice-based interaction into their projects.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "india-startup-tax-clarity",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback"
+      ],
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "first_seen": "2026-12-06",
+      "last_shipped": "2026-12-06",
+      "last_summary": "The Indian government has issued new guidance to clarify how overseas investors can claim tax treaty benefits. This follows industry lobbying efforts triggered by tax disputes, notably involving Tiger Global.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "stanford-platos-key-research",
+      "urls": [
+        "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+      ],
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "first_seen": "2026-12-06",
+      "last_shipped": "2026-12-06",
+      "last_summary": "Stanford researchers have introduced 'Plato's Key,' a method for rotation and global scaling that enables large language models to utilize external representations. This approach aims to improve how models access and process shared knowledge.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "llm-instruction-override-study",
+      "urls": [
+        "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+      ],
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "first_seen": "2026-12-06",
+      "last_shipped": "2026-12-06",
+      "last_summary": "A new research paper examines the prevalence of 'silent instruction overrides' across 15 frontier and open-source models. The study evaluates how effectively these models resist attempts to subvert their original instructions without user awareness.",
+      "was_must_know": true
     }
   ]
 }
