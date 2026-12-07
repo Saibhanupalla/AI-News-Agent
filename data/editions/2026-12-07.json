@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-07",
+  "intro": "Today's tech landscape highlights the complex balance between AI innovation and regulation. From major shifts in platform strategy to rising concerns over cybersecurity and authenticity, we are seeing significant adjustments across the industry.",
+  "must_know": [
+    {
+      "cluster_id": "349b4d5e097c291a",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "The U.S. National Security Agency is reportedly considering new restrictions on research and development related to AI-powered cryptography.",
+      "why_it_matters": "Potential government intervention in cryptographic AI research could have far-reaching implications for digital security standards.",
+      "topic_ids": [
+        "policy",
+        "research"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+        },
+        {
+          "name": "Google News: AI",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEFfR0FaV1Y5YkNaOTB0aHBCSXd3cnFfd2dJaEJMb2FEazlNTWVJNXM5NWpRcGg0eGRUdTVUczVyXzV6WTYtbTZPaDZCR19JMTRlVUh1bjY0LXJIaEdTOFVkb0xjX0dQZWVaSVJSSWZtX1B0SGpGTUY2ZUI4dFRfTkdNbjB4NERwN1U4allqSW8tbUc4?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2d5f451276cd678e",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "Apple is reportedly exploring the creation of a dedicated App Store section for third-party AI agents as it integrates generative AI into Siri.",
+      "why_it_matters": "This would represent a major platform shift for Apple, turning Siri into an agentic gateway for third-party service ecosystems.",
+      "topic_ids": [
+        "big-tech",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ]
+    },
+    {
+      "cluster_id": "37a15557d782a080",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube has begun demonetizing AI-generated music and is introducing a likeness detection tool to protect artists from voice cloning.",
+      "why_it_matters": "The platform's move signals a tightening of enforcement policies around AI copyright and deepfake audio content.",
+      "topic_ids": [
+        "policy",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "startups-funding": [
+      {
+        "cluster_id": "ada9c56cad5a09a2",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "The AI coding startup Anything has shut down its app-building service one year after reaching a $100 million valuation, advising customers to move to Replit.",
+        "why_it_matters": "This marks another high-profile exit in the competitive generative coding tool market.",
+        "topic_ids": [
+          "startups-funding",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "4a2e47593504bf01",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "summary": "Pangram CEO Max Spero has cautioned that its AI detection tool is not infallible, downplaying claims of absolute accuracy.",
+        "why_it_matters": "The admission highlights the persistent technical limitations of AI-detection software currently in use.",
+        "topic_ids": [
+          "research",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+          }
+        ]
+      },
+      {
+        "cluster_id": "597719c9c27e9959",
+        "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+        "summary": "A series of data leaks affecting multiple Japanese banks has been traced back to a vulnerability in a single third-party marketing tool.",
+        "why_it_matters": "The incident demonstrates the systemic risks of relying on centralized third-party marketing software for sensitive financial data.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://unseen-japan.com/karte-data-leak-japan-banks"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}

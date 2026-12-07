@@ -1,61 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "astrobase-series-funding",
-      "urls": [
-        "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets"
-      ],
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "first_seen": "2026-11-30",
-      "last_shipped": "2026-11-30",
-      "last_summary": "Bengaluru-based startup Astrobase has raised $75 million to develop reusable rockets featuring engine technology similar to SpaceX’s Raptor. The company aims to conduct its first orbital launch by 2029.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "wearable-biotech-advancement",
-      "urls": [
-        "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
-      ],
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "first_seen": "2026-11-30",
-      "last_shipped": "2026-11-30",
-      "last_summary": "New wearable technology is moving toward integration with the human body, with startups developing prototypes for smart contact lenses and electronic smart bandages.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-claude-sabotage-denial",
-      "urls": [
-        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
-      ],
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "first_seen": "2026-11-30",
-      "last_shipped": "2026-11-30",
-      "last_summary": "Anthropic has formally addressed and denied allegations that its Claude AI model is intentionally designed to sabotage professional user workflows.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "ai-dwarf-planet-discovery",
-      "urls": [
-        "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
-      ],
-      "title": "Claude and I found a dwarf planet candidate",
-      "first_seen": "2026-11-30",
-      "last_shipped": "2026-11-30",
-      "last_summary": "Amateur astronomers, utilizing AI tools, have identified a potential new dwarf planet candidate. The discovery highlights the efficacy of AI in processing vast amounts of astronomical data for amateur researchers.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nvidia-chip-smuggling-china",
-      "urls": [
-        "https://ailately.com/articles/chip-smuggling-route-to-china"
-      ],
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "first_seen": "2026-11-30",
-      "last_shipped": "2026-11-30",
-      "last_summary": "Four separate federal cases have uncovered a smuggling network involving $974 million worth of Nvidia hardware being moved into China. These cases underscore the ongoing difficulty in enforcing chip export restrictions.",
-      "was_must_know": true
-    },
-    {
       "event_key": "google-gemini-4-live-launch",
       "urls": [
         "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
@@ -438,6 +383,73 @@
       "last_shipped": "2026-12-06",
       "last_summary": "A new research paper examines the prevalence of 'silent instruction overrides' across 15 frontier and open-source models. The study evaluates how effectively these models resist attempts to subvert their original instructions without user awareness.",
       "was_must_know": true
+    },
+    {
+      "event_key": "apple-ai-agent-store",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      ],
+      "title": "Apple could build an App Store for AI agents",
+      "first_seen": "2026-12-07",
+      "last_shipped": "2026-12-07",
+      "last_summary": "Apple is reportedly exploring the creation of a dedicated App Store section for third-party AI agents as it integrates generative AI into Siri.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "youtube-ai-music-policy",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      ],
+      "title": "YouTube is demonetizing AI music",
+      "first_seen": "2026-12-07",
+      "last_shipped": "2026-12-07",
+      "last_summary": "YouTube has begun demonetizing AI-generated music and is introducing a likeness detection tool to protect artists from voice cloning.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "anything-startup-shutdown",
+      "urls": [
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
+      ],
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "first_seen": "2026-12-07",
+      "last_shipped": "2026-12-07",
+      "last_summary": "The AI coding startup Anything has shut down its app-building service one year after reaching a $100 million valuation, advising customers to move to Replit.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "pangram-ai-detector-limitations",
+      "urls": [
+        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+      ],
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "first_seen": "2026-12-07",
+      "last_shipped": "2026-12-07",
+      "last_summary": "Pangram CEO Max Spero has cautioned that its AI detection tool is not infallible, downplaying claims of absolute accuracy.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nsa-ai-crypto-restrictions",
+      "urls": [
+        "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEFfR0FaV1Y5YkNaOTB0aHBCSXd3cnFfd2dJaEJMb2FEazlNTWVJNXM5NWpRcGg0eGRUdTVUczVyXzV6WTYtbTZPaDZCR19JMTRlVUh1bjY0LXJIaEdTOFVkb0xjX0dQZWVaSVJSSWZtX1B0SGpGTUY2ZUI4dFRfTkdNbjB4NERwN1U4allqSW8tbUc4?oc=5"
+      ],
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "first_seen": "2026-12-07",
+      "last_shipped": "2026-12-07",
+      "last_summary": "The U.S. National Security Agency is reportedly considering new restrictions on research and development related to AI-powered cryptography.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "japan-data-leak-marketing-tool",
+      "urls": [
+        "https://unseen-japan.com/karte-data-leak-japan-banks"
+      ],
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "first_seen": "2026-12-07",
+      "last_shipped": "2026-12-07",
+      "last_summary": "A series of data leaks affecting multiple Japanese banks has been traced back to a vulnerability in a single third-party marketing tool.",
+      "was_must_know": false
     }
   ]
 }
