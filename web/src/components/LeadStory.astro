@@ -1,0 +1,169 @@
+---
+import { storyAnchor, type EditionItem } from "../lib/editions";
+import { outlets } from "../lib/sources";
+
+interface Props {
+  item: EditionItem;
+}
+
+const { item } = Astro.props;
+const sources = outlets(item.sources);
+const isUpdate = item.story_type === "update";
+const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
+---
+
+<article
+  class="lead"
+  id={storyAnchor(item)}
+  data-story
+  data-topics={item.topic_ids.join(" ")}
+  aria-labelledby={`${storyAnchor(item)}-title`}
+>
+  <div class="lead__top">
+    <span class="lead__number" aria-hidden="true">01</span>
+    <div class="lead__heading">
+      <p class="lead__kicker kicker">
+        {isUpdate ? "Must know · Update" : "Must know"}
+        <span class="new-badge" data-new-badge hidden>New</span>
+      </p>
+      <h2 class="lead__title" id={`${storyAnchor(item)}-title`}>{item.title}</h2>
+    </div>
+  </div>
+  <p class="lead__summary">{body}</p>
+  {
+    item.why_it_matters && (
+      <p class="lead__why">
+        <em class="lead__why-label">Why it matters:</em> {item.why_it_matters}
+      </p>
+    )
+  }
+  <div class="lead__sources">
+    <p class="meta lead__count">
+      {
+        sources.length === 1 ? (
+          <span class="single-source">Single source</span>
+        ) : (
+          <>Covered by {sources.length} outlets</>
+        )
+      }
+    </p>
+    <ul role="list" class="lead__chips">
+      {
+        sources.map((source) => (
+          <li>
+            <a class="source-chip" href={source.url} target="_blank" rel="noopener noreferrer">
+              {source.name}
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</article>
+
+<style>
+  .lead {
+    padding-block: var(--space-5) var(--space-6);
+    border-bottom: var(--rule-1);
+  }
+  .lead__top {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-4);
+    align-items: start;
+  }
+  .lead__number {
+    font-family: var(--font-serif);
+    font-weight: 200;
+    font-variation-settings: "opsz" 72;
+    font-size: clamp(5.5rem, 3rem + 9vw, 11rem);
+    line-height: 0.78;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 1.25px var(--accent);
+    font-variant-numeric: lining-nums;
+    user-select: none;
+  }
+  .lead__kicker {
+    color: var(--muted);
+    display: flex;
+    gap: var(--space-3);
+    align-items: center;
+    margin-bottom: var(--space-3);
+  }
+  .lead__title {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-variation-settings: "opsz" 72;
+    font-size: var(--text-lead);
+    line-height: 1.04;
+    letter-spacing: -0.018em;
+    text-wrap: balance;
+  }
+  .lead__summary {
+    margin-top: var(--space-5);
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    line-height: 1.4;
+    color: var(--ink-2);
+    max-width: 40ch;
+    text-wrap: pretty;
+  }
+  .lead__why {
+    margin-top: var(--space-4);
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    line-height: 1.45;
+    max-width: 46ch;
+  }
+  .lead__why-label {
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .lead__sources {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3) var(--space-4);
+    margin-top: var(--space-6);
+  }
+  .lead__count {
+    color: var(--ink);
+  }
+  .lead__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+  }
+  .source-chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color var(--fast) var(--ease), color var(--fast) var(--ease);
+  }
+  .source-chip:hover {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  @media (max-width: 599px) {
+    .lead__top {
+      gap: var(--space-3);
+    }
+    .lead__number {
+      font-size: 4.75rem;
+      -webkit-text-stroke-width: 1px;
+    }
+    .lead__title {
+      font-size: 2.125rem;
+      line-height: 1.06;
+    }
+  }
+</style>

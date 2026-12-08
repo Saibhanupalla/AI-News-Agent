@@ -1,13 +1,15 @@
 ---
 import "../styles/global.css";
+import TopBar from "../components/TopBar.astro";
+import Footer from "../components/Footer.astro";
+import { SITE } from "../lib/site";
 
 interface Props {
   title: string;
   description?: string;
 }
 
-const { title, description = "A daily AI and tech briefing you can read in minutes." } =
-  Astro.props;
+const { title, description = SITE.tagline } = Astro.props;
 ---
 
 <!doctype html>
@@ -15,18 +17,46 @@ const { title, description = "A daily AI and tech briefing you can read in minut
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f5f4f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      rel="preload"
+      href="/fonts/anton-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/newsreader-latin-opsz-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <slot name="head" />
+    <script is:inline>
+      // Runs before first paint so a stored theme never flashes the other one.
+      try {
+        var stored = localStorage.getItem("brief-theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.dataset.theme = stored;
+        }
+      } catch (e) {}
+    </script>
   </head>
-  <body class="min-h-screen bg-stone-50 text-stone-900 antialiased">
-    <div class="mx-auto max-w-2xl px-4 py-8">
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <TopBar />
+    <main id="main" tabindex="-1">
       <slot />
-      <footer class="mt-16 border-t border-stone-200 pt-6 text-sm text-stone-500">
-        <p>
-          This briefing summarizes and links to original reporting. We are an aggregator,
-          not the original publisher — follow the source links for full articles.
-        </p>
-      </footer>
-    </div>
+    </main>
+    <Footer />
   </body>
 </html>

@@ -1,8 +1,18 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Header from "../../components/Header.astro";
+import Masthead from "../../components/Masthead.astro";
 import EditionView from "../../components/EditionView.astro";
-import { listEditionDates, loadEdition } from "../../lib/editions";
+import {
+  allItems,
+  daySummary,
+  editionNumber,
+  headlineOf,
+  listEditionDates,
+  loadEdition,
+  readingMinutes,
+  shortDate,
+} from "../../lib/editions";
+import { SITE } from "../../lib/site";
 
 export function getStaticPaths() {
   return listEditionDates().map((date) => ({ params: { date } }));
@@ -10,11 +20,18 @@ export function getStaticPaths() {
 
 const { date } = Astro.params;
 const edition = loadEdition(date!);
+const dates = listEditionDates();
+const index = dates.indexOf(edition.date);
+const previous = dates[index + 1] ?? null;
+const next = index > 0 ? dates[index - 1] : null;
 ---
 
-<Base title={`${edition.date} — AI News Briefing`}>
-  <Header />
-  <main class="mt-6">
-    <EditionView edition={edition} />
-  </main>
+<Base title={`${shortDate(edition.date)} — ${SITE.name}`} description={headlineOf(edition)}>
+  <Masthead
+    edition={edition}
+    number={editionNumber(edition.date)}
+    storyCount={allItems(edition).length}
+    minutes={readingMinutes(edition)}
+  />
+  <EditionView edition={edition} previous={previous ? daySummary(previous) : null} next={next} />
 </Base>

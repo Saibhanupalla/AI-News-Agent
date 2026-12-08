@@ -1,0 +1,82 @@
+{
+  "date": "2026-08-25",
+  "generated_at": "2026-08-25T01:31:00Z",
+  "headline": "OpenAI opens GPT-6 to every developer as Brussels names the first AI Act auditors.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "a1f0c2d3e4b5a6c7",
+      "event_key": "openai-gpt6-launch",
+      "title": "GPT-6 reaches general availability in the OpenAI API",
+      "summary": "OpenAI made GPT-6 available to all API customers a day after its launch, with prices 30% below GPT-5 for cached input.",
+      "why_it_matters": "Real-time reasoning is now something any developer can ship, not just enterprise pilots.",
+      "topic_ids": ["foundation-models", "tools"],
+      "story_type": "update",
+      "update_delta": "General availability arrived a day after launch, with cached input priced 30% below GPT-5.",
+      "sources": [
+        { "name": "OpenAI", "url": "https://openai.example.com/index/gpt-6-api" },
+        { "name": "The Verge", "url": "https://verge.example.com/2026/8/25/gpt-6-api" },
+        { "name": "Fixture Source", "url": "https://techpress.example.com/2026/08/24/openai-gpt-6-launch" }
+      ]
+    },
+    {
+      "cluster_id": "b2e1d3c4f5a6b7c8",
+      "event_key": "eu-ai-act-first-notified-bodies",
+      "title": "EU names the first bodies allowed to audit high-risk AI systems",
+      "summary": "The European Commission designated four conformity-assessment bodies under the AI Act, the first step before high-risk obligations apply next year.",
+      "why_it_matters": "Companies selling high-risk AI in the EU now know who will check their paperwork.",
+      "topic_ids": ["policy"],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        { "name": "Reuters", "url": "https://reuters.example.com/tech/eu-ai-act-notified-bodies" },
+        { "name": "Politico Europe", "url": "https://politico.example.eu/article/ai-act-auditors" },
+        { "name": "Tech Policy Press", "url": "https://techpolicy.example.press/eu-notified-bodies" }
+      ]
+    }
+  ],
+  "sections": {
+    "research": [
+      {
+        "cluster_id": "c3d2e1f4a5b6c7d8",
+        "event_key": "sparse-attention-1b-context",
+        "title": "Sparse attention pushed to a billion-token context in new preprint",
+        "summary": "Researchers report a routing scheme that keeps attention cost near-linear up to one billion tokens on commodity accelerators.",
+        "why_it_matters": "",
+        "topic_ids": ["research"],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [{ "name": "arXiv", "url": "https://arxiv.example.org/abs/2608.01234" }]
+      }
+    ],
+    "startups-funding": [
+      {
+        "cluster_id": "d4c3b2a1e5f6a7b8",
+        "event_key": "lumen-labs-series-b",
+        "title": "Lumen Labs raises $120M to build evaluation tooling for agents",
+        "summary": "The two-year-old startup's Series B values it at $900M; customers use it to replay and grade agent runs before deployment.",
+        "why_it_matters": "Testing agents is becoming its own product category.",
+        "topic_ids": ["startups-funding", "tools"],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          { "name": "TechCrunch", "url": "https://techcrunch.example.com/2026/08/25/lumen-labs-series-b" },
+          { "name": "Hacker News Front Page", "url": "https://www.bloomberg.com/news/lumen-labs-series-b" }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "e5f4a3b2c1d6e7f8",
+      "event_key": "us-chip-export-rules",
+      "title": "Chipmakers get 60 days to comply with expanded export rules",
+      "summary": "The Commerce Department set a 60-day compliance window for the inference-GPU export rules announced on Monday.",
+      "why_it_matters": "",
+      "topic_ids": ["policy", "hardware"],
+      "story_type": "update",
+      "update_delta": "Commerce set a 60-day compliance window for Monday's inference-GPU export rules.",
+      "sources": [{ "name": "Reuters", "url": "https://reuters.example.com/tech/chip-export-window" }]
+    }
+  ]
+}

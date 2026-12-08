@@ -1,26 +1,70 @@
 ---
 import Base from "../layouts/Base.astro";
-import Header from "../components/Header.astro";
+import Masthead from "../components/Masthead.astro";
 import EditionView from "../components/EditionView.astro";
-import Onboard from "../components/Onboard.astro";
-import { latestEdition } from "../lib/editions";
+import {
+  allItems,
+  daySummary,
+  editionNumber,
+  listEditionDates,
+  loadEdition,
+  readingMinutes,
+} from "../lib/editions";
+import { CATCH_UP_MAX_DAYS } from "../lib/personalize";
+import { SITE } from "../lib/site";
 
-const edition = latestEdition();
+const dates = listEditionDates();
+const edition = dates.length > 0 ? loadEdition(dates[0]) : null;
+
+const catchUp = dates.slice(1, 1 + CATCH_UP_MAX_DAYS).map(daySummary);
 ---
 
-<Base title="AI News Briefing">
-  <Header showSettings={edition !== null} />
-  <main class="mt-6">
-    {edition ? (
-      <EditionView edition={edition} />
+<Base title={`${SITE.name} — the day in AI, edited`}>
+  {
+    edition ? (
+      <>
+        <Masthead
+          edition={edition}
+          number={editionNumber(edition.date)}
+          storyCount={allItems(edition).length}
+          minutes={readingMinutes(edition)}
+        />
+        <EditionView
+          edition={edition}
+          isFrontPage
+          catchUp={catchUp}
+          previous={catchUp[0] ?? null}
+        />
+      </>
     ) : (
-      <div class="py-24 text-center">
-        <h1 class="text-2xl font-bold text-stone-900">No edition yet</h1>
-        <p class="mt-3 text-stone-600">
-          The first daily briefing has not been published. Check back tomorrow morning.
+      <section class="wrap first-run">
+        <h1 class="first-run__title">No edition yet</h1>
+        <p class="first-run__body">
+          The first briefing hasn’t been published. It lands at 7:00 IST each morning; check back
+          tomorrow.
         </p>
-      </div>
-    )}
-  </main>
-  {edition && <Onboard />}
+      </section>
+    )
+  }
 </Base>
+
+<style>
+  .first-run {
+    padding-block: var(--space-8);
+  }
+  .first-run__title {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--text-mast);
+    line-height: 0.9;
+    text-transform: uppercase;
+    border-bottom: var(--rule-2);
+    padding-bottom: var(--space-4);
+  }
+  .first-run__body {
+    margin-top: var(--space-5);
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    max-width: 36ch;
+  }
+</style>

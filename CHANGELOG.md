@@ -4,6 +4,58 @@ All notable changes to this project. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); newest first. Dates are UTC
 commit dates. The daily bot's `Edition: YYYY-MM-DD` commits are summarized per month.
 
+## 2026-12-08 — V2 M3: "The Daily Brief" redesign
+
+### Changed
+
+- **New name and identity** (DS-1, DS-12). The site is now "The Daily Brief": newsprint
+  paper (#F5F4F0), near-black ink and one cobalt accent (#1F3BFF). Hairline rules on a
+  12-column grid; no cards, shadows, gradients or emoji. Wordmark, SVG/ICO favicons,
+  touch icons and a web manifest.
+- **Type** (DS-2). Anton for the masthead, Newsreader (optical sizes) for headlines and
+  the lead, Inter for text and UI. All three are OFL, self-hosted as subset WOFF2
+  (latin + latin-ext via `unicode-range`) with `font-display: swap`; licences ship in
+  `web/public/fonts`. Tailwind is gone; styles are plain CSS on design tokens.
+- **Masthead** (DS-4). The date is the page's `<h1>` ("TUESDAY 08.12"), followed by
+  edition number, story count, reading time and "Updated 07:02 IST" (with the day added
+  when an edition was backfilled later). The edition's headline sits under it as "The
+  day in one line".
+- **Front page** (DS-5, DS-6). The lead story gets an outlined "01", "Why it matters",
+  publisher chips and "Covered by N outlets". From 1024px the rest of the edition runs
+  as a numbered right-hand column. Stories with one source say "Single source".
+- **Topics** (DS-7). The onboarding dialog is replaced by topic chips on every edition
+  page. Choices persist in `localStorage` (V1 key kept); stories on other topics move to
+  a "Rest of today" drawer; Must know and Continuing always show.
+- **Light and dark themes** (DS-3) follow `prefers-color-scheme`, with a toggle stored
+  in `localStorage` and applied before first paint.
+- **Archive** grouped by month, one row per edition with its lead headline.
+
+### Added
+
+- "New" badges on stories published since the reader's last visit, and a catch-up strip
+  of up to 7 missed editions (DS-9). A "Previously" block links the prior edition.
+- States (DS-8): "No edition yet today" notice when the latest edition is from an
+  earlier day (IST), first-run page with no editions, 404 page, and a note when no topic
+  section matches the reader's picks.
+- AI disclosure in the footer of every page (DS-11).
+- Motion is limited to 120-200ms colour/underline transitions, disabled under
+  `prefers-reduced-motion`; cross-page view transitions where supported (DS-10).
+
+### Fixed
+
+- Older editions stored feed text with HTML entities (`&#8217;`); the site now decodes
+  them when loading editions.
+- Daily workflow: a run queued behind an earlier slot now fast-forwards to the latest
+  commit before checking whether the day's edition exists (review note on M1).
+
+### Verified
+
+- WCAG 2.2 AA: text contrast >= 5.6:1 in both themes (muted text 6.2:1 light, 6.9:1
+  dark), 44px tap targets on touch layouts, visible focus, skip link, one `<h1>` per
+  page, labelled landmarks.
+- Lighthouse (local headless Chrome, mobile and desktop presets) on home, archive and
+  an edition page: 100 performance, accessibility, best practices and SEO.
+
 ## 2026-12-08 — V2 M2: editorial quality
 
 ### Fixed

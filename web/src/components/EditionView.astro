@@ -1,58 +1,402 @@
 ---
-import StoryCard from "./StoryCard.astro";
-import { TOPIC_LABELS, formatDate, formatUpdated, type Edition } from "../lib/editions";
+import LeadStory from "./LeadStory.astro";
+import StoryItem from "./StoryItem.astro";
+import TopicChips from "./TopicChips.astro";
+import {
+  TOPIC_LABELS,
+  shortDate,
+  type DaySummary,
+  type Edition,
+  type EditionItem,
+} from "../lib/editions";
 
 interface Props {
   edition: Edition;
+  /** Home page only: enables the stale-edition banner and catch-up strip. */
+  isFrontPage?: boolean;
+  catchUp?: DaySummary[];
+  previous?: DaySummary | null;
+  next?: string | null;
 }
 
-const { edition } = Astro.props;
-const sectionEntries = Object.entries(edition.sections);
-const updated = formatUpdated(edition.generated_at);
+const { edition, isFrontPage = false, catchUp = [], previous = null, next = null } = Astro.props;
+
+const [lead, ...mustRest] = edition.must_know;
+let counter = 1;
+const numbered = (items: EditionItem[]) => items.map((item) => ({ item, n: ++counter }));
+const must = numbered(mustRest);
+const sections = Object.entries(edition.sections).map(([topic, items]) => ({
+  topic,
+  label: TOPIC_LABELS[topic] ?? topic,
+  stories: numbered(items),
+}));
+const continuing = numbered(edition.continuing);
+const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
 ---
 
-<article>
-  <header>
-    <p class="text-sm font-medium uppercase tracking-wide text-amber-700">
-      {formatDate(edition.date)}
-      {updated && (
-        <span class="ml-2 normal-case tracking-normal text-stone-500" data-updated>
-          Updated <time datetime={edition.generated_at}>{updated}</time>
+<TopicChips />
+
+<div
+  class="wrap edition"
+  data-edition
+  data-edition-date={edition.date}
+  data-front-page={isFrontPage ? "true" : undefined}
+>
+  {
+    isFrontPage && (
+      <p class="notice" data-stale-banner hidden>
+        <strong>No edition yet today.</strong>
+        <span>
+          Here’s the latest, from <span data-stale-date>{shortDate(edition.date)}</span>. The next
+          one lands around 7:00 IST.
         </span>
-      )}
-    </p>
-    <p class="mt-2 text-lg leading-relaxed text-stone-700">{edition.headline || edition.intro}</p>
-  </header>
-
-  {edition.must_know.length > 0 && (
-    <section class="mt-8" aria-labelledby="must-know-heading">
-      <h2 id="must-know-heading" class="text-xl font-bold text-stone-900">Must know</h2>
-      <div class="mt-3 space-y-3">
-        {edition.must_know.map((item) => <StoryCard item={item} emphasis />)}
-      </div>
-    </section>
-  )}
-
-  {sectionEntries.map(([topicId, items]) => (
-    <section class="mt-8" data-topic-section={topicId}>
-      <h2 class="text-xl font-bold text-stone-900">
-        {TOPIC_LABELS[topicId] ?? topicId}
-      </h2>
-      <div class="mt-3 space-y-3">
-        {items.map((item) => <StoryCard item={item} />)}
-      </div>
-    </section>
-  ))}
-
-  {edition.continuing.length > 0 && (
-    <section class="mt-8" aria-labelledby="continuing-heading">
-      <h2 id="continuing-heading" class="text-xl font-bold text-stone-900">Continuing</h2>
-      <p class="mt-1 text-sm text-stone-500">
-        Developments in stories from the last few days.
       </p>
-      <div class="mt-3 space-y-3">
-        {edition.continuing.map((item) => <StoryCard item={item} />)}
+    )
+  }
+  {
+    isFrontPage && catchUp.length > 0 && (
+      <>
+        <script type="application/json" id="catch-up-data" set:html={JSON.stringify(catchUp)} />
+        <section class="catchup" data-catch-up hidden aria-labelledby="catch-up-heading">
+          <h2 id="catch-up-heading" class="kicker catchup__title">
+            Catch up <span class="catchup__count" data-catch-up-count />
+          </h2>
+          <ol role="list" class="catchup__days" data-catch-up-list />
+        </section>
+      </>
+    )
+  }
+
+  {
+    isEmpty ? (
+      <section class="quiet">
+        <h2 class="quiet__title">A quiet day.</h2>
+        <p>Nothing cleared the bar for this edition. Try the archive for earlier days.</p>
+        <p>
+          <a href="/archive/">Browse the archive</a>
+        </p>
+      </section>
+    ) : (
+      <div class="front">
+        <div class="front__lead">
+          {lead && <LeadStory item={lead} />}
+          {previous && previous.items.length > 0 && (
+            <section class="previously" aria-labelledby="previously-heading">
+              <h2 id="previously-heading" class="section-head">
+                <span class="kicker">Previously</span>
+                <a class="meta" href={previous.href}>
+                  {previous.label}
+                </a>
+              </h2>
+              <ul role="list" class="previously__list">
+                {previous.items.map((story) => (
+                  <li>
+                    <a href={story.href}>{story.title}</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
+        <div class="front__list">
+          {must.length > 0 && (
+            <section class="list-section" aria-labelledby="must-know-heading">
+              <h2 id="must-know-heading" class="section-head">
+                <span class="kicker">Must know</span>
+              </h2>
+              <ol role="list">
+                {must.map(({ item, n }) => (
+                  <StoryItem item={item} number={n} />
+                ))}
+              </ol>
+            </section>
+          )}
+          {sections.map(({ topic, label, stories }) => (
+            <section
+              class="list-section"
+              data-topic-section={topic}
+              aria-labelledby={`section-${topic}`}
+            >
+              <h2 id={`section-${topic}`} class="section-head">
+                <span class="kicker">{label}</span>
+                <span class="meta">{stories.length}</span>
+              </h2>
+              <ol role="list">
+                {stories.map(({ item, n }) => (
+                  <StoryItem item={item} number={n} />
+                ))}
+              </ol>
+            </section>
+          ))}
+          {continuing.length > 0 && (
+            <section class="list-section" aria-labelledby="continuing-heading">
+              <h2 id="continuing-heading" class="section-head">
+                <span class="kicker">Continuing</span>
+                <span class="meta">Developments in stories from the last few days</span>
+              </h2>
+              <ol role="list">
+                {continuing.map(({ item, n }) => (
+                  <StoryItem item={item} number={n} />
+                ))}
+              </ol>
+            </section>
+          )}
+          <details class="rest" data-rest hidden>
+            <summary>
+              <span class="kicker">Rest of today</span>
+              <span class="meta" data-rest-count />
+            </summary>
+            <div data-rest-container />
+          </details>
+          <p class="list-empty meta" data-filter-empty hidden>
+            No topic section today matches your picks. Must know and Continuing always show;
+            everything else is under “Rest of today”.
+          </p>
+        </div>
       </div>
-    </section>
-  )}
-</article>
+    )
+  }
+</div>
+
+{
+  (previous || next) && (
+    <nav class="wrap pager" aria-label="Other editions">
+      {previous ? (
+        <a href={previous.href} rel="prev">
+          <span class="kicker">Previous edition</span>
+          <span class="pager__date">← {previous.label}</span>
+        </a>
+      ) : (
+        <span />
+      )}
+      {next && (
+        <a href={`/edition/${next}/`} rel="next" class="pager__next">
+          <span class="kicker">Next edition</span>
+          <span class="pager__date">{shortDate(next)} →</span>
+        </a>
+      )}
+    </nav>
+  )
+}
+
+<script>
+  import "../scripts/edition-client";
+</script>
+
+<style>
+  .edition {
+    padding-top: var(--space-2);
+  }
+  .front {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding-block: var(--space-5) var(--space-3);
+    font-weight: 400;
+  }
+  .section-head .meta {
+    font-size: var(--text-xs);
+  }
+  .list-section + .list-section,
+  .rest {
+    margin-top: var(--space-3);
+  }
+  .list-section ol {
+    margin: 0;
+  }
+  .list-section ol > :global(li:last-child) {
+    border-bottom: var(--rule-1);
+  }
+  .rest {
+    border-top: var(--rule-2);
+    margin-top: var(--space-6);
+  }
+  .rest summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 56px;
+    cursor: pointer;
+    list-style: none;
+  }
+  .rest summary::-webkit-details-marker {
+    display: none;
+  }
+  .rest summary::after {
+    content: "+";
+    font-family: var(--font-sans);
+    font-size: 1.5rem;
+    font-weight: 300;
+    line-height: 1;
+    transition: transform var(--slow) var(--ease);
+  }
+  .rest[open] summary::after {
+    transform: rotate(45deg);
+  }
+  .rest summary .meta {
+    margin-left: auto;
+    margin-right: var(--space-4);
+  }
+  .list-empty {
+    padding-block: var(--space-5);
+  }
+  .notice {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.35em;
+    margin-top: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-left: 3px solid var(--accent);
+    background: var(--paper-2);
+    font-size: var(--text-sm);
+  }
+  .catchup {
+    margin-top: var(--space-4);
+    padding: var(--space-4) 0 var(--space-2);
+    border-bottom: var(--hairline);
+  }
+  .catchup__title {
+    color: var(--accent);
+    display: flex;
+    gap: var(--space-2);
+  }
+  .catchup__count {
+    color: var(--muted);
+  }
+  .catchup__days {
+    display: grid;
+    gap: var(--space-3) var(--col-gap);
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    margin-top: var(--space-3);
+  }
+  .previously {
+    margin-bottom: var(--space-6);
+  }
+  .previously .section-head {
+    border-top: var(--rule-1);
+  }
+  .previously__list {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0;
+  }
+  .previously__list a {
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    line-height: 1.3;
+    text-decoration-color: var(--rule-soft);
+  }
+  .previously__list a:hover {
+    text-decoration-color: var(--accent);
+  }
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-4);
+    margin-top: var(--space-7);
+  }
+  .pager a {
+    display: grid;
+    gap: var(--space-1);
+    min-height: 44px;
+    text-decoration: none;
+  }
+  .pager__next {
+    text-align: right;
+  }
+  .pager .kicker {
+    color: var(--muted);
+  }
+  .pager__date {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+  }
+  .pager a:hover .pager__date {
+    color: var(--accent);
+  }
+  .quiet {
+    padding-block: var(--space-8);
+    max-width: 40ch;
+  }
+  .quiet__title {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: var(--text-lead);
+    line-height: 1.05;
+    margin-bottom: var(--space-4);
+  }
+  .quiet p + p {
+    margin-top: var(--space-3);
+  }
+
+  @media (min-width: 1024px) {
+    .front {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: var(--col-gap);
+      align-items: start;
+    }
+    .front__lead {
+      grid-column: 1 / span 7;
+    }
+    .front__list {
+      grid-column: 8 / span 5;
+      border-left: var(--hairline);
+      padding-left: var(--col-gap);
+      margin-left: calc(var(--col-gap) * -0.5);
+      min-height: 100%;
+    }
+    .front__lead :global(.lead) {
+      border-bottom: 0;
+      padding-top: var(--space-6);
+    }
+  }
+</style>
+
+<style is:global>
+  .new-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    margin-right: 0.5em;
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    font-weight: 650;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    vertical-align: 0.2em;
+  }
+  .new-badge[hidden] {
+    display: none;
+  }
+  .new-badge::before {
+    content: "";
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .single-source {
+    font-style: italic;
+  }
+  .catchup-day__date {
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+  .catchup-day ul {
+    margin: var(--space-1) 0 0;
+    padding-left: 1.1em;
+    font-family: var(--font-serif);
+    font-size: var(--text-md);
+    line-height: 1.35;
+  }
+  .catchup-day li + li {
+    margin-top: var(--space-1);
+  }
+</style>

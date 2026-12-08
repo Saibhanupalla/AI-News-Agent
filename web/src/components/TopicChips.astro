@@ -1,0 +1,82 @@
+---
+import { TOPIC_CHIPS } from "../lib/editions";
+---
+
+<nav class="chips wrap" aria-label="Filter by topic">
+  <ul role="list" class="chips__list">
+    <li>
+      <button type="button" class="chip" data-topic-chip="all" aria-pressed="true">All</button>
+    </li>
+    {
+      TOPIC_CHIPS.map(([id, label]) => (
+        <li>
+          <button type="button" class="chip" data-topic-chip={id} aria-pressed="false">
+            {label}
+          </button>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="chips__status visually-hidden" role="status" data-topic-status></p>
+</nav>
+
+<style>
+  .chips__list {
+    border-bottom: var(--hairline);
+    display: flex;
+    gap: clamp(0.25rem, 1.6vw, 1.5rem);
+    margin: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* keep focus rings visible inside the scroller */
+    padding: 3px;
+    margin-inline: -3px;
+    mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+  }
+  .chips__list::-webkit-scrollbar {
+    display: none;
+  }
+  .chip {
+    position: relative;
+    min-height: 44px;
+    padding: 0 var(--space-2);
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--ink-2);
+    transition: color var(--fast) var(--ease);
+  }
+  .chip::after {
+    content: "";
+    position: absolute;
+    left: var(--space-2);
+    right: var(--space-2);
+    bottom: 6px;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--slow) var(--ease);
+  }
+  .chip:hover {
+    color: var(--ink);
+  }
+  .chip[aria-pressed="true"] {
+    color: var(--accent);
+    font-weight: 650;
+  }
+  .chip[aria-pressed="true"]::after {
+    transform: scaleX(1);
+  }
+  @media (min-width: 900px) {
+    .chips__list {
+      mask-image: none;
+    }
+  }
+</style>

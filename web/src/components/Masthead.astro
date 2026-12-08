@@ -1,0 +1,133 @@
+---
+import {
+  formatDate,
+  formatUpdated,
+  headlineOf,
+  mastheadDate,
+  type Edition,
+} from "../lib/editions";
+
+interface Props {
+  edition: Edition;
+  number: number;
+  storyCount: number;
+  minutes: number;
+}
+
+const { edition, number, storyCount, minutes } = Astro.props;
+const { day, stamp } = mastheadDate(edition.date);
+const updated = formatUpdated(edition.generated_at, edition.date);
+const headline = headlineOf(edition);
+// Pre-V2 editions carry a 2-3 sentence intro; it reads as a standfirst, not a headline.
+const isLongLine = headline.split(/\s+/).length > 25;
+---
+
+<header class="masthead wrap">
+  <div class="masthead__row">
+    <h1 class="masthead__date">
+      <span class="visually-hidden">The Daily Brief for </span>
+      <time datetime={edition.date} aria-label={formatDate(edition.date)}
+        ><span class="masthead__day">{day}</span> <span class="masthead__stamp">{stamp}</span></time
+      >
+    </h1>
+    <p class="masthead__meta meta">
+      <span>
+        <span>Edition No.&nbsp;{number}</span>
+        <span class="dot-sep">{storyCount} {storyCount === 1 ? "story" : "stories"}</span>
+        <span class="dot-sep">{minutes} min read</span>
+      </span>
+      {
+        updated && (
+          <span class="masthead__updated" data-updated>
+            Updated <time datetime={edition.generated_at}>{updated}</time>
+          </span>
+        )
+      }
+    </p>
+  </div>
+  {
+    headline && (
+      <p class="masthead__headline">
+        <span class="kicker masthead__kicker">The day in one line</span>
+        <span class:list={["masthead__sentence", isLongLine && "masthead__sentence--long"]}>
+          {headline}
+        </span>
+      </p>
+    )
+  }
+</header>
+
+<style>
+  .masthead {
+    padding-top: clamp(1.25rem, 3vw, 2.5rem);
+  }
+  .masthead__row {
+    padding-bottom: var(--space-3);
+    border-bottom: var(--rule-2);
+  }
+  .masthead__date {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--text-mast);
+    line-height: 0.84;
+    letter-spacing: -0.005em;
+    text-transform: uppercase;
+    margin-bottom: -0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .masthead__stamp {
+    white-space: nowrap;
+  }
+  .masthead__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-1) var(--space-4);
+    margin-top: clamp(0.75rem, 1.4vw, 1.25rem);
+    color: var(--ink);
+    font-size: var(--text-sm);
+  }
+  .masthead__updated {
+    color: var(--muted);
+  }
+  .masthead__headline {
+    display: grid;
+    gap: var(--space-2);
+    padding-block: var(--space-5);
+    border-bottom: var(--rule-1);
+  }
+  .masthead__kicker {
+    color: var(--accent);
+  }
+  .masthead__sentence {
+    font-family: var(--font-serif);
+    font-size: var(--text-2xl);
+    font-weight: 380;
+    font-style: italic;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    max-width: 38ch;
+    text-wrap: balance;
+  }
+  .masthead__sentence--long {
+    font-size: var(--text-xl);
+    font-style: normal;
+    line-height: 1.35;
+    color: var(--ink-2);
+    max-width: 62ch;
+  }
+  @media (min-width: 900px) {
+    .masthead__headline {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: var(--col-gap);
+      align-items: baseline;
+    }
+    .masthead__kicker {
+      grid-column: 1 / span 2;
+    }
+    .masthead__sentence {
+      grid-column: 3 / span 9;
+    }
+  }
+</style>

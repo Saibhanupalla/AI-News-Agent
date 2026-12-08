@@ -1,0 +1,68 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../lib/site";
+---
+
+<Base title={`Page not found — ${SITE.name}`} description="This page is not in any edition.">
+  <section class="wrap missing">
+    <h1 class="missing__title">
+      <span class="missing__code" aria-hidden="true">404</span>
+      <span class="missing__text">Not in any edition.</span>
+    </h1>
+    <p class="missing__body">
+      The page you asked for doesn’t exist, or the story moved. Today’s brief and every past
+      edition are a click away.
+    </p>
+    <ul role="list" class="missing__links">
+      <li><a href="/">Read today’s brief</a></li>
+      <li><a href="/archive/">Browse the archive</a></li>
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .missing {
+    padding-block: clamp(2rem, 6vw, 5rem) var(--space-6);
+  }
+  .missing__title {
+    display: grid;
+    gap: var(--space-4);
+    border-bottom: var(--rule-2);
+    padding-bottom: var(--space-5);
+    font-weight: 400;
+  }
+  .missing__code {
+    font-family: var(--font-serif);
+    font-weight: 200;
+    font-variation-settings: "opsz" 72;
+    font-size: clamp(7rem, 4rem + 18vw, 18rem);
+    line-height: 0.78;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--accent);
+  }
+  .missing__text {
+    font-family: var(--font-serif);
+    font-size: var(--text-lead);
+    line-height: 1.05;
+  }
+  .missing__body {
+    margin-top: var(--space-5);
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    color: var(--ink-2);
+    max-width: 40ch;
+  }
+  .missing__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin-top: var(--space-5);
+  }
+  .missing__links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+  }
+</style>

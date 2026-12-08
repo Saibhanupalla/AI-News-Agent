@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 const WEB_ROOT = fileURLToPath(new URL("..", import.meta.url));
 const FIXTURE_DATA = fileURLToPath(new URL("./fixtures/data", import.meta.url));
 const GOLDEN_DATE = "2026-08-24";
+const LATEST_DATE = "2026-08-25";
 
 function buildSite(dataDir) {
   const outDir = mkdtempSync(path.join(tmpdir(), "brief-dist-"));
@@ -33,48 +34,111 @@ function distHtml(...segments) {
   return readFileSync(path.join(dist, ...segments), "utf-8");
 }
 
-test("home page renders Must know stories from the golden edition", () => {
+test("the masthead is the page's only h1 and carries the edition date", () => {
   const html = distHtml("index.html");
-  assert.match(html, /Must know/);
-  assert.match(html, /OpenAI launches GPT-6 with real-time reasoning/);
-  assert.match(html, /EU parliament approves final AI liability rules/);
+  const h1s = [...html.matchAll(/<h1[\s>]/g)];
+  assert.equal(h1s.length, 1);
+  assert.match(html, /<h1[^>]*>[\s\S]*TUESDAY|<h1[^>]*>[\s\S]*Tuesday/);
+  assert.match(html, /25\.08/);
+  assert.match(html, /Edition No\.&nbsp;2|Edition No\.\u00a02/);
+  assert.match(html, /5 stories/);
+  assert.match(html, /min read/);
 });
 
-test("stories link out to https sources", () => {
+test("home page shows the latest edition's headline and lead story", () => {
   const html = distHtml("index.html");
-  const links = [...html.matchAll(/href="(https:\/\/[^"]+)"[^>]*rel="noopener/g)];
-  assert.ok(links.length >= 3, `expected source links, found ${links.length}`);
+  assert.match(html, /The day in one line/);
+  assert.match(html, /OpenAI opens GPT-6 to every developer/);
+  assert.match(html, /GPT-6 reaches general availability in the OpenAI API/);
+  assert.match(html, /Why it matters/);
+  assert.match(html, /Covered by 3 outlets/);
+});
+
+test("home and edition pages show when the edition was generated, in IST", () => {
+  assert.match(
+    distHtml("index.html"),
+    /Updated <time datetime="2026-08-25T01:31:00Z"[^>]*>07:01 IST<\/time>/
+  );
+  assert.match(
+    distHtml("edition", GOLDEN_DATE, "index.html"),
+    /Updated <time datetime="2026-08-24T01:32:00Z"[^>]*>07:02 IST<\/time>/
+  );
+});
+
+test("stories link out to https sources in a new tab", () => {
+  const html = distHtml("index.html");
+  const links = [...html.matchAll(/href="(https:\/\/[^"]+)"[^>]*target="_blank"/g)];
+  assert.ok(links.length >= 5, `expected source links, found ${links.length}`);
+  assert.match(html, /opens in a new tab/);
+});
+
+test("single-source stories are labeled and aggregators show the real publisher", () => {
+  const html = distHtml("index.html");
+  assert.match(html, /Single source/);
+  assert.match(html, />\s*Bloomberg\s*</);
+  assert.doesNotMatch(html, /Hacker News Front Page/);
 });
 
 test("continuing stories are labeled as updates", () => {
   const html = distHtml("index.html");
   assert.match(html, /Continuing/);
   assert.match(html, /Update/);
+  assert.match(html, /60-day compliance window/);
 });
 
-test("home and edition pages show when the edition was generated, in IST", () => {
+test("topic chips and the Rest of today drawer ship with every edition page", () => {
   for (const page of [["index.html"], ["edition", GOLDEN_DATE, "index.html"]]) {
     const html = distHtml(...page);
-    assert.match(html, /Updated <time datetime="2026-08-24T01:32:00Z">07:02 IST<\/time>/);
+    assert.match(html, /data-topic-chip="all"/);
+    assert.match(html, /data-topic-chip="policy"/);
+    assert.match(html, /aria-pressed/);
+    assert.match(html, /Rest of today/);
   }
 });
 
-test("archive lists the golden edition date", () => {
-  const html = distHtml("archive", "index.html");
-  assert.match(html, /August 24, 2026/);
-  assert.match(html, new RegExp(`/edition/${GOLDEN_DATE}/`));
-});
-
-test("edition permalink page was built", () => {
-  assert.ok(existsSync(path.join(dist, "edition", GOLDEN_DATE, "index.html")));
-});
-
-test("onboarding dialog and settings button ship with the home page", () => {
+test("front page links to the previous edition", () => {
   const html = distHtml("index.html");
-  assert.match(html, /onboard-dialog/);
-  assert.match(html, /What do you want in your briefing\?/);
-  assert.match(html, /topic-settings-button/);
-  assert.match(html, /Rest of today/);
+  assert.match(html, /Previously/);
+  assert.match(html, new RegExp(`href="/edition/${GOLDEN_DATE}/"`));
+});
+
+test("every page carries the AI disclosure and favicon", () => {
+  for (const page of [["index.html"], ["archive", "index.html"], ["404.html"]]) {
+    const html = distHtml(...page);
+    assert.match(html, /Summaries are AI-generated/);
+    assert.match(html, /rel="icon"[^>]*favicon\.svg/);
+  }
+  assert.ok(existsSync(path.join(dist, "favicon.svg")));
+  assert.ok(existsSync(path.join(dist, "favicon.ico")));
+});
+
+test("fonts are self-hosted with font-display swap", () => {
+  const css = readdirSync(path.join(dist, "_astro"))
+    .filter((name) => name.endsWith(".css"))
+    .map((name) => readFileSync(path.join(dist, "_astro", name), "utf-8"))
+    .join("\n");
+  assert.match(css, /font-display:\s*swap/);
+  assert.match(css, /\/fonts\/anton-latin-400-normal\.woff2/);
+  assert.doesNotMatch(css, /fonts\.googleapis/);
+  assert.ok(existsSync(path.join(dist, "fonts", "anton-latin-400-normal.woff2")));
+});
+
+test("archive groups editions by month", () => {
+  const html = distHtml("archive", "index.html");
+  assert.match(html, /August 2026/);
+  assert.match(html, new RegExp(`/edition/${GOLDEN_DATE}/`));
+  assert.match(html, new RegExp(`/edition/${LATEST_DATE}/`));
+});
+
+test("edition permalink pages were built", () => {
+  for (const date of [GOLDEN_DATE, LATEST_DATE]) {
+    assert.ok(existsSync(path.join(dist, "edition", date, "index.html")));
+  }
+});
+
+test("a 404 page is built", () => {
+  const html = distHtml("404.html");
+  assert.match(html, /Not in any edition/);
 });
 
 test("build with zero editions shows empty state instead of crashing", () => {

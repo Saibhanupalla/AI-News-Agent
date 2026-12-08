@@ -1,0 +1,118 @@
+---
+import { storyAnchor, type EditionItem } from "../lib/editions";
+import { outlets } from "../lib/sources";
+
+interface Props {
+  item: EditionItem;
+  number: number;
+}
+
+const { item, number } = Astro.props;
+const sources = outlets(item.sources);
+const isUpdate = item.story_type === "update";
+const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
+const titleId = `${storyAnchor(item)}-title`;
+---
+
+<li class="story" id={storyAnchor(item)} data-story data-topics={item.topic_ids.join(" ")}>
+  <article aria-labelledby={titleId}>
+    <span class="story__number" aria-hidden="true">{String(number).padStart(2, "0")}</span>
+    <div class="story__body">
+      <h3 class="story__title" id={titleId}>
+        {isUpdate && <span class="story__flag kicker">Update</span>}
+        <span class="new-badge" data-new-badge hidden>New</span>
+        {item.title}
+      </h3>
+      <p class="story__summary">{body}</p>
+      {item.why_it_matters && <p class="story__why">{item.why_it_matters}</p>}
+      <div class="story__meta meta">
+        <ul class="story__sources" role="list" aria-label="Sources">
+          {
+            sources.map((source) => (
+              <li>
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  {source.name}
+                  <span class="visually-hidden"> (opens in a new tab)</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        {sources.length === 1 && <span class="dot-sep single-source">Single source</span>}
+      </div>
+    </div>
+  </article>
+</li>
+
+<style>
+  .story {
+    border-top: var(--hairline);
+  }
+  .story article {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: var(--space-3);
+    padding-block: var(--space-4) var(--space-5);
+  }
+  .story__number {
+    font-family: var(--font-sans);
+    font-size: var(--text-md);
+    font-weight: 450;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.6;
+    color: var(--ink-2);
+  }
+  .story__title {
+    font-family: var(--font-serif);
+    font-weight: 450;
+    font-variation-settings: "opsz" 28;
+    font-size: var(--text-xl);
+    line-height: 1.18;
+    letter-spacing: -0.008em;
+    text-wrap: balance;
+  }
+  .story__flag {
+    color: var(--accent);
+    margin-right: 0.5em;
+    vertical-align: 0.2em;
+  }
+  .story__summary {
+    margin-top: var(--space-2);
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: var(--ink-2);
+    max-width: 62ch;
+  }
+  .story__why {
+    margin-top: var(--space-2);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: var(--text-md);
+    line-height: 1.45;
+    color: var(--ink);
+    max-width: 58ch;
+  }
+  .story__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    margin-top: var(--space-3);
+  }
+  .story__sources {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .story__sources li + li::before {
+    content: ",\00a0";
+    color: var(--muted);
+  }
+  .story__meta a {
+    display: inline-block;
+    padding-block: 0.6rem;
+    margin-block: -0.6rem;
+    color: var(--ink-2);
+  }
+  .story__meta a:hover {
+    color: var(--accent);
+  }
+</style>
