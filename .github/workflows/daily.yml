@@ -38,6 +38,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # A run queued behind an earlier slot starts at its trigger SHA, which predates
+      # that slot's edition commit; without this it would rebuild the day and then fail
+      # to push.
+      - name: Catch up with earlier runs
+        run: git pull --ff-only origin "$GITHUB_REF_NAME"
+
       - name: Install uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
