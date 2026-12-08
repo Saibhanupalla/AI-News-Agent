@@ -450,6 +450,29 @@
       "last_shipped": "2026-12-07",
       "last_summary": "A series of data leaks affecting multiple Japanese banks has been traced back to a vulnerability in a single third-party marketing tool.",
       "was_must_know": false
+    },
+    {
+      "event_key": "openai-safety-governance",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+        "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown"
+      ],
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "first_seen": "2026-12-08",
+      "last_shipped": "2026-12-08",
+      "last_summary": "OpenAI's chief scientist, Jakub Pachocki, warns that an unchecked AI arms race could lead to dangerous system development. He emphasizes the need for a strategic pause or stopping point in AI capabilities.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "cohere-transcription-update",
+      "urls": [
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
+      ],
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "first_seen": "2026-12-08",
+      "last_shipped": "2026-12-08",
+      "last_summary": "Cohere has released an updated version of its open-source transcription model and introduced a new 'nano' version. The model includes features for speech cleaning, making it suitable for dictation.",
+      "was_must_know": true
     }
   ]
 }
