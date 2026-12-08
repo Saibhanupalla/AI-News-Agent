@@ -202,6 +202,12 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
   .section-head .meta {
     font-size: var(--text-xs);
   }
+  .section-head a.meta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: -14px;
+  }
   .list-section + .list-section,
   .rest {
     margin-top: var(--space-3);
@@ -282,10 +288,13 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
   }
   .previously__list {
     display: grid;
-    gap: var(--space-3);
+    gap: var(--space-1);
     margin: 0;
   }
   .previously__list a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     font-family: var(--font-serif);
     font-size: var(--text-lg);
     line-height: 1.3;
@@ -385,18 +394,27 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
     font-style: italic;
   }
   .catchup-day__date {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     font-family: var(--font-sans);
     font-size: var(--text-sm);
     font-weight: 600;
   }
   .catchup-day ul {
-    margin: var(--space-1) 0 0;
+    margin: 0;
     padding-left: 1.1em;
+    list-style-type: "\2013\00a0";
     font-family: var(--font-serif);
     font-size: var(--text-md);
     line-height: 1.35;
   }
-  .catchup-day li + li {
-    margin-top: var(--space-1);
+  .catchup-day li::marker {
+    color: var(--muted);
+  }
+  /* Even padding keeps one- and two-line titles on the same rhythm at >= 44px. */
+  .catchup-day ul a {
+    display: block;
+    padding-block: 0.65rem;
   }
 </style>
