@@ -1,6 +1,7 @@
 """Build the daily edition: apply LLM judgments, enforce editorial rules, write JSON."""
 
 import logging
+from datetime import UTC, datetime
 from pathlib import Path
 
 from pipeline.config import EDITIONS_DIR, MEMORY_PATH
@@ -119,13 +120,15 @@ def build_edition(
     memory: StoryMemory,
     date: str,
     llm: LLMClient,
+    now: datetime | None = None,
 ) -> tuple[Edition, StoryMemory]:
+    generated_at = (now or datetime.now(UTC)).replace(microsecond=0)
     kept, _dropped = apply_annotations(clusters, llm)
 
     if not kept:
         edition = Edition(
-            date=date, intro="No qualifying stories today.", must_know=[], sections={},
-            continuing=[],
+            date=date, generated_at=generated_at, intro="No qualifying stories today.",
+            must_know=[], sections={}, continuing=[],
         )
         return edition, memory
 
@@ -153,6 +156,7 @@ def build_edition(
 
     edition = Edition(
         date=date,
+        generated_at=generated_at,
         intro=decision.intro,
         must_know=[to_item(c) for c in must_know_clusters],
         sections=ordered_sections,
@@ -169,13 +173,14 @@ def build_and_write_edition(
     llm: LLMClient | None = None,
     editions_dir: Path = EDITIONS_DIR,
     memory_path: Path = MEMORY_PATH,
+    now: datetime | None = None,
 ) -> Path:
     if llm is None:
         from pipeline.gemini import GeminiClient
 
         llm = GeminiClient()
 
-    edition, updated_memory = build_edition(clusters, memory, date, llm)
+    edition, updated_memory = build_edition(clusters, memory, date, llm, now=now)
 
     editions_dir.mkdir(parents=True, exist_ok=True)
     out = editions_dir / f"{date}.json"

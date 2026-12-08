@@ -15,49 +15,69 @@ from pipeline.models import TOPIC_IDS, TOPIC_LABELS, Cluster
 
 logger = logging.getLogger(__name__)
 
-ANNOTATE_MODEL = "gemini-3.1-flash-lite"
-EDITORIAL_MODEL = "gemini-3.1-flash-lite"
+PRIMARY_MODEL = "gemini-3.1-flash-lite"
+# A different model family member has separate capacity, so it usually answers while
+# the primary is overloaded. The "-latest" alias survives model retirements.
+FALLBACK_MODEL = "gemini-flash-latest"
 
-# Gemini answers "503 UNAVAILABLE: model is experiencing high demand" often enough
-# to fail roughly one daily run in eight. Retrying re-sends the same request; the
-# pipeline still makes at most two logical calls per day (annotate + editorial),
-# each with up to MAX_ATTEMPTS tries. Other 4xx (bad schema, auth, missing model)
-# never succeed on retry, so they fail immediately.
-MAX_ATTEMPTS = 3
-BACKOFF_BASE_SECONDS = 5.0
+# Gemini's 503 "model is experiencing high demand" spells last minutes, not seconds:
+# 3 tries within ~15 s lost 11 editions. Each logical call now retries for up to
+# RETRY_BUDGET_SECONDS of sleeping, then moves to FALLBACK_MODEL with a fresh budget.
+# Other 4xx (bad schema, auth) never succeed on retry, so they fail immediately.
+RETRY_BUDGET_SECONDS = 600.0
+BACKOFF_BASE_SECONDS = 10.0
+MAX_BACKOFF_SECONDS = 160.0
 TRANSIENT_STATUS_CODES = frozenset({429, 500, 502, 503, 504})
+# 404 means the model id was retired or renamed; the fallback may still exist.
+FALLBACK_STATUS_CODES = TRANSIENT_STATUS_CODES | {404}
+
+
+def _api_code(error: Exception) -> int | None:
+    from google.genai import errors
+
+    return error.code if isinstance(error, errors.APIError) else None
 
 
 def is_transient(error: Exception) -> bool:
-    from google.genai import errors
+    return _api_code(error) in TRANSIENT_STATUS_CODES
 
-    return isinstance(error, errors.APIError) and error.code in TRANSIENT_STATUS_CODES
+
+def backoff_delay(attempt: int) -> float:
+    delay = min(MAX_BACKOFF_SECONDS, BACKOFF_BASE_SECONDS * 2 ** (attempt - 1))
+    return delay + random.uniform(0, BACKOFF_BASE_SECONDS)
 
 
 def call_with_retry(
     call: Callable[[], Any],
     *,
-    attempts: int = MAX_ATTEMPTS,
+    budget_seconds: float = RETRY_BUDGET_SECONDS,
     sleep: Callable[[float], None] = time.sleep,
 ) -> Any:
-    """Run `call`, retrying transient Gemini errors with exponential backoff + jitter."""
-    for attempt in range(1, attempts + 1):
+    """Run `call`, retrying transient Gemini errors with capped exponential backoff.
+
+    Gives up (re-raising the last error) once the next sleep would exceed the budget.
+    """
+    waited = 0.0
+    attempt = 0
+    while True:
+        attempt += 1
         try:
             return call()
         except Exception as error:
-            if attempt == attempts or not is_transient(error):
+            if not is_transient(error):
                 raise
-            delay = BACKOFF_BASE_SECONDS * 2 ** (attempt - 1)
-            delay += random.uniform(0, BACKOFF_BASE_SECONDS)
+            delay = backoff_delay(attempt)
+            if waited + delay > budget_seconds:
+                raise
             logger.warning(
-                "Gemini transient error (attempt %d/%d), retrying in %.1fs: %s",
+                "Gemini transient error (attempt %d, %.0fs waited), retrying in %.1fs: %s",
                 attempt,
-                attempts,
+                waited,
                 delay,
                 error,
             )
             sleep(delay)
-    raise AssertionError("unreachable")
+            waited += delay
 
 
 class MissingApiKeyError(RuntimeError):
@@ -132,6 +152,8 @@ class GeminiClient:
         *,
         client: Any = None,
         sleep: Callable[[float], None] = time.sleep,
+        model: str = PRIMARY_MODEL,
+        fallback_model: str | None = FALLBACK_MODEL,
     ) -> None:
         if client is None:
             from google import genai
@@ -139,16 +161,39 @@ class GeminiClient:
             client = genai.Client(api_key=api_key or load_api_key(REPO_ROOT / ".env"))
         self._client = client
         self._sleep = sleep
+        self.model = model
+        self._fallback_model = fallback_model
+        self.models_used: list[str] = []
+
+    def _call_model(self, model: str, kwargs: dict[str, Any]) -> Any:
+        response = call_with_retry(
+            lambda: self._client.models.generate_content(model=model, **kwargs),
+            sleep=self._sleep,
+        )
+        self.models_used.append(model)
+        return response
 
     def _generate(self, **kwargs: Any) -> Any:
-        return call_with_retry(
-            lambda: self._client.models.generate_content(**kwargs), sleep=self._sleep
-        )
+        try:
+            return self._call_model(self.model, kwargs)
+        except Exception as error:
+            fallback = self._fallback_model
+            if not fallback or fallback == self.model:
+                raise
+            if _api_code(error) not in FALLBACK_STATUS_CODES:
+                raise
+            logger.warning(
+                "Gemini %s unavailable (%s); switching to %s", self.model, error, fallback
+            )
+            # Sticky for the rest of the run: the second call should not re-wait
+            # ten minutes on a model that just failed.
+            self.model = fallback
+            self._fallback_model = None
+            return self._call_model(fallback, kwargs)
 
     def annotate_clusters(self, clusters: list[Cluster]) -> list[ClusterAnnotation]:
         payload = json.dumps([_cluster_payload(c) for c in clusters], indent=1)
         response = self._generate(
-            model=ANNOTATE_MODEL,
             contents=ANNOTATE_PROMPT + payload,
             config={
                 "response_mime_type": "application/json",
@@ -172,7 +217,6 @@ class GeminiClient:
             for c in clusters
         ]
         response = self._generate(
-            model=EDITORIAL_MODEL,
             contents=EDITORIAL_PROMPT + json.dumps(stories, indent=1),
             config={
                 "response_mime_type": "application/json",

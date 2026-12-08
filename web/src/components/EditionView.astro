@@ -1,6 +1,6 @@
 ---
 import StoryCard from "./StoryCard.astro";
-import { TOPIC_LABELS, formatDate, type Edition } from "../lib/editions";
+import { TOPIC_LABELS, formatDate, formatUpdated, type Edition } from "../lib/editions";
 
 interface Props {
   edition: Edition;
@@ -8,12 +8,18 @@ interface Props {
 
 const { edition } = Astro.props;
 const sectionEntries = Object.entries(edition.sections);
+const updated = formatUpdated(edition.generated_at);
 ---
 
 <article>
   <header>
     <p class="text-sm font-medium uppercase tracking-wide text-amber-700">
       {formatDate(edition.date)}
+      {updated && (
+        <span class="ml-2 normal-case tracking-normal text-stone-500" data-updated>
+          Updated <time datetime={edition.generated_at}>{updated}</time>
+        </span>
+      )}
     </p>
     <p class="mt-2 text-lg leading-relaxed text-stone-700">{edition.intro}</p>
   </header>

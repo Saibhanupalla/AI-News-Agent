@@ -1,17 +1,24 @@
-# Daily briefing. 00:00 UTC = 05:30 IST.
-# GitHub only lists a workflow after it parses cleanly; this file avoids the
-# `inputs` context (unreliable on schedule-only workflows) so it actually appears.
+# Daily briefing. Target 07:00 IST (01:30 UTC); GitHub starts scheduled runs late, often
+# by hours, so two later retry slots rebuild the day only if its edition is still missing.
+# GitHub only lists a workflow after it parses cleanly; this file reads inputs via
+# `github.event.inputs` (empty on schedule) rather than the `inputs` context.
 name: Daily edition
 
 on:
   workflow_dispatch:
     inputs:
+      date:
+        description: Backfill a specific day (YYYY-MM-DD). Leave empty for today (UTC).
+        type: string
+        default: ""
       dry_run:
         description: Dry run — stop after the quality gate (no LLM, no commit)
         type: boolean
         default: false
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "30 1 * * *"
+    - cron: "30 5 * * *"
+    - cron: "30 11 * * *"
 
 permissions:
   contents: write
@@ -23,21 +30,37 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # Worst case: two Gemini calls, each backing off ~10 min per model.
+    timeout-minutes: 60
     env:
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+      INPUT_DATE: ${{ github.event.inputs.date }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
 
       - name: Sync dependencies
         run: uv sync --frozen
 
+      - name: Resolve edition date
+        run: |
+          DATE="${INPUT_DATE:-$(date -u +%F)}"
+          if ! [[ "$DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "::error::date input must be YYYY-MM-DD, got '$DATE'"
+            exit 1
+          fi
+          echo "EDITION_DATE=$DATE" >> "$GITHUB_ENV"
+          if [ -f "data/editions/$DATE.json" ]; then
+            echo "EDITION_EXISTS=true" >> "$GITHUB_ENV"
+            echo "Edition for $DATE already exists; this run is a no-op."
+          fi
+
       - name: Guard - API key must exist for a real run
-        if: ${{ env.DRY_RUN != 'true' }}
+        if: ${{ env.DRY_RUN != 'true' && env.EDITION_EXISTS != 'true' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -48,16 +71,36 @@ jobs:
 
       - name: Dry run (feeds of the day, no LLM, no commit)
         if: ${{ env.DRY_RUN == 'true' }}
-        run: uv run python -m pipeline run --date today --no-llm
+        run: uv run python -m pipeline run --date "$EDITION_DATE" --no-llm
 
-      - name: Build today's edition
-        if: ${{ env.DRY_RUN != 'true' }}
+      - name: Build the edition
+        if: ${{ env.DRY_RUN != 'true' && env.EDITION_EXISTS != 'true' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: uv run python -m pipeline run --date today
+        run: uv run python -m pipeline run --date "$EDITION_DATE" --if-missing
+
+      - name: Validate edition JSON
+        if: ${{ env.DRY_RUN != 'true' && env.EDITION_EXISTS != 'true' }}
+        run: uv run python -m pipeline validate "data/editions/$EDITION_DATE.json"
+
+      - uses: actions/setup-node@v7
+        if: ${{ env.DRY_RUN != 'true' && env.EDITION_EXISTS != 'true' }}
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build the site with the new edition
+        if: ${{ env.DRY_RUN != 'true' && env.EDITION_EXISTS != 'true' }}
+        working-directory: web
+        env:
+          ASTRO_TELEMETRY_DISABLED: "1"
+        run: |
+          npm ci
+          npm run build
 
       - name: Commit edition and memory
-        if: ${{ env.DRY_RUN != 'true' }}
+        if: ${{ env.DRY_RUN != 'true' && env.EDITION_EXISTS != 'true' }}
         run: |
           git config user.name "briefing-bot"
           git config user.email "actions@github.com"
@@ -65,6 +108,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "nothing new to commit"
           else
-            git commit -m "Edition: $(date -u +%F)"
+            git commit -m "Edition: $EDITION_DATE"
+            git pull --rebase
             git push
           fi

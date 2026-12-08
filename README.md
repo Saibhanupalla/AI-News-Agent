@@ -1,5 +1,7 @@
 # AI News Agent
 
+[![CI](https://github.com/Saibhanupalla/AI-News-Agent/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Saibhanupalla/AI-News-Agent/actions/workflows/ci.yml)
+
 A daily AI/tech news briefing that runs itself for ~$0/month.
 
 Once a day, a pipeline pulls curated RSS feeds, collapses duplicate coverage into single
@@ -49,9 +51,10 @@ repository secrets, never in the repo.
 
 ## Going live (one-time setup)
 
-1. **GitHub**: create a repo and push. `.github/workflows/ci.yml` runs lint/tests on
-   every push; `.github/workflows/daily.yml` publishes an edition at 00:00 UTC
-   (05:30 IST) daily.
+1. **GitHub**: create a repo and push. `.github/workflows/ci.yml` runs lint, pytest, web
+   tests and the site build on every push and PR; `.github/workflows/daily.yml` publishes
+   an edition at 01:30 UTC (07:00 IST), with retry slots at 05:30 and 11:30 UTC that only
+   build the day if its edition is still missing.
 2. **Gemini key**: get a free key at [aistudio.google.com](https://aistudio.google.com),
    add it as the `GEMINI_API_KEY` repository secret (Settings > Secrets and variables >
    Actions).
@@ -67,12 +70,20 @@ repository secrets, never in the repo.
 - **Add or remove a feed**: edit `data/feeds.json` (name, url, `source_weight` 0-1,
   `max_age_hours`). Higher weight = more trusted. Watch the "feed health" log lines in
   the daily run and demote feeds with many drops.
-- **Rerun a day**: delete `data/editions/YYYY-MM-DD.json`, then
-  `uv run python -m pipeline run --date YYYY-MM-DD` (or dispatch the workflow).
+- **Backfill a missed day**: Actions tab > "Daily edition" > Run workflow, and enter the
+  day in the `date` field (`YYYY-MM-DD`). The run only uses articles published up to the
+  end of that day, so it works for recent gaps (feeds keep roughly a few days of items).
+  If that day's edition already exists the run does nothing.
+- **Rerun a day**: delete `data/editions/YYYY-MM-DD.json` and commit, then backfill it as
+  above, or run `uv run python -m pipeline run --date YYYY-MM-DD` locally.
 - **Dry run without a key**: `uv run python -m pipeline run --date today --no-llm`
   prints the clusters that survived the gates.
-- **Gemini errors**: the run makes two Gemini calls (annotate, then editorial). Each is
-  retried up to 3 attempts with exponential backoff + jitter on transient errors
-  (429, 500, 502, 503, 504); other 4xx errors fail the run immediately. A retry re-sends
-  the same request, so a day still costs two logical calls. If all attempts fail, the run
-  fails and no edition is committed; rerun the day as above.
+- **Validate editions**: `uv run python -m pipeline validate` schema-checks every file in
+  `data/editions/`. The daily workflow validates the new edition and builds the site
+  before committing; either failing aborts the commit.
+- **Gemini errors**: the run makes two Gemini calls (annotate, then editorial). Transient
+  errors (429, 500, 502, 503, 504) are retried with capped exponential backoff and jitter
+  (10 s, 20 s, 40 s ... up to 160 s) for up to ~10 minutes per call. If the primary model
+  (`gemini-3.1-flash-lite`) is still down, or has been retired (404), the run switches to
+  `gemini-flash-latest` for the rest of the day. Other 4xx errors fail immediately. If
+  both models fail, no edition is committed and a later retry slot tries again.

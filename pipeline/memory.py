@@ -44,7 +44,8 @@ def record_shipped(
         existing = by_event.get(event_key)
         if existing is not None:
             existing.urls = sorted(set(existing.urls) | set(cluster.urls))
-            existing.last_shipped = today
+            # A backfill of an older day must not move last_shipped backwards.
+            existing.last_shipped = max(existing.last_shipped, today)
             existing.last_summary = cluster.summary or existing.last_summary
             existing.was_must_know = existing.was_must_know or (
                 cluster.cluster_id in must_know_ids

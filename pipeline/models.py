@@ -131,7 +131,9 @@ class EditionItem(BaseModel):
 
 
 class Edition(BaseModel):
-    date: str  # YYYY-MM-DD
+    date: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
+    # UTC; absent on editions published before V2.
+    generated_at: datetime | None = None
     intro: str
     must_know: list[EditionItem]
     sections: dict[str, list[EditionItem]]  # topic_id -> items

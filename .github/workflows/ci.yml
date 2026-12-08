@@ -9,15 +9,18 @@ jobs:
   pipeline:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
 
       - name: Sync dependencies
         run: uv sync --frozen
+
+      - name: Python version
+        run: uv run python --version
 
       - name: Lint
         run: uv run ruff check pipeline tests
@@ -25,15 +28,20 @@ jobs:
       - name: Test (no network, no LLM)
         run: uv run pytest
 
+      - name: Validate every committed edition
+        run: uv run python -m pipeline validate
+
   web:
     runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: web
+    env:
+      ASTRO_TELEMETRY_DISABLED: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -42,12 +50,8 @@ jobs:
       - name: Install
         run: npm ci
 
-      - name: Build
-        run: npm run build
-        env:
-          ASTRO_TELEMETRY_DISABLED: "1"
-
-      - name: Test build output
+      - name: Test (builds against web/test/fixtures)
         run: npm test
-        env:
-          ASTRO_TELEMETRY_DISABLED: "1"
+
+      - name: Build the real site
+        run: npm run build

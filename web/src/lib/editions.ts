@@ -20,6 +20,7 @@ export interface EditionItem {
 
 export interface Edition {
   date: string;
+  generated_at?: string | null;
   intro: string;
   must_know: EditionItem[];
   sections: Record<string, EditionItem[]>;
@@ -37,10 +38,10 @@ export const TOPIC_LABELS: Record<string, string> = {
   "big-tech": "Big Tech",
 };
 
-// EDITIONS_DIR env override exists so tests can build against an empty directory.
-const EDITIONS_DIR =
-  process.env.EDITIONS_DIR ??
-  fileURLToPath(new URL("../../../data/editions", import.meta.url));
+// DATA_DIR lets tests build against a fixture data tree instead of the live editions.
+export const DATA_DIR =
+  process.env.DATA_DIR ?? fileURLToPath(new URL("../../../data", import.meta.url));
+const EDITIONS_DIR = path.join(DATA_DIR, "editions");
 
 export function listEditionDates(): string[] {
   if (!existsSync(EDITIONS_DIR)) return [];
@@ -59,6 +60,23 @@ export function loadEdition(date: string): Edition {
 export function latestEdition(): Edition | null {
   const [latest] = listEditionDates();
   return latest ? loadEdition(latest) : null;
+}
+
+export const DISPLAY_TIMEZONE = "Asia/Kolkata";
+export const DISPLAY_TIMEZONE_LABEL = "IST";
+
+/** "07:02 IST" from a UTC ISO timestamp, or null for pre-V2 editions without one. */
+export function formatUpdated(generatedAt: string | null | undefined): string | null {
+  if (!generatedAt) return null;
+  const when = new Date(generatedAt);
+  if (Number.isNaN(when.getTime())) return null;
+  const time = when.toLocaleTimeString("en-GB", {
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+    timeZone: DISPLAY_TIMEZONE,
+  });
+  return `${time} ${DISPLAY_TIMEZONE_LABEL}`;
 }
 
 export function formatDate(date: string): string {

@@ -21,6 +21,16 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Stop after the quality gate (no GEMINI_API_KEY needed)",
     )
+    run.add_argument(
+        "--if-missing",
+        action="store_true",
+        help="Do nothing if that day's edition already exists (safe for retry runs)",
+    )
+
+    validate = sub.add_parser("validate", help="Schema-check edition JSON files")
+    validate.add_argument(
+        "paths", nargs="*", help="Edition files (default: every file in data/editions)"
+    )
 
     return parser
 

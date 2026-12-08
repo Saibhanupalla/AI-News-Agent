@@ -4,6 +4,45 @@ All notable changes to this project. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); newest first. Dates are UTC
 commit dates. The daily bot's `Edition: YYYY-MM-DD` commits are summarized per month.
 
+## 2026-12-08 — V2 M1: green and reliable
+
+### Fixed
+
+- **CI red since Nov 30** (CI-1, CI-2). Web build tests asserted "golden" content from
+  `data/editions/2026-08-24.json`, which the first bot run overwrote with the real
+  edition, and the home page renders the latest edition anyway. The golden edition now
+  lives in `web/test/fixtures/data/editions/` and `npm test` builds the site into a temp
+  dir with `DATA_DIR` pointing at that fixture tree. The real `2026-08-24.json` is the
+  bot's edition and stays as is.
+- **11 missed days from Gemini 503s** (REL-1). Retries now back off 10 s, 20 s, 40 s ...
+  capped at 160 s, for up to ~10 minutes per call, then switch to a fallback model
+  (`gemini-flash-latest`) for the rest of the run. A 404 on the primary model (retired
+  id) also falls back. 400/401/403 still fail fast.
+
+### Added
+
+- Retry runs (REL-2): cron slots at 01:30 UTC (07:00 IST, the new publish target), 05:30
+  and 11:30 UTC. `pipeline run --if-missing` makes later slots a no-op once the day's
+  edition exists; the workflow also skips every LLM/commit step in that case.
+- Backfill (REL-3): `workflow_dispatch` input `date`. Gates judge freshness against the
+  end of that day and ignore articles published after it.
+- `generated_at` (UTC ISO) on every new edition (REL-4); the site shows
+  "Updated 07:02 IST" on home and edition pages. Pre-V2 editions omit it.
+- `pipeline validate [paths]` (REL-5). The daily workflow validates the new edition
+  against the Pydantic schema and runs `npm run build` before committing; either failing
+  aborts the commit. CI also validates every committed edition.
+- `.python-version` = 3.12 (REL-6). Actions moved to Node 24 runtimes:
+  `actions/checkout@v7`, `actions/setup-node@v7`, `astral-sh/setup-uv@v10.4.2` (setup-uv
+  no longer publishes a moving major tag).
+- CI badge in README (CI-3). CI runs ruff, pytest, edition validation, web tests and the
+  real site build on every push and PR.
+
+### Verified
+
+- `uv run pytest`: 92 passed (77 before; 2 network/LLM tests deselected).
+- `uv run ruff check pipeline tests`: clean. `actionlint` on both workflows: clean.
+- `npm test` (web): 15 passed, built from the fixture only. `npm run build`: 97 pages.
+
 ## 2026-11-30
 
 ### Fixed

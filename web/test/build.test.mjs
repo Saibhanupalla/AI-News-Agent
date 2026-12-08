@@ -1,6 +1,7 @@
-// Build-output tests (PHASES phase 7). Run with: npm test
-// Requires `npm run build` to have produced dist/ from the committed golden edition.
-import { test } from "node:test";
+// Build-output tests. Run with: npm test
+// Builds the site into a temp dir from web/test/fixtures/data, never from data/editions,
+// so real daily editions can't break these assertions.
+import { before, test } from "node:test";
 import assert from "node:assert/strict";
 import { execSync } from "node:child_process";
 import { existsSync, readFileSync, mkdtempSync, readdirSync } from "node:fs";
@@ -9,11 +10,27 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const WEB_ROOT = fileURLToPath(new URL("..", import.meta.url));
-const DIST = path.join(WEB_ROOT, "dist");
+const FIXTURE_DATA = fileURLToPath(new URL("./fixtures/data", import.meta.url));
 const GOLDEN_DATE = "2026-08-24";
 
+function buildSite(dataDir) {
+  const outDir = mkdtempSync(path.join(tmpdir(), "brief-dist-"));
+  execSync(`npx astro build --outDir ${JSON.stringify(outDir)}`, {
+    cwd: WEB_ROOT,
+    env: { ...process.env, DATA_DIR: dataDir, ASTRO_TELEMETRY_DISABLED: "1" },
+    stdio: "pipe",
+  });
+  return outDir;
+}
+
+let dist;
+
+before(() => {
+  dist = buildSite(FIXTURE_DATA);
+});
+
 function distHtml(...segments) {
-  return readFileSync(path.join(DIST, ...segments), "utf-8");
+  return readFileSync(path.join(dist, ...segments), "utf-8");
 }
 
 test("home page renders Must know stories from the golden edition", () => {
@@ -35,6 +52,13 @@ test("continuing stories are labeled as updates", () => {
   assert.match(html, /Update/);
 });
 
+test("home and edition pages show when the edition was generated, in IST", () => {
+  for (const page of [["index.html"], ["edition", GOLDEN_DATE, "index.html"]]) {
+    const html = distHtml(...page);
+    assert.match(html, /Updated <time datetime="2026-08-24T01:32:00Z">07:02 IST<\/time>/);
+  }
+});
+
 test("archive lists the golden edition date", () => {
   const html = distHtml("archive", "index.html");
   assert.match(html, /August 24, 2026/);
@@ -42,7 +66,7 @@ test("archive lists the golden edition date", () => {
 });
 
 test("edition permalink page was built", () => {
-  assert.ok(existsSync(path.join(DIST, "edition", GOLDEN_DATE, "index.html")));
+  assert.ok(existsSync(path.join(dist, "edition", GOLDEN_DATE, "index.html")));
 });
 
 test("onboarding dialog and settings button ship with the home page", () => {
@@ -54,17 +78,7 @@ test("onboarding dialog and settings button ship with the home page", () => {
 });
 
 test("build with zero editions shows empty state instead of crashing", () => {
-  const emptyDir = mkdtempSync(path.join(tmpdir(), "no-editions-"));
-  const outDir = mkdtempSync(path.join(tmpdir(), "empty-dist-"));
-  execSync(`npx astro build --outDir ${JSON.stringify(outDir)}`, {
-    cwd: WEB_ROOT,
-    env: {
-      ...process.env,
-      EDITIONS_DIR: emptyDir,
-      ASTRO_TELEMETRY_DISABLED: "1",
-    },
-    stdio: "pipe",
-  });
+  const outDir = buildSite(mkdtempSync(path.join(tmpdir(), "no-data-")));
   const html = readFileSync(path.join(outDir, "index.html"), "utf-8");
   assert.match(html, /No edition yet/);
   assert.ok(readdirSync(outDir).length > 0);
