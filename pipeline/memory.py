@@ -1,5 +1,10 @@
-"""Rolling 7-day story memory: what we already shipped, so we never reship it."""
+"""Story memory.
 
+Two stores: a rolling 7-day memory of events (for update detection), and a permanent
+ledger of every URL ever shipped, so an old post resurfacing in a feed never reships.
+"""
+
+import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -64,6 +69,45 @@ def record_shipped(
             by_event[event_key] = entry
 
     return memory
+
+
+def rebuild_ledger(editions_dir: Path) -> dict[str, str]:
+    """Shipped-URL ledger reconstructed from every published edition (oldest date wins)."""
+    ledger: dict[str, str] = {}
+    for path in sorted(editions_dir.glob("*.json")):
+        payload = json.loads(path.read_text())
+        date = payload.get("date", path.stem)
+        items = [*payload.get("must_know", []), *payload.get("continuing", [])]
+        for section in payload.get("sections", {}).values():
+            items.extend(section)
+        for item in items:
+            for source in item.get("sources", []):
+                url = source.get("url")
+                if url:
+                    ledger.setdefault(url, date)
+    return ledger
+
+
+def load_ledger(path: Path, editions_dir: Path | None = None) -> dict[str, str]:
+    """Canonical URL -> first date shipped. Seeded from past editions when missing."""
+    if path.exists():
+        return dict(json.loads(path.read_text())["urls"])
+    if editions_dir is not None and editions_dir.exists():
+        return rebuild_ledger(editions_dir)
+    return {}
+
+
+def save_ledger(ledger: dict[str, str], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {"urls": dict(sorted(ledger.items()))}
+    path.write_text(json.dumps(payload, indent=1) + "\n")
+
+
+def record_ledger(ledger: dict[str, str], clusters: list[Cluster], today: str) -> dict[str, str]:
+    for cluster in clusters:
+        for url in cluster.urls:
+            ledger.setdefault(url, today)
+    return ledger
 
 
 def memory_urls(memory: StoryMemory) -> set[str]:

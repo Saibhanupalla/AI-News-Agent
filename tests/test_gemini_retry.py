@@ -61,7 +61,7 @@ def make_client(models: FakeModels) -> tuple[GeminiClient, list[float]]:
 
 
 DECISION = EditorialDecision(
-    intro="A launch and a ruling.", must_know_cluster_ids=["c1"], section_order=[]
+    headline="A launch and a ruling.", must_know_cluster_ids=["c1"], section_order=[]
 )
 
 
@@ -181,6 +181,17 @@ def test_non_api_errors_are_not_retried() -> None:
         client.editorial([make_cluster()])
     assert len(models.calls) == 1
     assert sleeps == []
+
+
+def test_editorial_prompt_bans_formulaic_openings_and_carries_retry_feedback() -> None:
+    models = FakeModels(parsed=DECISION)
+    client, _ = make_client(models)
+    client.editorial([make_cluster()])
+    client.editorial([make_cluster()], feedback='"Today\'s news" - banned opening.')
+    first, retry = (str(c["contents"]) for c in models.calls)
+    assert "Never open with \"Today\"" in first
+    assert "rejected" not in first
+    assert "Today's news\" - banned opening." in retry
 
 
 def test_happy_path_makes_exactly_one_call_per_stage() -> None:

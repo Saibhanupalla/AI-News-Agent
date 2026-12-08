@@ -4,6 +4,66 @@ All notable changes to this project. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); newest first. Dates are UTC
 commit dates. The daily bot's `Edition: YYYY-MM-DD` commits are summarized per month.
 
+## 2026-12-08 — V2 M2: editorial quality
+
+### Fixed
+
+- **Repeated stories** (ED-1, ED-2). 222 of 1,198 shipped URLs had appeared in more than
+  one edition, one OpenAI post in 10. Two causes, two fixes: lab blogs publish their
+  full history, so items older than the feed's `max_age_hours` are now dropped at ingest
+  (a live dry run dropped 1,447 old OpenAI posts, 928 Hugging Face, 292 Anthropic);
+  and a permanent ledger, `data/memory/shipped_urls.json` (URL -> first date), drops
+  any cluster whose URLs have all shipped before, however long ago. The ledger is seeded
+  from all 95 editions (1,198 URLs) and rebuilt from editions if missing. The 7-day
+  memory stays for update detection.
+- **One source dominating** (ED-3). At most 3 stories per lead publisher per edition,
+  the highest reader-value ones kept; the quality gate pre-caps at 6 so tokens are not
+  spent on stories that cannot run.
+- **Feed names shown as sources** (ED-5). Articles now carry a `publisher`. Direct
+  feeds use a configured name ("OpenAI", not "OpenAI Blog"). Aggregators (HN, Google
+  News) credit the linked site: HN items via `data/publishers.json` (domain -> name,
+  unknown domains shown as the bare domain), Google News items via the item's
+  `<source>` with the " - Publisher" title suffix stripped (which also helps
+  clustering). Old-style Google News ids are decoded to the article URL; current opaque
+  ids cannot be resolved offline and keep the Google link with the real publisher name.
+  Distinct-source counts (multi-source bonus) now count publishers, not feeds; feed
+  health still counts feeds.
+- **Padded Must know** (ED-6). The lead story always runs; Must know slots 2 and 3 need
+  reader value >= 0.75. The editor is asked for 1-3 picks and the old "fill to 3 from
+  anything" fallback is gone.
+- **Formulaic intros** (ED-7). 88 of 95 intros began "Today's...". The editorial call
+  now returns a `headline`: one sentence, <= 25 words. A headline that opens with
+  banned framing ("Today", "This week", "In AI news", "The AI landscape"...), runs long
+  or has two sentences is rejected and retried once with the reason; a second failure
+  falls back to the lead story's title. Editions keep a legacy `intro` field for
+  pre-V2 files; the schema requires one of the two.
+- **HTML in LLM input** (ED-8). Titles and snippets are converted to plain text at
+  ingest (tags, scripts, entities); arXiv's "Announce Type" prefix and hnrss's
+  link/points boilerplate are removed.
+
+### Changed
+
+- Sources (ED-4): added Anthropic (community mirror; Anthropic has no RSS), Meta
+  (engineering.fb.com ML feed; ai.meta.com has no working RSS), arXiv cs.AI and cs.CL
+  (15 items each, revisions skipped), Tech Policy Press and the EU AI Act Newsletter
+  for policy; replaced VentureBeat (429 on every run) with The Decoder. Every feed has
+  a `notes` field on its origin and terms.
+- Edition items carry a slugged `event_key` (for permalinks in M4). Updates keep the
+  key of the event they continue.
+
+### Verified
+
+- `uv run pytest`: 125 passed (31 new in `tests/test_editorial.py`, one per acceptance
+  criterion: 30-day-old URL not reshipped, old-dated entry dropped, 6 OpenAI -> 3,
+  1 strong story -> 1 Must know, banned openings rejected and retried, HTML stripped,
+  HN/Google News publishers).
+- `uv run ruff check pipeline tests`: clean. `pipeline validate`: 95 editions valid.
+- Live `pipeline run --date today --no-llm` (manual, not in tests): 16 feeds, 197
+  articles after the age filter, 15 clusters through the gates; all new feeds appear in
+  the ingest/feed-health log (arXiv cs.CL returned an empty feed that day).
+- Web: `npm test` 15 passed; `npm run build` clean (the site shows `headline`, falling
+  back to `intro`).
+
 ## 2026-12-08 — V2 M1: green and reliable
 
 ### Fixed

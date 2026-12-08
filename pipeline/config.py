@@ -8,8 +8,10 @@ from pipeline.models import Feed
 REPO_ROOT = Path(__file__).parent.parent
 DATA_DIR = REPO_ROOT / "data"
 FEEDS_PATH = DATA_DIR / "feeds.json"
+PUBLISHERS_PATH = DATA_DIR / "publishers.json"
 EDITIONS_DIR = DATA_DIR / "editions"
 MEMORY_PATH = DATA_DIR / "memory" / "recent_stories.json"
+LEDGER_PATH = DATA_DIR / "memory" / "shipped_urls.json"
 RAW_DIR = DATA_DIR / "raw"
 
 

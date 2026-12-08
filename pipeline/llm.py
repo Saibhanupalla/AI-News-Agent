@@ -28,7 +28,7 @@ class ClusterAnnotation(BaseModel):
 class EditorialDecision(BaseModel):
     """Edition-level judgment from the LLM (batch 2)."""
 
-    intro: str
+    headline: str
     must_know_cluster_ids: list[str]
     section_order: list[str]
 
@@ -38,6 +38,9 @@ class LLMClient(Protocol):
         """One batched call: tag, summarize, and score every cluster."""
         ...
 
-    def editorial(self, clusters: list[Cluster]) -> EditorialDecision:
-        """One call: pick top stories, order sections, write the intro."""
+    def editorial(self, clusters: list[Cluster], feedback: str = "") -> EditorialDecision:
+        """One call: pick top stories, order sections, write the headline of the day.
+
+        `feedback` explains why a previous headline was rejected, for the one retry.
+        """
         ...

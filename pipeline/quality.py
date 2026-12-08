@@ -114,16 +114,34 @@ class FeedHealth:
         self.counts: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
 
     def record(self, cluster: Cluster, reason: DropReason) -> None:
-        for source in cluster.sources:
-            self.counts[source][reason.value] += 1
+        for feed in cluster.feeds:
+            self.counts[feed][reason.value] += 1
 
     def as_dict(self) -> dict[str, dict[str, int]]:
         return {source: dict(reasons) for source, reasons in self.counts.items()}
 
 
+def cap_per_source(
+    clusters: list[Cluster], limit: int
+) -> tuple[list[Cluster], list[Cluster]]:
+    """Keep at most `limit` clusters per lead publisher, preserving order."""
+    counts: dict[str, int] = defaultdict(int)
+    kept: list[Cluster] = []
+    overflow: list[Cluster] = []
+    for cluster in clusters:
+        publisher = cluster.lead_publisher
+        if counts[publisher] >= limit:
+            overflow.append(cluster)
+            continue
+        counts[publisher] += 1
+        kept.append(cluster)
+    return kept, overflow
+
+
 def apply_quality(
     clusters: list[Cluster],
     health: FeedHealth | None = None,
+    max_per_source: int | None = None,
 ) -> tuple[list[Cluster], list[tuple[Cluster, DropReason]]]:
     health = health or FeedHealth()
     kept: list[Cluster] = []
@@ -146,6 +164,11 @@ def apply_quality(
         logger.info("quality drop [%s]: %s", reason.value, cluster.title)
 
     kept.sort(key=lambda c: c.quality_score, reverse=True)
+    if max_per_source is not None:
+        kept, overflow = cap_per_source(kept, max_per_source)
+        for cluster in overflow:
+            dropped.append((cluster, DropReason.SOURCE_CAP))
+            health.record(cluster, DropReason.SOURCE_CAP)
     if len(kept) > MAX_CLUSTERS:
         for overflow in kept[MAX_CLUSTERS:]:
             dropped.append((overflow, DropReason.LOW_QUALITY))

@@ -55,7 +55,7 @@ def build_fixture_world():
             ),
         },
         decision=EditorialDecision(
-            intro="A big launch and a policy milestone lead today.",
+            headline="OpenAI launches GPT-6 as the EU approves AI liability rules.",
             must_know_cluster_ids=[gpt6.cluster_id, policy.cluster_id],
             section_order=["foundation-models", "policy", "tools"],
         ),
@@ -81,7 +81,8 @@ def test_edition_schema_is_complete() -> None:
     edition, _ = build_edition(clusters, StoryMemory(), FROZEN_TODAY, fake)
 
     assert edition.date == FROZEN_TODAY
-    assert edition.intro
+    assert edition.headline
+    assert edition.generated_at is not None
     assert edition.must_know
     for item in edition.must_know:
         assert item.title and item.summary
@@ -119,7 +120,7 @@ def test_possible_update_with_new_fact_ships_as_continuing_not_must_know() -> No
             fresh.cluster_id: annotation(fresh.cluster_id, event_key="fresh-launch"),
         },
         decision=EditorialDecision(
-            intro="Fixture intro for the day.",
+            headline="A fresh launch leads while the chip export saga widens.",
             must_know_cluster_ids=[saga.cluster_id, fresh.cluster_id],
             section_order=["foundation-models"],
         ),
@@ -165,6 +166,7 @@ def test_build_and_write_edition_writes_valid_json(data_dir: Path) -> None:
         llm=fake,
         editions_dir=data_dir / "editions",
         memory_path=data_dir / "memory" / "recent_stories.json",
+        ledger_path=data_dir / "memory" / "shipped_urls.json",
     )
     assert out.name == f"{FROZEN_TODAY}.json"
     edition = Edition.model_validate(json.loads(out.read_text()))

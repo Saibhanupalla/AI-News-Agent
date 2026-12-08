@@ -24,6 +24,7 @@ def offline_world(monkeypatch: pytest.MonkeyPatch, data_dir: Path) -> Path:
     stub = StubFetcher({TECH_PRESS.url: fixture_feed("tech_press.xml")})
     monkeypatch.setattr(pipeline.run, "EDITIONS_DIR", data_dir / "editions")
     monkeypatch.setattr(pipeline.run, "MEMORY_PATH", data_dir / "memory" / "recent.json")
+    monkeypatch.setattr(pipeline.run, "LEDGER_PATH", data_dir / "memory" / "shipped.json")
     monkeypatch.setattr(pipeline.run, "load_feeds", lambda: [TECH_PRESS])
     monkeypatch.setattr(pipeline.run, "HttpxFetcher", lambda: stub)
     monkeypatch.setattr(pipeline.gemini, "GeminiClient", FakeLLM)
@@ -96,6 +97,7 @@ def test_validate_accepts_a_good_edition(tmp_path: Path) -> None:
     "broken",
     [
         {k: v for k, v in GOOD.items() if k != "intro"},
+        {**GOOD, "intro": "", "headline": "  "},
         {**GOOD, "must_know": [{"title": "no other fields"}]},
         {**GOOD, "date": "08/12/2026"},
         {**GOOD, "sections": []},

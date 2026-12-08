@@ -126,17 +126,24 @@ Rules:
   "opinion", or "evergreen" (listicle/how-to/undated content).
 - novelty: 0-1, how new this is versus the previous_summary if one is given.
 - reader_value: 0-1, how much a reader who chose AI/tech news would want this today.
-- event_key: short-slug for the underlying event, e.g. "openai-gpt6-launch".
+- event_key: lowercase-hyphenated slug for the underlying event, e.g. "openai-gpt6-launch".
+  If previous_summary is given, keep the event it describes in mind: the same event
+  must get the same slug on every day it is covered.
 - update_delta: ONLY for clusters with freshness "possible_update": one sentence stating
   the genuinely new fact versus previous_summary. If there is no new fact, return "".
 
 Clusters:
 """
 
-EDITORIAL_PROMPT = """You are finalizing today's AI/tech briefing.
+EDITORIAL_PROMPT = """You are the front-page editor of a daily AI/tech briefing.
 Given the annotated stories below, return:
-- intro: exactly 2-3 short sentences framing the day, plain language, no hashtags.
-- must_know_cluster_ids: the 3 most important cluster_ids (fewer if fewer stories).
+- headline: the headline of the day. ONE sentence, at most 25 words, stating the most
+  important thing that happened, like a newspaper splash: subject, verb, fact.
+  Example: "OpenAI ships GPT-6 as Brussels signs off on AI liability rules."
+  Never open with "Today", "Today's", "This week", "In AI news" or similar framing,
+  never address the reader, no hype words, no hashtags, no emoji.
+- must_know_cluster_ids: the 1-3 genuinely important cluster_ids, most important first.
+  Pick fewer on a quiet day; never pad the list with minor stories.
 - section_order: the topic_ids present, ordered by today's importance.
 
 Stories:
@@ -204,7 +211,7 @@ class GeminiClient:
         by_id = {a.cluster_id: a for a in annotations}
         return [by_id[c.cluster_id] for c in clusters if c.cluster_id in by_id]
 
-    def editorial(self, clusters: list[Cluster]) -> EditorialDecision:
+    def editorial(self, clusters: list[Cluster], feedback: str = "") -> EditorialDecision:
         stories = [
             {
                 "cluster_id": c.cluster_id,
@@ -216,8 +223,11 @@ class GeminiClient:
             }
             for c in clusters
         ]
+        contents = EDITORIAL_PROMPT + json.dumps(stories, indent=1)
+        if feedback:
+            contents += f"\n\nYour previous headline was rejected: {feedback} Write a new one."
         response = self._generate(
-            contents=EDITORIAL_PROMPT + json.dumps(stories, indent=1),
+            contents=contents,
             config={
                 "response_mime_type": "application/json",
                 "response_schema": EditorialDecision,

@@ -18,7 +18,7 @@ pipeline/        Python ETL (uv-managed)
 web/             Astro static site
 data/feeds.json  Curated RSS sources and weights
 data/editions/   One published edition JSON per day
-data/memory/     Rolling 7-day story memory (anti-repeat)
+data/memory/     7-day story memory (updates) + permanent shipped-URL ledger (no repeats)
 tests/           Pytest (hermetic: no live network, no live LLM)
 ```
 
@@ -68,8 +68,17 @@ repository secrets, never in the repo.
 ## Operations
 
 - **Add or remove a feed**: edit `data/feeds.json` (name, url, `source_weight` 0-1,
-  `max_age_hours`). Higher weight = more trusted. Watch the "feed health" log lines in
+  `max_age_hours`). Higher weight = more trusted. Optional: `publisher` (display name,
+  e.g. "OpenAI" for "OpenAI Blog"), `aggregator: true` for feeds that carry other
+  sites' links (the linked site is credited, via `data/publishers.json`), `max_items`
+  for firehose feeds, and `notes` for where the feed comes from and its terms. Items
+  older than `max_age_hours` are dropped at ingest. Watch the "feed health" log lines in
   the daily run and demote feeds with many drops.
+- **No repeats**: `data/memory/shipped_urls.json` records every URL ever published and
+  the date it first ran. A story whose links have all run before is never published
+  again. If the file is missing it is rebuilt from `data/editions/`.
+- **Source balance**: at most 3 stories per publisher per edition
+  (`MAX_STORIES_PER_SOURCE` in `pipeline/edition.py`); the most valuable ones win.
 - **Backfill a missed day**: Actions tab > "Daily edition" > Run workflow, and enter the
   day in the `date` field (`YYYY-MM-DD`). The run only uses articles published up to the
   end of that day, so it works for recent gaps (feeds keep roughly a few days of items).

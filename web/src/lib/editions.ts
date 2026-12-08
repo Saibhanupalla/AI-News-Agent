@@ -9,6 +9,7 @@ export interface EditionSource {
 
 export interface EditionItem {
   cluster_id: string;
+  event_key?: string;
   title: string;
   summary: string;
   why_it_matters: string;
@@ -21,7 +22,8 @@ export interface EditionItem {
 export interface Edition {
   date: string;
   generated_at?: string | null;
-  intro: string;
+  headline?: string;
+  intro?: string;
   must_know: EditionItem[];
   sections: Record<string, EditionItem[]>;
   continuing: EditionItem[];

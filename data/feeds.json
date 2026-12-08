@@ -4,61 +4,125 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "source_weight": 0.8,
-      "max_age_hours": 36
+      "max_age_hours": 36,
+      "notes": "Publisher's public RSS; headlines and excerpts, linked back."
     },
     {
       "name": "TechCrunch",
       "url": "https://techcrunch.com/feed/",
       "source_weight": 0.8,
-      "max_age_hours": 36
+      "max_age_hours": 36,
+      "notes": "Publisher's public RSS; headlines and excerpts, linked back."
     },
     {
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "source_weight": 0.8,
-      "max_age_hours": 36
+      "max_age_hours": 36,
+      "notes": "Publisher's public RSS; headlines and excerpts, linked back."
     },
     {
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/feed/",
       "source_weight": 0.85,
-      "max_age_hours": 48
+      "max_age_hours": 48,
+      "notes": "Publisher's public RSS; headlines and excerpts, linked back."
     },
     {
-      "name": "VentureBeat AI",
-      "url": "https://venturebeat.com/category/ai/feed/",
-      "source_weight": 0.7,
-      "max_age_hours": 36
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/feed/",
+      "source_weight": 0.75,
+      "max_age_hours": 36,
+      "notes": "AI-focused trade press; replaces VentureBeat, whose feed answered 429 on every run."
     },
     {
       "name": "OpenAI Blog",
+      "publisher": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "source_weight": 0.95,
-      "max_age_hours": 48
+      "max_age_hours": 48,
+      "notes": "Official feed. Publishes full history; old posts are dropped at ingest and by the shipped ledger."
+    },
+    {
+      "name": "Anthropic News",
+      "publisher": "Anthropic",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "source_weight": 0.95,
+      "max_age_hours": 48,
+      "notes": "Anthropic publishes no RSS; this is a community-maintained mirror of anthropic.com/news (github.com/Olshansk/rss-feeds, MIT). Links point to anthropic.com. Dates are day-precision."
     },
     {
       "name": "Google DeepMind Blog",
+      "publisher": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
       "source_weight": 0.95,
-      "max_age_hours": 48
+      "max_age_hours": 48,
+      "notes": "Official feed."
+    },
+    {
+      "name": "Meta Engineering: ML Applications",
+      "publisher": "Meta",
+      "url": "https://engineering.fb.com/category/ml-applications/feed/",
+      "source_weight": 0.85,
+      "max_age_hours": 48,
+      "notes": "Official Meta feed. ai.meta.com/blog has no working RSS."
     },
     {
       "name": "Hugging Face Blog",
+      "publisher": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "source_weight": 0.85,
-      "max_age_hours": 48
+      "max_age_hours": 48,
+      "notes": "Official feed."
+    },
+    {
+      "name": "arXiv cs.AI",
+      "publisher": "arXiv",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "source_weight": 0.6,
+      "max_age_hours": 48,
+      "max_items": 15,
+      "notes": "arXiv's announcement feed (free to use with attribution, one fetch a day). Title and abstract only; revisions of old papers are skipped."
+    },
+    {
+      "name": "arXiv cs.CL",
+      "publisher": "arXiv",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "source_weight": 0.6,
+      "max_age_hours": 48,
+      "max_items": 15,
+      "notes": "As cs.AI. Cross-listed papers dedupe by URL."
+    },
+    {
+      "name": "Tech Policy Press",
+      "url": "https://www.techpolicy.press/rss/feed.xml",
+      "source_weight": 0.8,
+      "max_age_hours": 48,
+      "max_items": 30,
+      "notes": "Nonprofit tech-policy publication; public RSS of its full archive, so it is capped and age-filtered."
+    },
+    {
+      "name": "EU AI Act Newsletter",
+      "url": "https://artificialintelligenceact.substack.com/feed",
+      "source_weight": 0.75,
+      "max_age_hours": 72,
+      "notes": "Biweekly newsletter from the Future of Life Institute on EU AI Act implementation; public Substack RSS."
     },
     {
       "name": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "source_weight": 0.6,
-      "max_age_hours": 24
+      "max_age_hours": 24,
+      "aggregator": true,
+      "notes": "hnrss.org community feed. Credited to the linked article's publisher."
     },
     {
       "name": "Google News: AI",
       "url": "https://news.google.com/rss/search?q=artificial+intelligence+when:1d&hl=en-US&gl=US&ceid=US:en",
       "source_weight": 0.5,
-      "max_age_hours": 24
+      "max_age_hours": 24,
+      "aggregator": true,
+      "notes": "Google News RSS is for personal, non-commercial use; fine for this demo, drop it if that changes. Credited to the item's <source> publisher."
     }
   ]
 }

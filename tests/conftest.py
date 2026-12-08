@@ -43,12 +43,14 @@ class FakeLLM:
     def __init__(
         self,
         annotations: dict[str, ClusterAnnotation] | None = None,
-        decision: EditorialDecision | None = None,
+        decision: EditorialDecision | list[EditorialDecision] | None = None,
     ) -> None:
         self._annotations = annotations or {}
-        self._decision = decision
+        # A list plays decisions in order (for headline-retry tests); the last repeats.
+        self._decisions = decision if isinstance(decision, list) else [decision]
         self.annotate_calls: list[list[str]] = []
         self.editorial_calls: list[list[str]] = []
+        self.editorial_feedback: list[str] = []
 
     def annotate_clusters(self, clusters: list[Cluster]) -> list[ClusterAnnotation]:
         self.annotate_calls.append([c.cluster_id for c in clusters])
@@ -60,13 +62,15 @@ class FakeLLM:
                 results.append(default_annotation(cluster))
         return results
 
-    def editorial(self, clusters: list[Cluster]) -> EditorialDecision:
+    def editorial(self, clusters: list[Cluster], feedback: str = "") -> EditorialDecision:
         self.editorial_calls.append([c.cluster_id for c in clusters])
-        if self._decision is not None:
-            return self._decision
+        self.editorial_feedback.append(feedback)
+        index = min(len(self.editorial_calls) - 1, len(self._decisions) - 1)
+        if self._decisions[index] is not None:
+            return self._decisions[index]
         ranked = sorted(clusters, key=lambda c: c.reader_value or 0, reverse=True)
         return EditorialDecision(
-            intro="Today's fixture briefing.",
+            headline="Fixture lab ships a model as regulators sign off on new rules.",
             must_know_cluster_ids=[c.cluster_id for c in ranked[:3]],
             section_order=[],
         )

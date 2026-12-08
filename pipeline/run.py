@@ -9,11 +9,12 @@ from pathlib import Path
 from pydantic import ValidationError
 
 from pipeline.cluster import cluster_articles
-from pipeline.config import EDITIONS_DIR, MEMORY_PATH, RAW_DIR, load_feeds
+from pipeline.config import EDITIONS_DIR, LEDGER_PATH, MEMORY_PATH, RAW_DIR, load_feeds
+from pipeline.edition import MAX_STORIES_PER_SOURCE
 from pipeline.freshness import apply_freshness
 from pipeline.http import HttpxFetcher
 from pipeline.ingest import ingest_all
-from pipeline.memory import load_memory, prune_memory
+from pipeline.memory import load_ledger, load_memory, prune_memory
 from pipeline.models import Article, Edition
 from pipeline.quality import FeedHealth, apply_quality
 
@@ -82,7 +83,7 @@ def run_command(args: argparse.Namespace) -> int:
 
         real_now = datetime.now(UTC)
         now = reference_time(date, real_now)
-        articles = ingest_all(load_feeds(), HttpxFetcher())
+        articles = ingest_all(load_feeds(), HttpxFetcher(), now=now)
         if now < real_now:
             # Backfill: today's articles did not exist on that day.
             articles = [a for a in articles if a.published_at is None or a.published_at <= now]
@@ -95,11 +96,15 @@ def run_command(args: argparse.Namespace) -> int:
         logger.info("clustered %d articles into %d clusters", len(articles), len(clusters))
 
         memory = prune_memory(load_memory(MEMORY_PATH), date)
-        fresh, fresh_drops = apply_freshness(clusters, memory, now)
+        ledger = load_ledger(LEDGER_PATH, EDITIONS_DIR)
+        fresh, fresh_drops = apply_freshness(clusters, memory, now, ledger=ledger)
         logger.info("freshness kept %d, dropped %d", len(fresh), len(fresh_drops))
 
         health = FeedHealth()
-        survivors, quality_drops = apply_quality(fresh, health=health)
+        # Twice the edition cap: the LLM still drops some, and the final cap applies later.
+        survivors, quality_drops = apply_quality(
+            fresh, health=health, max_per_source=2 * MAX_STORIES_PER_SOURCE
+        )
         logger.info("quality kept %d, dropped %d", len(survivors), len(quality_drops))
         logger.info("feed health: %s", json.dumps(health.as_dict(), indent=2))
 
@@ -111,7 +116,7 @@ def run_command(args: argparse.Namespace) -> int:
                 print(f"  [{label}] ({topics}) {cluster.title}  <{len(cluster.sources)} src>")
             return 0
 
-        from pipeline.edition import build_and_write_edition  # phase 6
+        from pipeline.edition import build_and_write_edition
 
         edition_path = build_and_write_edition(
             survivors,
@@ -119,6 +124,7 @@ def run_command(args: argparse.Namespace) -> int:
             date,
             editions_dir=editions_dir,
             memory_path=MEMORY_PATH,
+            ledger_path=LEDGER_PATH,
             now=real_now,
         )
         print(f"wrote edition to {edition_path}")

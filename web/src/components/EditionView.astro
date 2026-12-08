@@ -21,7 +21,7 @@ const updated = formatUpdated(edition.generated_at);
         </span>
       )}
     </p>
-    <p class="mt-2 text-lg leading-relaxed text-stone-700">{edition.intro}</p>
+    <p class="mt-2 text-lg leading-relaxed text-stone-700">{edition.headline || edition.intro}</p>
   </header>
 
   {edition.must_know.length > 0 && (

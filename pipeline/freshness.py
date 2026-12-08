@@ -4,7 +4,8 @@ Rules, cheapest first:
 1. Stale: newest article in the cluster is older than its feed's max age
    (unknown publish dates count as stale).
 2. Duplicate URL: any cluster URL was already shipped in the last 7 days.
-3. Duplicate title: high similarity vs a shipped story. Not dropped here -
+3. Already shipped: every cluster URL is in the permanent ledger, however long ago.
+4. Duplicate title: high similarity vs a shipped story. Not dropped here -
    labeled possible_update and the LLM stage decides (new fact -> update, else drop).
 """
 
@@ -35,8 +36,10 @@ def apply_freshness(
     clusters: list[Cluster],
     memory: StoryMemory,
     now: datetime,
+    ledger: dict[str, str] | None = None,
 ) -> tuple[list[Cluster], list[tuple[Cluster, DropReason]]]:
     shipped_urls = memory_urls(memory)
+    ledger = ledger or {}
     kept: list[Cluster] = []
     dropped: list[tuple[Cluster, DropReason]] = []
 
@@ -47,6 +50,10 @@ def apply_freshness(
 
         if any(url in shipped_urls for url in cluster.urls):
             dropped.append((cluster, DropReason.DUPLICATE_URL))
+            continue
+
+        if all(url in ledger for url in cluster.urls):
+            dropped.append((cluster, DropReason.ALREADY_SHIPPED))
             continue
 
         matched_entry = next(
