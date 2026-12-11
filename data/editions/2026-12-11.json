@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-11",
+  "intro": "Today's tech landscape is defined by tightening regulatory scrutiny and significant developments in AI-driven research. From Senate oversight to new funding milestones, the industry is balancing rapid innovation with increasing accountability.",
+  "must_know": [
+    {
+      "cluster_id": "afe76e65272a854f",
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "summary": "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, has signaled an intent to pursue criminal and civil accountability for AI executives regarding model-induced harms.",
+      "why_it_matters": "Signals a potential pivot toward stricter personal liability for leadership in the AI industry.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        }
+      ]
+    },
+    {
+      "cluster_id": "7918e14c7f3aec75",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "Nvidia CEO Jensen Huang testified before Congress regarding measures to prevent the unauthorized diversion of advanced AI chips.",
+      "why_it_matters": "Highlights the ongoing tension between chip manufacturing, national security export controls, and corporate accountability.",
+      "topic_ids": [
+        "hardware",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion"
+        }
+      ]
+    },
+    {
+      "cluster_id": "15192b221ddbcae2",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "summary": "Following public backlash regarding a terms of service update that claimed broad rights to user data for AI training, garage door company Chamberlain has reversed its policy.",
+      "why_it_matters": "A clear example of consumer pressure successfully forcing companies to reconsider data ownership policies.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "research": [
+      {
+        "cluster_id": "4009cd96dd729370",
+        "title": "Reconstructing molecular structures with AI",
+        "summary": "OpenAI and Ligo Biosciences collaborated to develop CryoAnalysisBench, a test suite for evaluating AI models on cryo-electron microscopy tasks. The GPT-6.2 Astra model demonstrated performance comparable to human experts in identifying simpler molecular structures.",
+        "why_it_matters": "Shows incremental progress in applying large language models to complex biological structural analysis.",
+        "topic_ids": [
+          "foundation-models",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+          }
+        ]
+      },
+      {
+        "cluster_id": "1cf2121ae87bd13a",
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "summary": "Medical applications of AI are increasingly infiltrating IVF procedures, though the actual efficacy of these interventions remains scientifically unproven.",
+        "why_it_matters": "Highlights the trend of AI adoption in sensitive medical fields before clinical standards are firmly established.",
+        "topic_ids": [
+          "research",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling"
+          }
+        ]
+      },
+      {
+        "cluster_id": "33270ab39ee3c0db",
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "summary": "Hugging Face is utilizing Google Cloud's Tensor Processing Units (TPUs) for the training process of the next iteration of the Olmo model.",
+        "why_it_matters": "Demonstrates the portability of open-source model training across different hardware ecosystems.",
+        "topic_ids": [
+          "research",
+          "open-source",
+          "hardware"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hugging Face Blog",
+            "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+          }
+        ]
+      }
+    ],
+    "startups-funding": [
+      {
+        "cluster_id": "a98c0b28ac6d580e",
+        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "summary": "Runlayer has secured $90 million in funding from investors including Iconiq, Satya Nadella, and Mustafa Suleyman, bringing its total capital raised to $132 million within a year.",
+        "why_it_matters": "Shows continued massive venture capital appetite for AI-native infrastructure startups.",
+        "topic_ids": [
+          "startups-funding",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "9d5126d864ba81b8",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple's HomeView software version 27.3 update now allows users to interface directly with third-party AI assistants including ChatGPT, Gemini, and Claude.",
+      "why_it_matters": "Expands the utility of Apple smart home hardware by integrating popular LLM-based assistants.",
+      "topic_ids": [
+        "tools"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        }
+      ]
+    }
+  ]
+}

@@ -1,153 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "meta-muse-spark-release",
-      "urls": [
-        "https://huggingface.co/blog/meta-muse-spark-open",
-        "https://github.com/MiniMax-AI/MiniMax-M4"
-      ],
-      "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "Meta has released Muse Spark Open, an open-weight frontier multimodal mixture-of-experts model.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "momentic-gpt6-integration",
-      "urls": [
-        "https://openai.com/business/customer-stories/momentic"
-      ],
-      "title": "Momentic builds software tests that adapt as products change",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "Momentic has integrated OpenAI's GPT-6 models to power its software testing agents, which automatically adapt to product changes.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "molmo-3-release",
-      "urls": [
-        "https://huggingface.co/blog/allenai/molmo3"
-      ],
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "Molmo 3 is a new open vision-language model designed with capabilities for 3D understanding and spatial grounding.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "jensen-huang-senate-hearing",
-      "urls": [
-        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-        "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
-      ],
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "Senator Elizabeth Warren criticized Nvidia CEO Jensen Huang over the company's China-linked sales and ties to the Trump administration during a recent Senate hearing.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "openai-un-climate-complaint",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
-      ],
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "A human rights complaint filed with the United Nations alleges that OpenAI is failing to mitigate climate harms caused by its data centers.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-pillowfort-launch",
-      "urls": [
-        "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-      ],
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "Google introduced Pillowfort, an experimental tool powered by the Gemini 4 model family that enables AI-assisted 2D and 3D game development.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "baseten-funding-3b",
-      "urls": [
-        "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
-      ],
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "Inference startup Baseten has raised $3 billion, bringing its valuation to $30 billion.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "gpu-market-monitor",
-      "urls": [
-        "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
-      ],
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "first_seen": "2026-12-03",
-      "last_shipped": "2026-12-03",
-      "last_summary": "GPU rental prices remain stable, suggesting that demand for AI compute capacity has not yet hit a market downturn.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-pharma-strategy",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
-      ],
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "first_seen": "2026-12-04",
-      "last_shipped": "2026-12-04",
-      "last_summary": "Anthropic is increasingly positioning itself to influence and transform the pharmaceutical industry through its AI capabilities.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nvidia-senate-hearing",
-      "urls": [
-        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
-      ],
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "first_seen": "2026-12-04",
-      "last_shipped": "2026-12-04",
-      "last_summary": "Nvidia CEO Jensen Huang faced intense questioning from senators regarding chip export compliance to China and his business ethics.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "amazon-ai-toy-regulation",
-      "urls": [
-        "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"
-      ],
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "first_seen": "2026-12-04",
-      "last_shipped": "2026-12-04",
-      "last_summary": "Amazon is implementing mandatory pre-approval and content filtering for chatbot-powered toys after reports of inappropriate output.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "agent-focused-honeypots",
-      "urls": [
-        "https://github.com/NebuSec/ArtexPot"
-      ],
-      "title": "Honeypots that hack the hacking agent back",
-      "first_seen": "2026-12-04",
-      "last_shipped": "2026-12-04",
-      "last_summary": "Developers are creating 'honeypots' specifically designed to exploit and counter the automated agents used by attackers.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "prelude-9b-release",
-      "urls": [
-        "https://openeurollm.eu/blog/prelude-announcement"
-      ],
-      "title": "Prelude 9B open European model",
-      "first_seen": "2026-12-04",
-      "last_shipped": "2026-12-04",
-      "last_summary": "Prelude 9B has been released as an open European foundational language model to support regional AI development.",
-      "was_must_know": true
-    },
-    {
       "event_key": "hugging-face-ash-release",
       "urls": [
         "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
@@ -450,6 +303,94 @@
       "last_shipped": "2026-12-09",
       "last_summary": "Robotics data startup Mecka has raised $126 million at a $1.4 billion valuation, only two months after its previous funding round.",
       "was_must_know": false
+    },
+    {
+      "event_key": "openai-cryoanalysisbench-release",
+      "urls": [
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      ],
+      "title": "Reconstructing molecular structures with AI",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "OpenAI and Ligo Biosciences collaborated to develop CryoAnalysisBench, a test suite for evaluating AI models on cryo-electron microscopy tasks. The GPT-6.2 Astra model demonstrated performance comparable to human experts in identifying simpler molecular structures.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "ai-ivf-adoption-concerns",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling"
+      ],
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Medical applications of AI are increasingly infiltrating IVF procedures, though the actual efficacy of these interventions remains scientifically unproven.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "huggingface-olmo-tpu-training",
+      "urls": [
+        "https://huggingface.co/blog/allenai/google-cloud-neurips"
+      ],
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Hugging Face is utilizing Google Cloud's Tensor Processing Units (TPUs) for the training process of the next iteration of the Olmo model.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "warren-ai-accountability-push",
+      "urls": [
+        "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+      ],
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, has signaled an intent to pursue criminal and civil accountability for AI executives regarding model-induced harms.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "chamberlain-tos-reversal",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      ],
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Following public backlash regarding a terms of service update that claimed broad rights to user data for AI training, garage door company Chamberlain has reversed its policy.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "apple-homeview-assistant-integration",
+      "urls": [
+        "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      ],
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Apple's HomeView software version 27.3 update now allows users to interface directly with third-party AI assistants including ChatGPT, Gemini, and Claude.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "runlayer-funding-round",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman"
+      ],
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Runlayer has secured $90 million in funding from investors including Iconiq, Satya Nadella, and Mustafa Suleyman, bringing its total capital raised to $132 million within a year.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nvidia-congressional-testimony",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion"
+      ],
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "first_seen": "2026-12-11",
+      "last_shipped": "2026-12-11",
+      "last_summary": "Nvidia CEO Jensen Huang testified before Congress regarding measures to prevent the unauthorized diversion of advanced AI chips.",
+      "was_must_know": true
     }
   ]
 }
