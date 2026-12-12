@@ -1,85 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "hugging-face-ash-release",
-      "urls": [
-        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-      ],
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "Hugging Face has introduced Ash, a new physical AI model specifically designed for edge computing environments.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "tsmc-arizona-expansion",
-      "urls": [
-        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-        "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
-      ],
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "TSMC is planning to invest an additional $100 billion into its Arizona manufacturing facility to meet rising global chip demand.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "jensen-huang-congressional-testimony",
-      "urls": [
-        "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
-        "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
-      ],
-      "title": "Jensen Huang’s testimony does not compute",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "Jensen Huang's testimony before Congress regarding allegations of chip smuggling reportedly failed to resolve concerns and may have exacerbated the situation for Nvidia.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "baaja-permitting-law",
-      "urls": [
-        "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill"
-      ],
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "The newly passed Bipartisan American Affordability and Jobs Act introduces significant changes to the permitting process for data centers and startups.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ai-coding-ads-integration",
-      "urls": [
-        "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
-      ],
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "AI coding platforms like Replit and Emergent are integrating Google Ads to help developers monetize their work, raising concerns about potential platform spam.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "california-human-agent-law",
-      "urls": [
-        "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent"
-      ],
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "California has passed a regulation requiring large companies to provide customers access to a human agent within 15 minutes, effective by 2027.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-capability-research",
-      "urls": [
-        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-      ],
-      "title": "Measuring model capabilities for pacing the frontier",
-      "first_seen": "2026-12-05",
-      "last_shipped": "2026-12-05",
-      "last_summary": "Anthropic has published research on frameworks for measuring and managing the capabilities of frontier AI models to ensure safe development pacing.",
-      "was_must_know": false
-    },
-    {
       "event_key": "hugging-face-unity-speech",
       "urls": [
         "https://huggingface.co/blog/unity-asr",
@@ -390,6 +311,116 @@
       "first_seen": "2026-12-11",
       "last_shipped": "2026-12-11",
       "last_summary": "Nvidia CEO Jensen Huang testified before Congress regarding measures to prevent the unauthorized diversion of advanced AI chips.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-gpt-6-3-astra-launch",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra"
+      ],
+      "title": "Introducing GPT‑6.3 Astra",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "OpenAI has introduced GPT-6.3 Astra, positioned as their new flagship model designed for high-complexity tasks.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "mozilla-gpt-6-cyber-security",
+      "urls": [
+        "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      ],
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "Mozilla engineers successfully utilized OpenAI's GPT-6 Cyber to identify 146 bugs in the Firefox browser codebase over a three-week testing period.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "google-synthid-c2pa-integration",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      ],
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "Google has expanded its SynthID Detector to support C2PA content credentials, allowing for improved verification of AI-generated or manipulated media.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "openai-gpt-6-3-astra-multimodal",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      ],
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "OpenAI's new GPT-6.3 Astra model features native multimodal capabilities, allowing it to process audio and video inputs directly without converting them to intermediate text or image formats.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "spacex-data-center-noise",
+      "urls": [
+        "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+      ],
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "SpaceX is constructing a 64-foot wall around its Colossus data centers to mitigate noise complaints stemming from ongoing legal disputes.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-founder-equity-gift",
+      "urls": [
+        "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom"
+      ],
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "An Anthropic co-founder has initiated a program to provide American children born between 2022 and 2026 with a stake in the AI startup.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "karman-funding-cooling",
+      "urls": [
+        "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers"
+      ],
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "Heat pump startup Karman has raised $320 million to scale its high-efficiency cooling technology designed for power-hungry data centers.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "prime-minute-funding-firefight",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters"
+      ],
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "Military veteran-founded startup Prime Minute has raised $24.5 million to deploy autonomous water and foam-dropping canisters for early wildfire suppression.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "myq-terms-update",
+      "urls": [
+        "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage"
+      ],
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "myQ has updated its terms of service to remove provisions that previously claimed irrevocable rights to use user-recorded footage for AI training.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "gpt-6-3-astra-benchmark-comparison",
+      "urls": [
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      ],
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "first_seen": "2026-12-12",
+      "last_shipped": "2026-12-12",
+      "last_summary": "Benchmarking data suggests that OpenAI's GPT-6.3 Astra performs slightly below the Claude Fable 5.2 model while operating at significantly lower cost per task.",
       "was_must_know": true
     }
   ]
