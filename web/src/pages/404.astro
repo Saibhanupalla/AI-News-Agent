@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import { SITE } from "../lib/site";
 ---
 
-<Base title={`Page not found — ${SITE.name}`} description="This page is not in any edition.">
+<Base title={`Page not found — ${SITE.name}`} description="This page is not in any edition." noindex>
   <section class="wrap missing">
     <h1 class="missing__title">
       <span class="missing__code" aria-hidden="true">404</span>

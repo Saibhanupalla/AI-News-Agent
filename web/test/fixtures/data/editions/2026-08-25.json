@@ -16,7 +16,8 @@
       "sources": [
         { "name": "OpenAI", "url": "https://openai.example.com/index/gpt-6-api" },
         { "name": "The Verge", "url": "https://verge.example.com/2026/8/25/gpt-6-api" },
-        { "name": "Fixture Source", "url": "https://techpress.example.com/2026/08/24/openai-gpt-6-launch" }
+        { "name": "Fixture Source", "url": "https://techpress.example.com/2026/08/24/openai-gpt-6-launch" },
+        { "name": "Google News: AI", "url": "https://news.google.com/rss/articles/CBMiFixtureRedirect?oc=5" }
       ]
     },
     {

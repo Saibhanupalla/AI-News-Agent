@@ -4,6 +4,42 @@ All notable changes to this project. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); newest first. Dates are UTC
 commit dates. The daily bot's `Edition: YYYY-MM-DD` commits are summarized per month.
 
+## 2026-12-12 — V2 M4: story pages, sharing, search and feeds
+
+### Added
+
+- **Story permalinks** (FT-1, FT-2). Every story has a page at `/story/<key>/` with its
+  summary, why it matters, outlets and a timeline of every edition it ran in, newest
+  first, showing each day's update. Titles on edition pages link to it. When a later
+  edition gives a story a different key but shares a link, the old key redirects.
+- **Story index** (FT-2). `data/memory/story_index.json` remembers every published
+  story beyond the 7-day memory, so a story returning after 10 days is treated as an
+  update (30-day window) instead of news. Seeded from all past editions; the pipeline
+  and the site group stories with the same rule.
+- **Link previews** (FT-3). Build-time 1200×630 Open Graph images per edition and per
+  story (Satori + resvg, same fonts as the site), Open Graph and Twitter card tags,
+  canonical URLs and per-page titles. `SITE_URL` sets the absolute URLs.
+- **Archive topic filter** (FT-4, DS-8). The topic chips now filter the archive too,
+  using the same saved picks, with an empty state when nothing matches.
+- **Search** (FT-5, DS-8). `/search/` searches every story page with Pagefind, built
+  after `astro build`. Results show the headline, date and a highlighted excerpt; the
+  query is kept in the URL; there is an empty-results state.
+- **Feeds** (FT-6). `/rss.xml` (latest 30 editions), `/sitemap.xml` and `/robots.txt`
+  are generated as real files.
+- **How this works** (FT-7). A page explaining the six stages (Ingest, Cluster,
+  Freshness, Quality, Gemini, Publish) with numbers from the latest run, read from
+  `data/stats.json` that the pipeline now writes, all-time totals, and links to the code.
+- **Share** (FT-8). Every story has a Share button: the Web Share API where available,
+  otherwise the link is copied to the clipboard ("Link copied").
+- Search and How this works in the top bar and footer, plus an RSS link.
+
+### Fixed
+
+- Legacy Google News redirect links no longer count as an outlet ("Covered by 2 outlets:
+  Reuters, Google News" was one Reuters story). From the M3 review.
+- Pre-V2 editions, which have an intro instead of a one-line headline, label it "The
+  day" rather than "The day in one line". From the M3 review.
+
 ## 2026-12-08 — V2 M3: "The Daily Brief" redesign
 
 ### Changed

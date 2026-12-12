@@ -1,0 +1,24 @@
+{
+  "date": "2026-08-25",
+  "generated_at": "2026-08-25T01:31:00+00:00",
+  "feeds": {
+    "total": 16,
+    "with_items": 14
+  },
+  "articles_in": 212,
+  "clusters": 148,
+  "after_freshness": 61,
+  "after_quality": 18,
+  "shipped": 5,
+  "sources": 7,
+  "dropped": {
+    "already_shipped": 22,
+    "duplicate_url": 9,
+    "low_quality": 31,
+    "off_topic": 12,
+    "stale": 56
+  },
+  "models": [
+    "gemini-2.5-flash"
+  ]
+}

@@ -5,8 +5,9 @@ Rules, cheapest first:
    (unknown publish dates count as stale).
 2. Duplicate URL: any cluster URL was already shipped in the last 7 days.
 3. Already shipped: every cluster URL is in the permanent ledger, however long ago.
-4. Duplicate title: high similarity vs a shipped story. Not dropped here -
-   labeled possible_update and the LLM stage decides (new fact -> update, else drop).
+4. Duplicate title: high similarity vs a shipped story (7-day memory first, then the
+   30-day story index). Not dropped here - labeled possible_update and the LLM stage
+   decides (new fact -> update, else drop).
 """
 
 import logging
@@ -15,6 +16,7 @@ from datetime import datetime, timedelta
 from pipeline.cluster import titles_match
 from pipeline.memory import memory_urls
 from pipeline.models import Cluster, DropReason, FreshnessLabel, StoryMemory
+from pipeline.story_index import StoryIndex, match_event
 
 logger = logging.getLogger(__name__)
 
@@ -37,6 +39,7 @@ def apply_freshness(
     memory: StoryMemory,
     now: datetime,
     ledger: dict[str, str] | None = None,
+    story_index: StoryIndex | None = None,
 ) -> tuple[list[Cluster], list[tuple[Cluster, DropReason]]]:
     shipped_urls = memory_urls(memory)
     ledger = ledger or {}
@@ -64,6 +67,12 @@ def apply_freshness(
             cluster.freshness = FreshnessLabel.POSSIBLE_UPDATE
             cluster.event_key = matched_entry.event_key
             cluster.previous_summary = matched_entry.last_summary
+        elif story_index is not None:
+            event = match_event(cluster, story_index, now.strftime("%Y-%m-%d"))
+            if event is not None:
+                cluster.freshness = FreshnessLabel.POSSIBLE_UPDATE
+                cluster.event_key = event.event_key
+                cluster.previous_summary = event.last_summary
 
         kept.append(cluster)
 

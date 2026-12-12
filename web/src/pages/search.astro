@@ -1,0 +1,168 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../lib/site";
+---
+
+<Base title={`Search — ${SITE.name}`} description="Search every story The Daily Brief has covered.">
+  <header class="wrap search-head">
+    <h1 class="search-head__title">Search</h1>
+    <form class="search-form" role="search" action="/search/" method="get" data-search-form>
+      <label for="search-input" class="kicker">Every story we've covered</label>
+      <div class="search-form__row">
+        <input
+          id="search-input"
+          class="search-form__input"
+          type="search"
+          name="q"
+          placeholder="Try “GPT-6” or “AI Act”"
+          autocomplete="off"
+          spellcheck="false"
+          data-search-input
+        />
+        <button type="submit" class="search-form__submit">Search</button>
+      </div>
+    </form>
+    <p class="meta search-status" role="status" data-search-status></p>
+  </header>
+
+  <div class="wrap search-body">
+    <ol role="list" class="results" data-search-results></ol>
+    <div class="search-empty" data-search-empty hidden>
+      <p>No stories match “<span data-search-empty-query></span>”.</p>
+      <p class="meta">
+        Try a company, a product or a single keyword, or browse the <a href="/archive/">archive</a>.
+      </p>
+    </div>
+    <p class="search-empty" data-search-unavailable hidden>
+      Search isn't available right now. Browse the <a href="/archive/">archive</a> instead.
+    </p>
+    <noscript>
+      <p class="search-empty">
+        Search needs JavaScript. Browse the <a href="/archive/">archive</a> instead.
+      </p>
+    </noscript>
+  </div>
+</Base>
+
+<script>
+  import "../scripts/search-client";
+</script>
+
+<style>
+  .search-head {
+    padding-top: clamp(1.25rem, 3vw, 2.5rem);
+    padding-bottom: var(--space-4);
+    border-bottom: var(--rule-2);
+  }
+  .search-head__title {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--text-mast);
+    line-height: 0.84;
+    text-transform: uppercase;
+  }
+  .search-form {
+    margin-top: var(--space-5);
+    display: grid;
+    gap: var(--space-2);
+    max-width: 44rem;
+  }
+  .search-form__row {
+    display: flex;
+    gap: var(--space-2);
+    border-bottom: 2px solid var(--ink);
+  }
+  .search-form__row:focus-within {
+    border-bottom-color: var(--accent);
+  }
+  .search-form__input {
+    flex: 1;
+    min-width: 0;
+    min-height: 52px;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-size: clamp(1.375rem, 3vw, 1.875rem);
+    padding: 0;
+  }
+  .search-form__input::placeholder {
+    color: var(--muted);
+    font-style: italic;
+  }
+  .search-form__input:focus {
+    outline: none;
+  }
+  .search-form__submit {
+    min-height: 44px;
+    align-self: center;
+    padding-inline: var(--space-3);
+    border: 0;
+    background: none;
+    cursor: pointer;
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    font-weight: 650;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .search-form__submit:hover {
+    color: var(--accent);
+  }
+  .search-status {
+    margin-top: var(--space-3);
+    min-height: 1.5em;
+  }
+  .search-body > * {
+    max-width: 44rem;
+  }
+  .results {
+    margin: 0;
+  }
+  .results :global(.result) {
+    padding-block: var(--space-4);
+    border-bottom: var(--hairline);
+  }
+  .results :global(h2) {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    font-weight: 400;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .results :global(.result__title) {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 1px;
+    transition: text-decoration-color var(--fast) var(--ease);
+  }
+  .results :global(.result__title:hover) {
+    text-decoration-color: var(--accent);
+  }
+  .results :global(.result__date) {
+    margin-top: var(--space-1);
+    font-size: var(--text-xs);
+  }
+  .results :global(.result__excerpt) {
+    margin-top: var(--space-2);
+    color: var(--ink-2);
+    max-width: 62ch;
+  }
+  .results :global(mark) {
+    background: none;
+    color: var(--ink);
+    font-weight: 650;
+    box-shadow: inset 0 -2px 0 var(--accent);
+  }
+  .search-empty {
+    padding-block: var(--space-6);
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+  }
+  .search-empty .meta {
+    margin-top: var(--space-2);
+    font-family: var(--font-sans);
+  }
+</style>

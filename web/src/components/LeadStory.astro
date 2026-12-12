@@ -1,12 +1,15 @@
 ---
 import { storyAnchor, type EditionItem } from "../lib/editions";
 import { outlets } from "../lib/sources";
+import ShareButton from "./ShareButton.astro";
 
 interface Props {
   item: EditionItem;
+  /** Story permalink. */
+  href: string;
 }
 
-const { item } = Astro.props;
+const { item, href } = Astro.props;
 const sources = outlets(item.sources);
 const isUpdate = item.story_type === "update";
 const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
@@ -26,7 +29,9 @@ const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
         {isUpdate ? "Must know · Update" : "Must know"}
         <span class="new-badge" data-new-badge hidden>New</span>
       </p>
-      <h2 class="lead__title" id={`${storyAnchor(item)}-title`}>{item.title}</h2>
+      <h2 class="lead__title" id={`${storyAnchor(item)}-title`}>
+        <a class="lead__link" href={href}>{item.title}</a>
+      </h2>
     </div>
   </div>
   <p class="lead__summary">{body}</p>
@@ -59,6 +64,7 @@ const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
         ))
       }
     </ul>
+    <ShareButton href={href} title={item.title} variant="chip" />
   </div>
 </article>
 
@@ -84,6 +90,14 @@ const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
     -webkit-text-stroke: 1.25px var(--accent);
     font-variant-numeric: lining-nums;
     user-select: none;
+  }
+  .lead__link {
+    text-decoration: none;
+  }
+  .lead__link:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.08em;
   }
   .lead__kicker {
     color: var(--muted);

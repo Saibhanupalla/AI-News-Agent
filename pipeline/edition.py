@@ -5,7 +5,7 @@ import re
 from datetime import UTC, datetime
 from pathlib import Path
 
-from pipeline.config import EDITIONS_DIR, LEDGER_PATH, MEMORY_PATH
+from pipeline.config import EDITIONS_DIR, LEDGER_PATH, MEMORY_PATH, STORY_INDEX_PATH
 from pipeline.llm import EditorialDecision, LLMClient
 from pipeline.memory import (
     load_ledger,
@@ -25,6 +25,7 @@ from pipeline.models import (
     StoryType,
 )
 from pipeline.quality import cap_per_source
+from pipeline.story_index import index_edition, load_story_index, save_story_index
 
 logger = logging.getLogger(__name__)
 
@@ -274,6 +275,7 @@ def build_and_write_edition(
     memory_path: Path = MEMORY_PATH,
     ledger_path: Path = LEDGER_PATH,
     now: datetime | None = None,
+    story_index_path: Path = STORY_INDEX_PATH,
 ) -> Path:
     if llm is None:
         from pipeline.gemini import GeminiClient
@@ -285,8 +287,12 @@ def build_and_write_edition(
     editions_dir.mkdir(parents=True, exist_ok=True)
     out = editions_dir / f"{date}.json"
     ledger = load_ledger(ledger_path, editions_dir)
+    # Load before writing the edition so a missing index is seeded without today's items.
+    story_index = load_story_index(story_index_path, editions_dir)
     record_ledger(ledger, shipped_clusters(edition, clusters), date)
+    index_edition(story_index, edition.model_dump(mode="json"))
     out.write_text(edition.model_dump_json(indent=2))
     save_memory(updated_memory, memory_path)
     save_ledger(ledger, ledger_path)
+    save_story_index(story_index, story_index_path)
     return out

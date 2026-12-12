@@ -13,6 +13,7 @@ import {
   shortDate,
 } from "../../lib/editions";
 import { SITE } from "../../lib/site";
+import { clip } from "../../og/render";
 
 export function getStaticPaths() {
   return listEditionDates().map((date) => ({ params: { date } }));
@@ -26,7 +27,12 @@ const previous = dates[index + 1] ?? null;
 const next = index > 0 ? dates[index - 1] : null;
 ---
 
-<Base title={`${shortDate(edition.date)} — ${SITE.name}`} description={headlineOf(edition)}>
+<Base
+  title={`${shortDate(edition.date)} — ${SITE.name}`}
+  description={clip(headlineOf(edition) || SITE.tagline, 200)}
+  image={`/og/edition/${edition.date}.png`}
+  imageAlt={`${SITE.name}, ${shortDate(edition.date)}: ${headlineOf(edition)}`}
+>
   <Masthead
     edition={edition}
     number={editionNumber(edition.date)}

@@ -19,7 +19,10 @@ const edition = dates.length > 0 ? loadEdition(dates[0]) : null;
 const catchUp = dates.slice(1, 1 + CATCH_UP_MAX_DAYS).map(daySummary);
 ---
 
-<Base title={`${SITE.name} — the day in AI, edited`}>
+<Base
+  title={`${SITE.name} — the day in AI, edited`}
+  image={edition ? `/og/edition/${edition.date}.png` : undefined}
+>
   {
     edition ? (
       <>

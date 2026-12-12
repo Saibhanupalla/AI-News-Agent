@@ -261,6 +261,10 @@ button {
   transform: translateY(0);
 }
 
+[hidden] {
+  display: none !important;
+}
+
 .wrap {
   width: 100%;
   max-width: var(--max);

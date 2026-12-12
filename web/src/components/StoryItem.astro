@@ -1,13 +1,16 @@
 ---
 import { storyAnchor, type EditionItem } from "../lib/editions";
 import { outlets } from "../lib/sources";
+import ShareButton from "./ShareButton.astro";
 
 interface Props {
   item: EditionItem;
   number: number;
+  /** Story permalink. */
+  href: string;
 }
 
-const { item, number } = Astro.props;
+const { item, number, href } = Astro.props;
 const sources = outlets(item.sources);
 const isUpdate = item.story_type === "update";
 const body = isUpdate && item.update_delta ? item.update_delta : item.summary;
@@ -21,7 +24,7 @@ const titleId = `${storyAnchor(item)}-title`;
       <h3 class="story__title" id={titleId}>
         {isUpdate && <span class="story__flag kicker">Update</span>}
         <span class="new-badge" data-new-badge hidden>New</span>
-        {item.title}
+        <a class="story__link" href={href}>{item.title}</a>
       </h3>
       <p class="story__summary">{body}</p>
       {item.why_it_matters && <p class="story__why">{item.why_it_matters}</p>}
@@ -39,6 +42,9 @@ const titleId = `${storyAnchor(item)}-title`;
           }
         </ul>
         {sources.length === 1 && <span class="dot-sep single-source">Single source</span>}
+        <span class="story__share">
+          <ShareButton href={href} title={item.title} />
+        </span>
       </div>
     </div>
   </article>
@@ -70,6 +76,18 @@ const titleId = `${storyAnchor(item)}-title`;
     line-height: 1.18;
     letter-spacing: -0.008em;
     text-wrap: balance;
+  }
+  .story__link {
+    text-decoration: none;
+  }
+  .story__link:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+  }
+  .story__share {
+    margin-left: auto;
+    padding-left: var(--space-3);
   }
   .story__flag {
     color: var(--accent);

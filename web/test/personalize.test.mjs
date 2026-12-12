@@ -13,6 +13,7 @@ import {
   loadLastSeen,
   loadPrefs,
   markSeen,
+  matchesTopics,
   missedDates,
   partitionSections,
   savePrefs,
@@ -141,4 +142,12 @@ test("HTML entities left in old editions are decoded", () => {
   assert.equal(decodeEntities("it&#8217;s &#x2018;fine&#x2019;"), "it\u2019s \u2018fine\u2019");
   assert.equal(decodeEntities("R&amp;D &mdash; &unknown;"), "R&D \u2014 &unknown;");
   assert.equal(decodeEntities("plain text"), "plain text");
+});
+
+test("archive filter keeps editions covering any chosen topic", () => {
+  assert.equal(matchesTopics(["policy", "chips"], null), true);
+  assert.equal(matchesTopics(["policy"], []), true);
+  assert.equal(matchesTopics(["policy", "chips"], ["chips"]), true);
+  assert.equal(matchesTopics(["research"], ["chips", "policy"]), false);
+  assert.equal(matchesTopics([], ["policy"]), false);
 });

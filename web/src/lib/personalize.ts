@@ -74,6 +74,12 @@ export function partitionSections(
   };
 }
 
+/** Archive filter: does an edition covering `topics` match the reader's picks? */
+export function matchesTopics(topics: string[], prefs: string[] | null): boolean {
+  if (prefs === null || prefs.length === 0) return true;
+  return topics.some((topic) => prefs.includes(topic));
+}
+
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export function loadLastSeen(storage: StorageLike): string | null {

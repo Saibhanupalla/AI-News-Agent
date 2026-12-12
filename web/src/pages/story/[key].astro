@@ -1,0 +1,321 @@
+---
+import Base from "../../layouts/Base.astro";
+import ShareButton from "../../components/ShareButton.astro";
+import { TOPIC_LABELS, shortDate, storyAnchor } from "../../lib/editions";
+import { SITE } from "../../lib/site";
+import { outlets } from "../../lib/sources";
+import { allStories, type Story } from "../../lib/stories";
+import { clip } from "../../og/render";
+
+export function getStaticPaths() {
+  return allStories().flatMap((story) => [
+    { params: { key: story.key }, props: { story, redirect: false } },
+    ...story.aliases.map((alias) => ({ params: { key: alias }, props: { story, redirect: true } })),
+  ]);
+}
+
+interface Props {
+  story: Story;
+  redirect: boolean;
+}
+
+const { story, redirect } = Astro.props;
+const href = `/story/${story.key}/`;
+const latest = story.latest;
+const sources = outlets(story.sources);
+const topics = story.topicIds.map((t) => TOPIC_LABELS[t]).filter(Boolean);
+const days = story.appearances.length;
+const description = clip(latest.summary || latest.title, 200);
+---
+
+{
+  redirect ? (
+    <Base title={`${latest.title} — ${SITE.name}`} description={description} noindex>
+      <Fragment slot="head">
+        <meta http-equiv="refresh" content={`0; url=${href}`} />
+        <link rel="canonical" href={new URL(href, Astro.site).href} />
+      </Fragment>
+      <p class="wrap moved">
+        This story lives at <a href={href}>{latest.title}</a>.
+      </p>
+    </Base>
+  ) : (
+    <Base
+      title={`${latest.title} — ${SITE.name}`}
+      description={description}
+      image={`/og/story/${story.key}.png`}
+      imageAlt={latest.title}
+      type="article"
+    >
+      <article
+        class="wrap story-page"
+        data-pagefind-body
+        data-pagefind-meta={`date:${shortDate(story.lastDate)}`}
+      >
+        <header class="story-page__head">
+          <p class="kicker story-page__kicker" data-pagefind-ignore>
+            {topics.length > 0 ? topics.join(" · ") : "Story"}
+            {days > 1 && <span class="story-page__running"> · Running story</span>}
+          </p>
+          <h1 class="story-page__title" data-pagefind-meta="title">
+            {latest.title}
+          </h1>
+          <p class="meta story-page__meta" data-pagefind-ignore>
+            {days > 1 ? (
+              <>
+                <span>
+                  First reported <time datetime={story.firstDate}>{shortDate(story.firstDate)}</time>
+                </span>
+                <span class="dot-sep">
+                  Latest <time datetime={story.lastDate}>{shortDate(story.lastDate)}</time>
+                </span>
+                <span class="dot-sep">{days} editions</span>
+              </>
+            ) : (
+              <span>
+                Reported <time datetime={story.lastDate}>{shortDate(story.lastDate)}</time>
+              </span>
+            )}
+          </p>
+        </header>
+
+        <div class="story-page__grid">
+          <div class="story-page__main">
+            <p class="story-page__summary">{latest.summary}</p>
+            {latest.why_it_matters && (
+              <p class="story-page__why">
+                <em>Why it matters:</em>{` ${latest.why_it_matters}`}
+              </p>
+            )}
+
+            <section class="timeline" aria-labelledby="timeline-heading">
+              <h2 id="timeline-heading" class="section-head">
+                <span class="kicker">Timeline</span>
+                <span class="meta">
+                  {`${days} ${days === 1 ? "edition" : "editions"}`}
+                </span>
+              </h2>
+              <ol role="list" class="timeline__list">
+                {story.appearances.map(({ date, item, mustKnow }) => (
+                  <li class="timeline__entry">
+                    <a
+                      class="timeline__date"
+                      href={`/edition/${date}/#${storyAnchor(item)}`}
+                      data-pagefind-ignore
+                    >
+                      <span class="timeline__day">{date.slice(8, 10)}</span>
+                      <span class="meta">{shortDate(date)}</span>
+                    </a>
+                    <div class="timeline__body">
+                      {(mustKnow || item.story_type === "update") && (
+                        <p class="kicker timeline__flag" data-pagefind-ignore>
+                          {[mustKnow && "Must know", item.story_type === "update" && "Update"]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </p>
+                      )}
+                      {item.title !== latest.title && (
+                        <h3 class="timeline__title">{item.title}</h3>
+                      )}
+                      <p class="timeline__text">
+                        {item.story_type === "update" && item.update_delta
+                          ? item.update_delta
+                          : item.summary}
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          </div>
+
+          <aside class="story-page__aside" aria-label="Sources and sharing" data-pagefind-ignore>
+            <h2 class="kicker">
+              {sources.length === 1 ? "Single source" : `Covered by ${sources.length} outlets`}
+            </h2>
+            <ul role="list" class="story-page__sources">
+              {sources.map((source) => (
+                <li>
+                  <a href={source.url} target="_blank" rel="noopener noreferrer">
+                    {source.name}
+                    <span class="visually-hidden"> (opens in a new tab)</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div class="story-page__actions">
+              <ShareButton href={href} title={latest.title} variant="chip" />
+              <a class="story-page__back" href={`/edition/${story.lastDate}/`}>
+                Read the {shortDate(story.lastDate)} edition
+              </a>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </Base>
+  )
+}
+
+<style>
+  .moved {
+    padding-block: var(--space-8);
+  }
+  .story-page {
+    padding-top: clamp(1.5rem, 4vw, 3.5rem);
+    padding-bottom: var(--space-8);
+  }
+  .story-page__head {
+    padding-bottom: var(--space-4);
+    border-bottom: var(--rule-2);
+  }
+  .story-page__kicker {
+    color: var(--accent);
+  }
+  .story-page__running {
+    color: var(--muted);
+  }
+  .story-page__title {
+    margin-top: var(--space-3);
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-variation-settings: "opsz" 72;
+    font-size: clamp(2.25rem, 1.2rem + 4.2vw, 4.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    max-width: 20ch;
+    text-wrap: balance;
+  }
+  .story-page__meta {
+    margin-top: var(--space-4);
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .story-page__grid {
+    display: grid;
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+  .story-page__summary {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    line-height: 1.4;
+    color: var(--ink-2);
+    max-width: 40ch;
+  }
+  .story-page__why {
+    margin-top: var(--space-4);
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    line-height: 1.45;
+    max-width: 46ch;
+  }
+  .story-page__why em {
+    color: var(--accent);
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-block: var(--space-5) var(--space-3);
+    margin-top: var(--space-6);
+    border-top: var(--rule-1);
+    font-weight: 400;
+  }
+  .timeline__entry {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+    border-top: var(--hairline);
+  }
+  .timeline__date {
+    display: grid;
+    align-content: start;
+    gap: var(--space-1);
+    min-height: 44px;
+    text-decoration: none;
+  }
+  .timeline__day {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    line-height: 0.9;
+  }
+  .timeline__date:hover .meta {
+    color: var(--accent);
+  }
+  .timeline__flag {
+    color: var(--accent);
+    margin-bottom: var(--space-1);
+  }
+  .timeline__title {
+    font-family: var(--font-serif);
+    font-weight: 450;
+    font-size: var(--text-lg);
+    line-height: 1.25;
+    margin-bottom: var(--space-1);
+  }
+  .timeline__text {
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: var(--ink-2);
+    max-width: 62ch;
+  }
+  .story-page__aside {
+    display: grid;
+    align-content: start;
+    gap: var(--space-3);
+  }
+  .story-page__sources a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 44px;
+    border-bottom: var(--hairline);
+    text-decoration: none;
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+  }
+  .story-page__sources a:hover {
+    color: var(--accent);
+  }
+  .story-page__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3) var(--space-4);
+    margin-top: var(--space-3);
+  }
+  .story-page__back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: var(--text-sm);
+  }
+  @media (max-width: 599px) {
+    .timeline__entry {
+      grid-template-columns: 1fr;
+      gap: var(--space-2);
+    }
+    .timeline__date {
+      grid-auto-flow: column;
+      justify-content: start;
+      align-items: baseline;
+      gap: var(--space-3);
+    }
+  }
+  @media (min-width: 1024px) {
+    .story-page__grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: var(--col-gap);
+    }
+    .story-page__main {
+      grid-column: 1 / span 8;
+    }
+    .story-page__aside {
+      grid-column: 9 / span 4;
+      position: sticky;
+      top: var(--space-5);
+    }
+  }
+</style>

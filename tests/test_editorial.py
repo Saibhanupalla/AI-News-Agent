@@ -117,6 +117,7 @@ def test_writing_an_edition_records_only_shipped_urls(data_dir: Path) -> None:
         editions_dir=data_dir / "editions",
         memory_path=data_dir / "memory" / "m.json",
         ledger_path=ledger_path,
+        story_index_path=data_dir / "memory" / "story_index.json",
     )
     ledger = json.loads(ledger_path.read_text())["urls"]
     assert ledger == {"https://a.example.com/gpt6": FROZEN_TODAY}

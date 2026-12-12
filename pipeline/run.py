@@ -3,20 +3,31 @@
 import argparse
 import json
 import logging
+from collections import Counter
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from typing import Any
 
 from pydantic import ValidationError
 
 from pipeline.cluster import cluster_articles
-from pipeline.config import EDITIONS_DIR, LEDGER_PATH, MEMORY_PATH, RAW_DIR, load_feeds
+from pipeline.config import (
+    EDITIONS_DIR,
+    LEDGER_PATH,
+    MEMORY_PATH,
+    RAW_DIR,
+    STATS_PATH,
+    STORY_INDEX_PATH,
+    load_feeds,
+)
 from pipeline.edition import MAX_STORIES_PER_SOURCE
 from pipeline.freshness import apply_freshness
 from pipeline.http import HttpxFetcher
 from pipeline.ingest import ingest_all
 from pipeline.memory import load_ledger, load_memory, prune_memory
-from pipeline.models import Article, Edition
+from pipeline.models import Article, DropReason, Edition, EditionItem
 from pipeline.quality import FeedHealth, apply_quality
+from pipeline.story_index import load_story_index
 
 logger = logging.getLogger(__name__)
 
@@ -56,6 +67,48 @@ def validate_editions(paths: list[Path]) -> list[str]:
     return problems
 
 
+def edition_items(edition: Edition) -> list[EditionItem]:
+    items = [*edition.must_know, *edition.continuing]
+    for section in edition.sections.values():
+        items.extend(section)
+    return items
+
+
+def run_stats(
+    edition: Edition,
+    *,
+    feeds_total: int,
+    feeds_with_items: int,
+    articles: int,
+    clusters: int,
+    after_freshness: int,
+    after_quality: int,
+    drops: list[DropReason],
+    models: list[str],
+) -> dict[str, Any]:
+    """Numbers for the site's "How this works" page, from the run that wrote `edition`."""
+    items = edition_items(edition)
+    publishers = {s["name"] for item in items for s in item.sources}
+    return {
+        "date": edition.date,
+        "generated_at": edition.generated_at.isoformat() if edition.generated_at else None,
+        "feeds": {"total": feeds_total, "with_items": feeds_with_items},
+        "articles_in": articles,
+        "clusters": clusters,
+        "after_freshness": after_freshness,
+        "after_quality": after_quality,
+        "shipped": len(items),
+        "sources": len(publishers),
+        "dropped": dict(sorted(Counter(reason.value for reason in drops).items())),
+        "models": models,
+    }
+
+
+def write_stats(stats: dict[str, Any], path: Path = STATS_PATH) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(stats, indent=2) + "\n")
+
+
 def run_command(args: argparse.Namespace) -> int:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 
@@ -83,7 +136,8 @@ def run_command(args: argparse.Namespace) -> int:
 
         real_now = datetime.now(UTC)
         now = reference_time(date, real_now)
-        articles = ingest_all(load_feeds(), HttpxFetcher(), now=now)
+        feeds = load_feeds()
+        articles = ingest_all(feeds, HttpxFetcher(), now=now)
         if now < real_now:
             # Backfill: today's articles did not exist on that day.
             articles = [a for a in articles if a.published_at is None or a.published_at <= now]
@@ -97,7 +151,10 @@ def run_command(args: argparse.Namespace) -> int:
 
         memory = prune_memory(load_memory(MEMORY_PATH), date)
         ledger = load_ledger(LEDGER_PATH, EDITIONS_DIR)
-        fresh, fresh_drops = apply_freshness(clusters, memory, now, ledger=ledger)
+        story_index = load_story_index(STORY_INDEX_PATH, EDITIONS_DIR)
+        fresh, fresh_drops = apply_freshness(
+            clusters, memory, now, ledger=ledger, story_index=story_index
+        )
         logger.info("freshness kept %d, dropped %d", len(fresh), len(fresh_drops))
 
         health = FeedHealth()
@@ -116,17 +173,34 @@ def run_command(args: argparse.Namespace) -> int:
                 print(f"  [{label}] ({topics}) {cluster.title}  <{len(cluster.sources)} src>")
             return 0
 
+        from pipeline import gemini
         from pipeline.edition import build_and_write_edition
 
+        llm = gemini.GeminiClient()
         edition_path = build_and_write_edition(
             survivors,
             memory,
             date,
+            llm=llm,
             editions_dir=editions_dir,
             memory_path=MEMORY_PATH,
             ledger_path=LEDGER_PATH,
             now=real_now,
+            story_index_path=STORY_INDEX_PATH,
         )
+        edition = Edition.model_validate_json(edition_path.read_text())
+        stats = run_stats(
+            edition,
+            feeds_total=len(feeds),
+            feeds_with_items=len({a.source for a in articles}),
+            articles=len(articles),
+            clusters=len(clusters),
+            after_freshness=len(fresh),
+            after_quality=len(survivors),
+            drops=[reason for _c, reason in fresh_drops + quality_drops],
+            models=list(dict.fromkeys(getattr(llm, "models_used", []))),
+        )
+        write_stats(stats, STATS_PATH)
         print(f"wrote edition to {edition_path}")
         return 0
 

@@ -1,0 +1,97 @@
+---
+interface Props {
+  /** Site-relative path; resolved against the current origin when shared. */
+  href: string;
+  title: string;
+  variant?: "text" | "chip";
+}
+
+const { href, title, variant = "text" } = Astro.props;
+---
+
+<button
+  type="button"
+  class:list={["share", `share--${variant}`]}
+  data-share-url={href}
+  data-share-title={title}
+>
+  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+    <path
+      d="M8 1.5v8.5M4.75 4.5 8 1.25l3.25 3.25M3 7.5H2.25v7h11.5v-7H13"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.4"></path>
+  </svg>
+  <span data-share-label aria-live="polite">Share</span>
+  <span class="visually-hidden"> “{title}”</span>
+</button>
+
+<script>
+  const RESET_MS = 2000;
+
+  async function share(button: HTMLButtonElement): Promise<void> {
+    const url = new URL(button.dataset.shareUrl ?? "/", window.location.origin).href;
+    const title = button.dataset.shareTitle ?? document.title;
+    const label = button.querySelector<HTMLElement>("[data-share-label]");
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, url });
+        return;
+      } catch (error) {
+        if ((error as DOMException).name === "AbortError") return;
+      }
+    }
+    let message = "Link copied";
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      window.prompt("Copy this link:", url);
+      message = "Share";
+    }
+    if (label) {
+      label.textContent = message;
+      window.setTimeout(() => {
+        label.textContent = "Share";
+      }, RESET_MS);
+    }
+  }
+
+  document.addEventListener("click", (event) => {
+    const button = (event.target as Element | null)?.closest<HTMLButtonElement>(
+      "[data-share-url]"
+    );
+    if (button) void share(button);
+  });
+</script>
+
+<style>
+  .share {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    color: var(--ink-2);
+    transition: color var(--fast) var(--ease);
+  }
+  .share:hover {
+    color: var(--accent);
+  }
+  .share--text {
+    margin-block: -12px;
+  }
+  .share--chip {
+    padding-inline: var(--space-3);
+    border: var(--hairline);
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  .share--chip:hover {
+    border-color: var(--accent);
+  }
+</style>

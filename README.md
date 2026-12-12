@@ -60,8 +60,10 @@ repository secrets, never in the repo.
    Actions).
 3. **Cloudflare Pages**: connect the repo at [pages.cloudflare.com](https://pages.cloudflare.com).
    Build settings: framework preset "Astro", root directory `web`, build command
-   `npm run build`, output directory `dist`. Every push (including the daily bot commit)
-   rebuilds the site.
+   `npm run build` (Astro, then the Pagefind search index), output directory `dist`.
+   Set the environment variable `SITE_URL` to the site's public URL (default
+   `https://ai-news-agent.pages.dev`); canonical links, Open Graph images, RSS and the
+   sitemap use it. Every push (including the daily bot commit) rebuilds the site.
 4. Test it: Actions tab > "Daily edition" > Run workflow (tick "dry run" first if you
    want a no-LLM rehearsal).
 
@@ -77,6 +79,12 @@ repository secrets, never in the repo.
 - **No repeats**: `data/memory/shipped_urls.json` records every URL ever published and
   the date it first ran. A story whose links have all run before is never published
   again. If the file is missing it is rebuilt from `data/editions/`.
+- **Story timelines**: `data/memory/story_index.json` keeps every story ever published
+  (key, dates, URLs, last summary) so a story that returns after the 7-day memory window
+  is still published as an update and joins its `/story/<key>/` timeline. If the file
+  is missing it is rebuilt from `data/editions/`.
+- **Run stats**: each run writes `data/stats.json` (feeds, counts per stage, drop
+  reasons, models). The site's "How this works" page shows them.
 - **Source balance**: at most 3 stories per publisher per edition
   (`MAX_STORIES_PER_SOURCE` in `pipeline/edition.py`); the most valuable ones win.
 - **Backfill a missed day**: Actions tab > "Daily edition" > Run workflow, and enter the

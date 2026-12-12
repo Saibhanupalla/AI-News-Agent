@@ -5,11 +5,14 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "astro": "^5.0.0"
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^5.0.0",
+    "pagefind": "^1.6.0",
+    "satori": "^0.64.3"
   }
 }

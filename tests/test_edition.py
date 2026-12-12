@@ -167,6 +167,7 @@ def test_build_and_write_edition_writes_valid_json(data_dir: Path) -> None:
         editions_dir=data_dir / "editions",
         memory_path=data_dir / "memory" / "recent_stories.json",
         ledger_path=data_dir / "memory" / "shipped_urls.json",
+        story_index_path=data_dir / "memory" / "story_index.json",
     )
     assert out.name == f"{FROZEN_TODAY}.json"
     edition = Edition.model_validate(json.loads(out.read_text()))

@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import TopicChips from "../components/TopicChips.astro";
 import {
   allItems,
   editionNumber,
@@ -36,10 +37,11 @@ for (const day of days) {
 <Base title={`Archive — ${SITE.name}`} description="Every edition of The Daily Brief, by month.">
   <header class="wrap archive-head">
     <h1 class="archive-head__title">Archive</h1>
-    <p class="meta archive-head__meta">
+    <p class="meta archive-head__meta" data-archive-count>
       {days.length} {days.length === 1 ? "edition" : "editions"}
     </p>
   </header>
+  {days.length > 0 && <TopicChips />}
 
   <div class="wrap">
     {
@@ -47,7 +49,7 @@ for (const day of days) {
         <p class="archive-empty">No editions published yet.</p>
       ) : (
         [...months].map(([month, list]) => (
-          <section class="month" aria-labelledby={`m-${list[0].date.slice(0, 7)}`}>
+          <section class="month" data-archive-month aria-labelledby={`m-${list[0].date.slice(0, 7)}`}>
             <h2 class="month__title" id={`m-${list[0].date.slice(0, 7)}`}>
               {month}
             </h2>
@@ -74,8 +76,18 @@ for (const day of days) {
         ))
       )
     }
+    <div class="archive-empty" data-archive-empty hidden>
+      <p>
+        No editions cover <span data-archive-empty-topics>those topics</span> yet.
+      </p>
+      <p class="meta">Pick other topics above, or choose All to see every edition.</p>
+    </div>
   </div>
 </Base>
+
+<script>
+  import "../scripts/archive-client";
+</script>
 
 <style>
   .archive-head {
@@ -96,8 +108,8 @@ for (const day of days) {
   .archive-head__meta {
     padding-bottom: 0.4em;
   }
-  .archive-head + .wrap {
-    border-top: 0;
+  .chips + .wrap {
+    margin-top: var(--space-4);
   }
   .month {
     border-top: var(--rule-2);
@@ -164,7 +176,10 @@ for (const day of days) {
     font-family: var(--font-serif);
     font-size: var(--text-xl);
   }
-  @media (min-width: 900px) {
+  .archive-empty .meta {
+    margin-top: var(--space-2);
+    font-family: var(--font-sans);
+  }  @media (min-width: 900px) {
     .month {
       grid-template-columns: repeat(12, minmax(0, 1fr));
     }

@@ -18,6 +18,7 @@ const { edition, number, storyCount, minutes } = Astro.props;
 const { day, stamp } = mastheadDate(edition.date);
 const updated = formatUpdated(edition.generated_at, edition.date);
 const headline = headlineOf(edition);
+const kicker = edition.headline ? "The day in one line" : "The day";
 // Pre-V2 editions carry a 2-3 sentence intro; it reads as a standfirst, not a headline.
 const isLongLine = headline.split(/\s+/).length > 25;
 ---
@@ -48,7 +49,7 @@ const isLongLine = headline.split(/\s+/).length > 25;
   {
     headline && (
       <p class="masthead__headline">
-        <span class="kicker masthead__kicker">The day in one line</span>
+        <span class="kicker masthead__kicker">{kicker}</span>
         <span class:list={["masthead__sentence", isLongLine && "masthead__sentence--long"]}>
           {headline}
         </span>

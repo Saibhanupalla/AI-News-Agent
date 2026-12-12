@@ -16,6 +16,21 @@ FROZEN_NOW = datetime(2026, 8, 24, 8, 0, 0, tzinfo=UTC)
 FROZEN_TODAY = "2026-08-24"
 
 
+REAL_DATA = Path(__file__).parent.parent / "data"
+
+
+def _real_data_snapshot() -> dict[Path, int]:
+    return {p: p.stat().st_mtime_ns for p in REAL_DATA.rglob("*") if p.is_file()}
+
+
+@pytest.fixture(autouse=True)
+def real_data_untouched():
+    """Fail any test that writes to the repo's real data/ tree instead of a temp dir."""
+    before = _real_data_snapshot()
+    yield
+    assert _real_data_snapshot() == before, "a test modified files under data/"
+
+
 def fixture_feed(name: str) -> bytes:
     return (FIXTURES / "feeds" / name).read_bytes()
 

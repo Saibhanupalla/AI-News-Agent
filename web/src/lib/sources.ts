@@ -32,10 +32,16 @@ export function publisherName(source: EditionSource): string {
   return LEGACY_FEED_NAMES[source.name] ?? source.name;
 }
 
-/** One link per publisher, first URL wins. */
+// Legacy Google News links are opaque redirects, so they can't name the real publisher.
+function isRedirect(source: EditionSource): boolean {
+  return /^https?:\/\/news\.google\.com\//.test(source.url);
+}
+
+/** One link per publisher, first URL wins. Redirect-only sources count only when alone. */
 export function outlets(sources: EditionSource[]): EditionSource[] {
+  const direct = sources.filter((source) => !isRedirect(source));
   const seen = new Map<string, EditionSource>();
-  for (const source of sources) {
+  for (const source of direct.length > 0 ? direct : sources) {
     const name = publisherName(source);
     if (!seen.has(name)) seen.set(name, { name, url: source.url });
   }

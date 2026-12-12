@@ -9,6 +9,7 @@ import {
   type Edition,
   type EditionItem,
 } from "../lib/editions";
+import { storyHref } from "../lib/stories";
 
 interface Props {
   edition: Edition;
@@ -79,7 +80,7 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
     ) : (
       <div class="front">
         <div class="front__lead">
-          {lead && <LeadStory item={lead} />}
+          {lead && <LeadStory item={lead} href={storyHref(edition.date, lead)} />}
           {previous && previous.items.length > 0 && (
             <section class="previously" aria-labelledby="previously-heading">
               <h2 id="previously-heading" class="section-head">
@@ -106,7 +107,7 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
               </h2>
               <ol role="list">
                 {must.map(({ item, n }) => (
-                  <StoryItem item={item} number={n} />
+                  <StoryItem item={item} number={n} href={storyHref(edition.date, item)} />
                 ))}
               </ol>
             </section>
@@ -123,7 +124,7 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
               </h2>
               <ol role="list">
                 {stories.map(({ item, n }) => (
-                  <StoryItem item={item} number={n} />
+                  <StoryItem item={item} number={n} href={storyHref(edition.date, item)} />
                 ))}
               </ol>
             </section>
@@ -136,7 +137,7 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
               </h2>
               <ol role="list">
                 {continuing.map(({ item, n }) => (
-                  <StoryItem item={item} number={n} />
+                  <StoryItem item={item} number={n} href={storyHref(edition.date, item)} />
                 ))}
               </ol>
             </section>
@@ -379,9 +380,6 @@ const isEmpty = !lead && sections.length === 0 && continuing.length === 0;
     text-transform: uppercase;
     color: var(--accent);
     vertical-align: 0.2em;
-  }
-  .new-badge[hidden] {
-    display: none;
   }
   .new-badge::before {
     content: "";

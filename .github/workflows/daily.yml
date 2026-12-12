@@ -110,7 +110,7 @@ jobs:
         run: |
           git config user.name "briefing-bot"
           git config user.email "actions@github.com"
-          git add data/editions data/memory
+          git add data/editions data/memory data/stats.json
           if git diff --cached --quiet; then
             echo "nothing new to commit"
           else

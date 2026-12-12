@@ -25,6 +25,8 @@ def offline_world(monkeypatch: pytest.MonkeyPatch, data_dir: Path) -> Path:
     monkeypatch.setattr(pipeline.run, "EDITIONS_DIR", data_dir / "editions")
     monkeypatch.setattr(pipeline.run, "MEMORY_PATH", data_dir / "memory" / "recent.json")
     monkeypatch.setattr(pipeline.run, "LEDGER_PATH", data_dir / "memory" / "shipped.json")
+    monkeypatch.setattr(pipeline.run, "STORY_INDEX_PATH", data_dir / "memory" / "index.json")
+    monkeypatch.setattr(pipeline.run, "STATS_PATH", data_dir / "stats.json")
     monkeypatch.setattr(pipeline.run, "load_feeds", lambda: [TECH_PRESS])
     monkeypatch.setattr(pipeline.run, "HttpxFetcher", lambda: stub)
     monkeypatch.setattr(pipeline.gemini, "GeminiClient", FakeLLM)
@@ -39,6 +41,22 @@ def test_run_builds_edition_with_generated_at(offline_world: Path) -> None:
     assert edition.generated_at is not None
     assert edition.generated_at.tzinfo is not None
     assert edition.must_know
+
+
+def test_run_writes_stats_for_the_how_it_works_page(offline_world: Path) -> None:
+    assert main(["run", "--date", FROZEN_TODAY]) == 0
+    stats = json.loads((offline_world / "stats.json").read_text())
+    edition = Edition.model_validate_json(
+        (offline_world / "editions" / f"{FROZEN_TODAY}.json").read_text()
+    )
+    shipped = len(edition.must_know) + len(edition.continuing)
+    shipped += sum(len(items) for items in edition.sections.values())
+    assert stats["date"] == FROZEN_TODAY
+    assert stats["feeds"] == {"total": 1, "with_items": 1}
+    assert stats["articles_in"] >= stats["clusters"] >= stats["after_freshness"]
+    assert stats["after_freshness"] >= stats["after_quality"] >= stats["shipped"] == shipped
+    assert stats["sources"] >= 1
+    assert (offline_world / "memory" / "index.json").exists()
 
 
 def test_second_run_same_day_is_a_noop(offline_world: Path, monkeypatch) -> None:
