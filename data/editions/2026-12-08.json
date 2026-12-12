@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "intro": "OpenAI's leadership is calling for a strategic slowdown in AI development to address potential safety risks. Meanwhile, Cohere is expanding its model offerings with new open-source and lightweight transcription tools.",
+  "must_know": [
+    {
+      "cluster_id": "458efa3de2788702",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "summary": "OpenAI chief scientist Jakub Pachocki has expressed concerns regarding a potential AI arms race. He advocates for establishing a stopping point for model development to avoid risks associated with unchecked progression.",
+      "why_it_matters": "Internal concerns from OpenAI leadership highlight ongoing industry debates about the safety and pace of frontier model development.",
+      "topic_ids": [
+        "foundation-models",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown"
+        }
+      ]
+    },
+    {
+      "cluster_id": "89f391908513374a",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "OpenAI's chief scientist, Jakub Pachocki, warns that an unchecked AI arms race could lead to dangerous system development. He emphasizes the need for a strategic pause or stopping point in AI capabilities.",
+      "why_it_matters": "Provides insight into the internal philosophical tension at OpenAI regarding the speed and safety of its AI research.",
+      "topic_ids": [
+        "foundation-models",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+        }
+      ]
+    },
+    {
+      "cluster_id": "6f52ac64f0c728ac",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "summary": "Cohere has released an updated version of its open-source transcription model and introduced a new 'nano' version. The model includes features for speech cleaning, making it suitable for dictation.",
+      "why_it_matters": "Expands the availability of lightweight, high-quality audio transcription tools for developers.",
+      "topic_ids": [
+        "foundation-models",
+        "open-source"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
+        }
+      ]
+    }
+  ],
+  "sections": {},
+  "continuing": []
+}
