@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "intro": "The debate over AI development intensifies as scrutiny grows around both its environmental footprint and corporate safety standards. Former industry insiders are now turning to lawmakers to demand stricter oversight on frontier model progress.",
+  "must_know": [
+    {
+      "cluster_id": "3c0dfe4adc743ad6",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to introduce legislation aimed at slowing down the pace of frontier AI development. They argue that internal competitive pressures are prioritizing speed over critical safety protocols.",
+      "why_it_matters": "Internal advocacy for regulatory oversight highlights growing concerns within the AI industry regarding corporate safety standards.",
+      "topic_ids": [
+        "policy",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+        }
+      ]
+    },
+    {
+      "cluster_id": "145f5dd3b2f3ae57",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI's latest technical report indicates that a single ChatGPT query consumes a median of 0.33 watt-hours of energy. Critics argue these metrics minimize the true environmental and infrastructural toll on local communities.",
+      "why_it_matters": "Transparency regarding the environmental impact of AI model inference is increasingly scrutinized as data center energy consumption scales.",
+      "topic_ids": [
+        "foundation-models",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        }
+      ]
+    }
+  ],
+  "sections": {},
+  "continuing": []
+}

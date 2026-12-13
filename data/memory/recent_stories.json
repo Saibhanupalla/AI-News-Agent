@@ -1,51 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "hugging-face-unity-speech",
-      "urls": [
-        "https://huggingface.co/blog/unity-asr",
-        "https://microsoft.ai/news/mai-transcribe-2-5"
-      ],
-      "title": "AI Speech Recognition in Unity",
-      "first_seen": "2026-12-06",
-      "last_shipped": "2026-12-06",
-      "last_summary": "The Hugging Face blog highlights the integration of AI speech recognition capabilities within the Unity game development environment. This allows developers to incorporate voice-based interaction into their projects.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "india-startup-tax-clarity",
-      "urls": [
-        "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback"
-      ],
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "first_seen": "2026-12-06",
-      "last_shipped": "2026-12-06",
-      "last_summary": "The Indian government has issued new guidance to clarify how overseas investors can claim tax treaty benefits. This follows industry lobbying efforts triggered by tax disputes, notably involving Tiger Global.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "stanford-platos-key-research",
-      "urls": [
-        "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-      ],
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "first_seen": "2026-12-06",
-      "last_shipped": "2026-12-06",
-      "last_summary": "Stanford researchers have introduced 'Plato's Key,' a method for rotation and global scaling that enables large language models to utilize external representations. This approach aims to improve how models access and process shared knowledge.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "llm-instruction-override-study",
-      "urls": [
-        "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
-      ],
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "first_seen": "2026-12-06",
-      "last_shipped": "2026-12-06",
-      "last_summary": "A new research paper examines the prevalence of 'silent instruction overrides' across 15 frontier and open-source models. The study evaluates how effectively these models resist attempts to subvert their original instructions without user awareness.",
-      "was_must_know": true
-    },
-    {
       "event_key": "apple-ai-agent-store",
       "urls": [
         "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
@@ -421,6 +376,28 @@
       "first_seen": "2026-12-12",
       "last_shipped": "2026-12-12",
       "last_summary": "Benchmarking data suggests that OpenAI's GPT-6.3 Astra performs slightly below the Claude Fable 5.2 model while operating at significantly lower cost per task.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-environmental-reporting",
+      "urls": [
+        "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      ],
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "first_seen": "2026-12-13",
+      "last_shipped": "2026-12-13",
+      "last_summary": "OpenAI's latest technical report indicates that a single ChatGPT query consumes a median of 0.33 watt-hours of energy. Critics argue these metrics minimize the true environmental and infrastructural toll on local communities.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "ai-safety-lobbying",
+      "urls": [
+        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+      ],
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "first_seen": "2026-12-13",
+      "last_shipped": "2026-12-13",
+      "last_summary": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to introduce legislation aimed at slowing down the pace of frontier AI development. They argue that internal competitive pressures are prioritizing speed over critical safety protocols.",
       "was_must_know": true
     }
   ]
