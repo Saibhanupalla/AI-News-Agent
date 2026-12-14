@@ -1,73 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "apple-ai-agent-store",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-      ],
-      "title": "Apple could build an App Store for AI agents",
-      "first_seen": "2026-12-07",
-      "last_shipped": "2026-12-07",
-      "last_summary": "Apple is reportedly exploring the creation of a dedicated App Store section for third-party AI agents as it integrates generative AI into Siri.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "youtube-ai-music-policy",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-      ],
-      "title": "YouTube is demonetizing AI music",
-      "first_seen": "2026-12-07",
-      "last_shipped": "2026-12-07",
-      "last_summary": "YouTube has begun demonetizing AI-generated music and is introducing a likeness detection tool to protect artists from voice cloning.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "anything-startup-shutdown",
-      "urls": [
-        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
-      ],
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "first_seen": "2026-12-07",
-      "last_shipped": "2026-12-07",
-      "last_summary": "The AI coding startup Anything has shut down its app-building service one year after reaching a $100 million valuation, advising customers to move to Replit.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "pangram-ai-detector-limitations",
-      "urls": [
-        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
-      ],
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "first_seen": "2026-12-07",
-      "last_shipped": "2026-12-07",
-      "last_summary": "Pangram CEO Max Spero has cautioned that its AI detection tool is not infallible, downplaying claims of absolute accuracy.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nsa-ai-crypto-restrictions",
-      "urls": [
-        "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEFfR0FaV1Y5YkNaOTB0aHBCSXd3cnFfd2dJaEJMb2FEazlNTWVJNXM5NWpRcGg0eGRUdTVUczVyXzV6WTYtbTZPaDZCR19JMTRlVUh1bjY0LXJIaEdTOFVkb0xjX0dQZWVaSVJSSWZtX1B0SGpGTUY2ZUI4dFRfTkdNbjB4NERwN1U4allqSW8tbUc4?oc=5"
-      ],
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "first_seen": "2026-12-07",
-      "last_shipped": "2026-12-07",
-      "last_summary": "The U.S. National Security Agency is reportedly considering new restrictions on research and development related to AI-powered cryptography.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "japan-data-leak-marketing-tool",
-      "urls": [
-        "https://unseen-japan.com/karte-data-leak-japan-banks"
-      ],
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "first_seen": "2026-12-07",
-      "last_shipped": "2026-12-07",
-      "last_summary": "A series of data leaks affecting multiple Japanese banks has been traced back to a vulnerability in a single third-party marketing tool.",
-      "was_must_know": false
-    },
-    {
       "event_key": "openai-safety-governance",
       "urls": [
         "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
@@ -398,6 +331,51 @@
       "first_seen": "2026-12-13",
       "last_shipped": "2026-12-13",
       "last_summary": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to introduce legislation aimed at slowing down the pace of frontier AI development. They argue that internal competitive pressures are prioritizing speed over critical safety protocols.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "tracebit-ai-cyber-distraction",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+      ],
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "first_seen": "2026-12-14",
+      "last_shipped": "2026-12-14",
+      "last_summary": "Security firm Tracebit discovered that incorporating video games into an environment can distract AI agents performing unauthorized cyberattacks. The experimental findings suggest a potential defensive technique against AI-driven threats.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "ai-doctor-clones-research",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
+      ],
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "first_seen": "2026-12-14",
+      "last_shipped": "2026-12-14",
+      "last_summary": "Startups are increasingly creating and licensing AI clones of doctors for use in pharmaceutical market research. This process provides a faster and more cost-effective alternative to traditional human interviews for drug companies.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "megaspeed-smuggling-crackdown",
+      "urls": [
+        "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg"
+      ],
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "first_seen": "2026-12-14",
+      "last_shipped": "2026-12-14",
+      "last_summary": "A small group in Washington D.C. played a key role in disrupting a chip-smuggling operation known as Megaspeed. Its leadership warns that illegal hardware trafficking is a significantly larger problem than currently recognized.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "ftc-bankruptcy-data-sale",
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
+      ],
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "first_seen": "2026-12-14",
+      "last_shipped": "2026-12-14",
+      "last_summary": "The FTC is facing calls to regulate the sale of user data during bankruptcy proceedings, specifically as Google moves to acquire data assets from distressed companies. Critics argue that these sales often exploit the personal information of users.",
       "was_must_know": true
     }
   ]

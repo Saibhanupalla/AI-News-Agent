@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "intro": "Today's briefing highlights growing tension between emerging AI security defenses and the exploitation of data assets. We also look at new shifts in medical research and international efforts to curb illicit hardware trade.",
+  "must_know": [
+    {
+      "cluster_id": "a5d2413de4f4855e",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "The FTC is facing calls to regulate the sale of user data during bankruptcy proceedings, specifically as Google moves to acquire data assets from distressed companies. Critics argue that these sales often exploit the personal information of users.",
+      "why_it_matters": "This raises important concerns about digital privacy and the commodification of user data in corporate insolvency.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
+        }
+      ]
+    },
+    {
+      "cluster_id": "285eb3eb6de3b4d7",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit discovered that incorporating video games into an environment can distract AI agents performing unauthorized cyberattacks. The experimental findings suggest a potential defensive technique against AI-driven threats.",
+      "why_it_matters": "It offers a creative new approach to limiting the efficacy of autonomous AI attackers.",
+      "topic_ids": [
+        "research",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+        }
+      ]
+    },
+    {
+      "cluster_id": "ed97e6f820029829",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "summary": "A small group in Washington D.C. played a key role in disrupting a chip-smuggling operation known as Megaspeed. Its leadership warns that illegal hardware trafficking is a significantly larger problem than currently recognized.",
+      "why_it_matters": "It highlights the ongoing challenges of enforcing export controls on advanced AI-capable hardware.",
+      "topic_ids": [
+        "hardware",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "tools": [
+      {
+        "cluster_id": "295fb28d665ddc08",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "summary": "Startups are increasingly creating and licensing AI clones of doctors for use in pharmaceutical market research. This process provides a faster and more cost-effective alternative to traditional human interviews for drug companies.",
+        "why_it_matters": "This trend signals a shift in how medical market data is collected, raising questions about authenticity and data bias.",
+        "topic_ids": [
+          "startups-funding",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}
