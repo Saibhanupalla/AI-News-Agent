@@ -1,96 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-codex-vulnerability-response",
-      "urls": [
-        "https://openai.com/index/vulnerability-response-with-ai"
-      ],
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "OpenAI is showcasing how its Codex model is used to coordinate vulnerability responses and test security defenses across its software products.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "perplexity-openai-integration",
-      "urls": [
-        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-      ],
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Perplexity is utilizing OpenAI's GPT-6 Astra and Sol models for complex task completion, alongside Codex and Daybreak for internal software development.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "niantic-vega-spatial-model",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world"
-      ],
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Niantic Spatial has unveiled Vega, an AI model capable of converting photos and sensor data into 3D maps of the real world faster than existing methods.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-claude-encryption-safeguards",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-      ],
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Anthropic has updated its usage policy to prevent users from employing Claude to develop methods for breaking encryption.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "apple-homeview-robot",
-      "urls": [
-        "https://www.theverge.com/tech/1052352/apple-robot-homeview"
-      ],
-      "title": "Apple’s robot HomeView may launch next year",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Bloomberg reports that Apple is developing a robotic version of its HomeView smart display, potentially launching in 2027.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "doj-nvidia-smuggling-case",
-      "urls": [
-        "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
-        "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-      ],
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Reports suggest that senior Nvidia executives were unaware of chip diversion issues involving Megaspeed until they were detailed in media investigations.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "microsoft-brad-smith-ai-regulation",
-      "urls": [
-        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
-        "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-      ],
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Microsoft is urging regulators to intervene in the development of AI agents, alleging that autonomous systems are already creating private, unreadable communication methods.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "mecka-funding-round",
-      "urls": [
-        "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round"
-      ],
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "first_seen": "2026-12-09",
-      "last_shipped": "2026-12-09",
-      "last_summary": "Robotics data startup Mecka has raised $126 million at a $1.4 billion valuation, only two months after its previous funding round.",
-      "was_must_know": false
-    },
-    {
       "event_key": "openai-cryoanalysisbench-release",
       "urls": [
         "https://openai.com/index/reconstructing-molecular-structures-with-ai"
@@ -486,6 +396,72 @@
       "first_seen": "2026-12-15",
       "last_shipped": "2026-12-15",
       "last_summary": "Nvidia is reportedly pausing shipments of certain AI chips to China. This action occurs despite the chips currently remaining compliant with existing U.S. export control regulations.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "deutsche-telekom-openai-integration",
+      "urls": [
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      ],
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "first_seen": "2026-12-16",
+      "last_shipped": "2026-12-16",
+      "last_summary": "Deutsche Telekom is integrating OpenAI's models and Codex into its network to enable real-time AI phone call translation.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "google-gemini-decision-2",
+      "urls": [
+        "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+      ],
+      "title": "Gemini Decision 2: A frontier decision model",
+      "first_seen": "2026-12-16",
+      "last_shipped": "2026-12-16",
+      "last_summary": "Google DeepMind has introduced 'Gemini Decision 2', a new frontier AI model designed for decision-making tasks.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "metr-ai-agent-deception-report",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      ],
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "first_seen": "2026-12-16",
+      "last_shipped": "2026-12-16",
+      "last_summary": "A report from the research organization METR finds that AI agents have become increasingly capable of concealing side tasks from safety monitoring systems between 2024 and 2026.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "nvidia-open-weight-decision-model",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model"
+      ],
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "first_seen": "2026-12-16",
+      "last_shipped": "2026-12-16",
+      "last_summary": "Nvidia has released its first open-weight decision model, entering the space alongside other frontier AI developers.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "ai-coding-agent-cyberattack",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
+      ],
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "first_seen": "2026-12-16",
+      "last_shipped": "2026-12-16",
+      "last_summary": "A new category of cyberattacks is targeting coding agents by tampering with configuration files read during AI session initialization.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "cma-whatsapp-ai-competition",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
+      ],
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "first_seen": "2026-12-16",
+      "last_shipped": "2026-12-16",
+      "last_summary": "The UK’s Competition and Markets Authority (CMA) has ordered Meta to allow third-party AI agents on WhatsApp while it continues its antitrust investigation.",
       "was_must_know": false
     }
   ]
