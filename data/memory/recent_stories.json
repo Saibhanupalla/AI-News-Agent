@@ -463,6 +463,107 @@
       "last_shipped": "2026-12-16",
       "last_summary": "The UK’s Competition and Markets Authority (CMA) has ordered Meta to allow third-party AI agents on WhatsApp while it continues its antitrust investigation.",
       "was_must_know": false
+    },
+    {
+      "event_key": "google-school-ai-opt-out",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnE1N1J0bjRvcE50ZHgyd0pNV3J5dVBUVXc1ZVRpWmFGdGM0S0w0SE94b2NfeW91VzVBT0UtQm5neFFSTEVCZFNiTEpleXRSckJ2U3RJV095X21vVk5hTENsZ0x4bV9mZ3Q5ZVI0UTM0bXhEQUpDUDhHd0dBVFNBeUVyWTZSamRET0c3dy1hbERkXzkwTl9fZnl1aWNKb2M5UzZuMTRSRjNiMjFuQ2tXNQ?oc=5",
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+        "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+      ],
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Google has reversed its policy that previously required school-focused search products to include AI overviews. The move follows an FTC settlement, allowing schools to choose a version of the tool without AI features.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "meta-muse-glasses-rollout",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      ],
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Meta is rolling out its Muse AI agent to its smart glasses in the US as a beta feature. Users can now interact with the assistant via voice commands to perform tasks while shopping or navigating.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "meta-muse-multimedia-update",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop"
+      ],
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Meta's Muse agent has gained the capability to generate images and videos that can be shared across the company's social media platforms. The update is timed ahead of the holiday season.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "ai-safety-allegations-researchers",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+      ],
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Sworn statements from former OpenAI and Anthropic researchers allege that commercial pressures and internal incentives have undermined corporate AI safety standards.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "google-titanium-launch",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model"
+      ],
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Google has launched Titanium, a dedicated cyber security model used to help researchers identify zero-day vulnerabilities in critical systems.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "state-ag-ai-litigation",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+      ],
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Several state attorneys general are utilizing existing negligence and public nuisance laws to challenge frontier AI development, bypassing the need for new specialized legislation.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "cyera-funding-round",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
+      ],
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Cyera, a startup specializing in security for AI agents, has raised $1 billion, bringing its valuation to $20 billion.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "cognition-zellic-acquisition",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+      ],
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "Cognition, the maker of the Devin coding agent, has acquired cybersecurity startup Zellic, marking its second acquisition in two months.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "fervo-energy-google-loan",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google"
+      ],
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "first_seen": "2026-12-17",
+      "last_shipped": "2026-12-17",
+      "last_summary": "The US Department of Energy has approved a $4.8 billion loan for Fervo Energy to expand its geothermal power plant operations, which will provide energy to Google.",
+      "was_must_know": false
     }
   ]
 }
