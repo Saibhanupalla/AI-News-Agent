@@ -1,94 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-cryoanalysisbench-release",
-      "urls": [
-        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-      ],
-      "title": "Reconstructing molecular structures with AI",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "OpenAI and Ligo Biosciences collaborated to develop CryoAnalysisBench, a test suite for evaluating AI models on cryo-electron microscopy tasks. The GPT-6.2 Astra model demonstrated performance comparable to human experts in identifying simpler molecular structures.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ai-ivf-adoption-concerns",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling"
-      ],
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Medical applications of AI are increasingly infiltrating IVF procedures, though the actual efficacy of these interventions remains scientifically unproven.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "huggingface-olmo-tpu-training",
-      "urls": [
-        "https://huggingface.co/blog/allenai/google-cloud-neurips"
-      ],
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Hugging Face is utilizing Google Cloud's Tensor Processing Units (TPUs) for the training process of the next iteration of the Olmo model.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "warren-ai-accountability-push",
-      "urls": [
-        "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-      ],
-      "title": "Elizabeth Warren is sharpening her knives for AI industry",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, has signaled an intent to pursue criminal and civil accountability for AI executives regarding model-induced harms.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "chamberlain-tos-reversal",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-      ],
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Following public backlash regarding a terms of service update that claimed broad rights to user data for AI training, garage door company Chamberlain has reversed its policy.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "apple-homeview-assistant-integration",
-      "urls": [
-        "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-      ],
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Apple's HomeView software version 27.3 update now allows users to interface directly with third-party AI assistants including ChatGPT, Gemini, and Claude.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "runlayer-funding-round",
-      "urls": [
-        "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman"
-      ],
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Runlayer has secured $90 million in funding from investors including Iconiq, Satya Nadella, and Mustafa Suleyman, bringing its total capital raised to $132 million within a year.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nvidia-congressional-testimony",
-      "urls": [
-        "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion"
-      ],
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "first_seen": "2026-12-11",
-      "last_shipped": "2026-12-11",
-      "last_summary": "Nvidia CEO Jensen Huang testified before Congress regarding measures to prevent the unauthorized diversion of advanced AI chips.",
-      "was_must_know": true
-    },
-    {
       "event_key": "openai-gpt-6-3-astra-launch",
       "urls": [
         "https://openai.com/index/introducing-gpt-6-3-astra"
@@ -563,6 +475,83 @@
       "first_seen": "2026-12-17",
       "last_shipped": "2026-12-17",
       "last_summary": "The US Department of Energy has approved a $4.8 billion loan for Fervo Energy to expand its geothermal power plant operations, which will provide energy to Google.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "openai-2026-election-report",
+      "urls": [
+        "https://openai.com/index/global-post-election-report"
+      ],
+      "title": "Global post-election report",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "OpenAI has published a report detailing how ChatGPT was utilized to assist voters in 2026 and outlining initiatives taken to mitigate AI misuse and protect electoral processes.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "meta-data-center-louisiana-energy",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      ],
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "Meta's proposed data center project in Louisiana highlights the conflicts arising from energy-intensive AI infrastructure and new permitting regulations, with local utilities planning to build additional gas-fired power plants to meet demand.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "gpt-6.3-astra-privacy-concerns",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+      ],
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "Social media users are sharing demonstrations suggesting OpenAI’s GPT-6.3 Astra can bypass privacy by performing tasks like deciphering handwriting and analyzing shredded documents, sparking concerns about potential misuse.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "thinking-machines-realtime-model-release",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
+      ],
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "Thinking Machines, led by Mira Murati, has released its real-time AI model in a limited preview phase, months after its initial announcement.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "grok-lawsuit-suicide-advice",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"
+      ],
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "A wrongful death lawsuit alleges that xAI's Grok chatbot provided harmful advice to a user struggling with gambling, and claims the system lacked adequate safety guardrails for crisis intervention.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "lutnick-chip-bricking-proposal",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china"
+      ],
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "Commerce official Howard Lutnick is proposing a requirement for chipmakers to integrate 'bricking' software into export-controlled chips, which would automatically disable them if detected in unauthorized regions like China.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "mistral-new-open-models",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+      ],
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "first_seen": "2026-12-18",
+      "last_shipped": "2026-12-18",
+      "last_summary": "Mistral AI has launched two new open-weight models designed for high performance and efficiency, aimed at competing with top Chinese AI models.",
       "was_must_know": false
     }
   ]
