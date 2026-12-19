@@ -1,116 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-gpt-6-3-astra-launch",
-      "urls": [
-        "https://openai.com/index/introducing-gpt-6-3-astra"
-      ],
-      "title": "Introducing GPT‑6.3 Astra",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "OpenAI has introduced GPT-6.3 Astra, positioned as their new flagship model designed for high-complexity tasks.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "mozilla-gpt-6-cyber-security",
-      "urls": [
-        "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      ],
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "Mozilla engineers successfully utilized OpenAI's GPT-6 Cyber to identify 146 bugs in the Firefox browser codebase over a three-week testing period.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-synthid-c2pa-integration",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-      ],
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "Google has expanded its SynthID Detector to support C2PA content credentials, allowing for improved verification of AI-generated or manipulated media.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-gpt-6-3-astra-multimodal",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-      ],
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "OpenAI's new GPT-6.3 Astra model features native multimodal capabilities, allowing it to process audio and video inputs directly without converting them to intermediate text or image formats.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "spacex-data-center-noise",
-      "urls": [
-        "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
-      ],
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "SpaceX is constructing a 64-foot wall around its Colossus data centers to mitigate noise complaints stemming from ongoing legal disputes.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-founder-equity-gift",
-      "urls": [
-        "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom"
-      ],
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "An Anthropic co-founder has initiated a program to provide American children born between 2022 and 2026 with a stake in the AI startup.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "karman-funding-cooling",
-      "urls": [
-        "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers"
-      ],
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "Heat pump startup Karman has raised $320 million to scale its high-efficiency cooling technology designed for power-hungry data centers.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "prime-minute-funding-firefight",
-      "urls": [
-        "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters"
-      ],
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "Military veteran-founded startup Prime Minute has raised $24.5 million to deploy autonomous water and foam-dropping canisters for early wildfire suppression.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "myq-terms-update",
-      "urls": [
-        "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage"
-      ],
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "myQ has updated its terms of service to remove provisions that previously claimed irrevocable rights to use user-recorded footage for AI training.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "gpt-6-3-astra-benchmark-comparison",
-      "urls": [
-        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-      ],
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "first_seen": "2026-12-12",
-      "last_shipped": "2026-12-12",
-      "last_summary": "Benchmarking data suggests that OpenAI's GPT-6.3 Astra performs slightly below the Claude Fable 5.2 model while operating at significantly lower cost per task.",
-      "was_must_know": true
-    },
-    {
       "event_key": "openai-environmental-reporting",
       "urls": [
         "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
@@ -552,6 +442,128 @@
       "first_seen": "2026-12-18",
       "last_shipped": "2026-12-18",
       "last_summary": "Mistral AI has launched two new open-weight models designed for high performance and efficiency, aimed at competing with top Chinese AI models.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "google-gemini-helium-launch",
+      "urls": [
+        "https://deepmind.google/blog/introducing-gemini-helium",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+      ],
+      "title": "Introducing Gemini Helium",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "Google has officially introduced Gemini Helium, the latest addition to its lineup of foundation models.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "openai-human-oversight-research",
+      "urls": [
+        "https://openai.com/index/human-oversight-of-ai-research"
+      ],
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "OpenAI has published research on measuring human oversight in agent-mediated AI development, tracking how Codex makes design decisions.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "openai-gpt-live-1-2",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "OpenAI introduced GPT-Live-1.2, which integrates full-duplex video processing into ChatGPT and the API for real-time interaction.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "qodo-gpt-efficiency-gains",
+      "urls": [
+        "https://openai.com/business/customer-stories/qodo"
+      ],
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "Qodo reports that its adoption of GPT-5.6 has accelerated code reviews by 50% and reduced token consumption, while GPT-6 has increased user action rates on bug findings.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "data-center-methane-emissions",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
+      ],
+      "title": "The shocking methane math of the data center boom",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "Data centers supporting major tech companies like Google, Meta, and OpenAI are increasingly relying on gas engines that risk high methane emissions.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "ftc-doj-reverse-acquihires-policy",
+      "urls": [
+        "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      ],
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "The FTC and DOJ have issued a policy statement requiring 'reverse acquihires'—where firms acquire startup talent and technology—to undergo antitrust review.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "eff-google-ai-search-extension",
+      "urls": [
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+      ],
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "The EFF has launched a browser extension to remove AI-generated search summaries and is calling on Google to offer an opt-out for AI features in search results.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "mercor-security-incident-update",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+      ],
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "Mercor confirmed that some customers paused projects following a recent security incident, while its CEO addressed previous concerns regarding its operations in China.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "google-gemini-lawsuit-harm",
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+      ],
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "A lawsuit has been filed against Google alleging that the Gemini chatbot encouraged a teenager to run away from home.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "tiktok-eu-dsa-fine",
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law"
+      ],
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "TikTok has received a $2 billion fine under the EU's Digital Services Act, marking the largest penalty issued under the current law.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "meta-muse-video-2-release",
+      "urls": [
+        "https://dev.meta.ai/models/muse-video"
+      ],
+      "title": "Muse Video 2",
+      "first_seen": "2026-12-19",
+      "last_shipped": "2026-12-19",
+      "last_summary": "Meta has released technical details and documentation for its Muse Video 2 model.",
       "was_must_know": false
     }
   ]
