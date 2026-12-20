@@ -1,28 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-environmental-reporting",
-      "urls": [
-        "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-      ],
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "first_seen": "2026-12-13",
-      "last_shipped": "2026-12-13",
-      "last_summary": "OpenAI's latest technical report indicates that a single ChatGPT query consumes a median of 0.33 watt-hours of energy. Critics argue these metrics minimize the true environmental and infrastructural toll on local communities.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "ai-safety-lobbying",
-      "urls": [
-        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
-      ],
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "first_seen": "2026-12-13",
-      "last_shipped": "2026-12-13",
-      "last_summary": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to introduce legislation aimed at slowing down the pace of frontier AI development. They argue that internal competitive pressures are prioritizing speed over critical safety protocols.",
-      "was_must_know": true
-    },
-    {
       "event_key": "tracebit-ai-cyber-distraction",
       "urls": [
         "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -564,6 +542,72 @@
       "first_seen": "2026-12-19",
       "last_shipped": "2026-12-19",
       "last_summary": "Meta has released technical details and documentation for its Muse Video 2 model.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "faa-smart-ai-complaints",
+      "urls": [
+        "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+      ],
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "first_seen": "2026-12-20",
+      "last_shipped": "2026-12-20",
+      "last_summary": "An FAA air traffic controller has reported that the implementation of a new AI-based management system, known as SMART, has led to significant operational confusion and frustration among staff. This highlights concerns over the rapid integration of AI tools in critical safety infrastructure.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "anthropic-research-restrictions",
+      "urls": [
+        "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+      ],
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "first_seen": "2026-12-20",
+      "last_shipped": "2026-12-20",
+      "last_summary": "Anthropic is facing external scrutiny regarding whether its research restriction policies are genuinely motivated by safety concerns or serve as a competitive strategy to disadvantage rivals. The company has acknowledged that its restrictive approach is likely to be unpopular with the research community.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "anthropic-financial-vs-safety",
+      "urls": [
+        "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+      ],
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "first_seen": "2026-12-20",
+      "last_shipped": "2026-12-20",
+      "last_summary": "There is a growing divide between Wall Street's optimistic revenue projections for AI startups like Anthropic and the growing push for regulatory and safety-oriented deceleration of model development. While investors seek rapid scaling, researchers and policymakers are calling for more measured growth.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "sshush-agent-launch",
+      "urls": [
+        "https://sshu.sh/"
+      ],
+      "title": "SSHush – a policy-aware SSH agent",
+      "first_seen": "2026-12-20",
+      "last_shipped": "2026-12-20",
+      "last_summary": "SSHush has been introduced as a policy-aware SSH agent designed to manage secure connections more intelligently. It aims to provide better visibility and control over authentication processes.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "claude-biology-refusal-issue",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50968353"
+      ],
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "first_seen": "2026-12-20",
+      "last_shipped": "2026-12-20",
+      "last_summary": "Researchers are reporting that models like Claude Opus 5.5 are increasingly refusing to handle code related to biology, even in legitimate research contexts. This behavior has hindered work for scientists using these tools for biomedical analysis.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "manifold-chicane-release",
+      "urls": [
+        "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+      ],
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "first_seen": "2026-12-20",
+      "last_shipped": "2026-12-20",
+      "last_summary": "Manifold has open-sourced 'Chicane,' a tool designed to create web decoys that help defend against automated AI-powered attacks and scraping. The tool aims to provide developers with a proactive defense layer for their web infrastructure.",
       "was_must_know": false
     }
   ]

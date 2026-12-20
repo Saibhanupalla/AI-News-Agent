@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-20",
+  "intro": "Today's briefing focuses on the growing tension between rapid AI deployment and necessary safety measures. We examine how shifting institutional policies and emerging tools are impacting both critical infrastructure and professional research.",
+  "must_know": [
+    {
+      "cluster_id": "ab0fb5c294ff6c65",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An FAA air traffic controller has reported that the implementation of a new AI-based management system, known as SMART, has led to significant operational confusion and frustration among staff. This highlights concerns over the rapid integration of AI tools in critical safety infrastructure.",
+      "why_it_matters": "Real-world friction in high-stakes infrastructure highlights the dangers of forced AI adoption.",
+      "topic_ids": [
+        "policy",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+        }
+      ]
+    },
+    {
+      "cluster_id": "74ceec1c306f237a",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "Researchers are reporting that models like Claude Opus 5.5 are increasingly refusing to handle code related to biology, even in legitimate research contexts. This behavior has hindered work for scientists using these tools for biomedical analysis.",
+      "why_it_matters": "Over-sensitive safety filters are creating significant friction in scientific workflows.",
+      "topic_ids": [
+        "foundation-models",
+        "research"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        }
+      ]
+    },
+    {
+      "cluster_id": "0a7cb7050698551f",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic is facing external scrutiny regarding whether its research restriction policies are genuinely motivated by safety concerns or serve as a competitive strategy to disadvantage rivals. The company has acknowledged that its restrictive approach is likely to be unpopular with the research community.",
+      "why_it_matters": "Balancing safety with open research remains a central point of tension in AI governance.",
+      "topic_ids": [
+        "foundation-models",
+        "research",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "foundation-models": [
+      {
+        "cluster_id": "fa60cc525b0186ad",
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "There is a growing divide between Wall Street's optimistic revenue projections for AI startups like Anthropic and the growing push for regulatory and safety-oriented deceleration of model development. While investors seek rapid scaling, researchers and policymakers are calling for more measured growth.",
+        "why_it_matters": "The tension between aggressive financial growth and safety-conscious development is intensifying.",
+        "topic_ids": [
+          "foundation-models",
+          "startups-funding"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "edbf63b3fd038522",
+        "title": "SSHush – a policy-aware SSH agent",
+        "summary": "SSHush has been introduced as a policy-aware SSH agent designed to manage secure connections more intelligently. It aims to provide better visibility and control over authentication processes.",
+        "why_it_matters": "Better tooling for secure infrastructure access is critical for technical teams.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://sshu.sh/"
+          }
+        ]
+      },
+      {
+        "cluster_id": "c12de907679754cd",
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "summary": "Manifold has open-sourced 'Chicane,' a tool designed to create web decoys that help defend against automated AI-powered attacks and scraping. The tool aims to provide developers with a proactive defense layer for their web infrastructure.",
+        "why_it_matters": "As AI-powered scraping increases, open-source defensive tools are becoming essential for site operators.",
+        "topic_ids": [
+          "open-source",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}
