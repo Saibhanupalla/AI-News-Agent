@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-22",
+  "intro": "Today's tech landscape is defined by a tension between rapid AI advancement and increasing regulatory oversight. Major players are introducing specialized cybersecurity tools while facing legislative crackdowns and internal debates over safety standards.",
+  "must_know": [
+    {
+      "cluster_id": "aa140ca0ac26bc4a",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has passed three bills restricting chip exports following a significant security scandal at Nvidia, aiming to tighten control over AI-related hardware transfers.",
+      "why_it_matters": "Nvidia security concerns have catalyzed legislative action on critical hardware export policies.",
+      "topic_ids": [
+        "policy",
+        "hardware"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        }
+      ]
+    },
+    {
+      "cluster_id": "7bcfd617ed679f32",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "OpenAI introduced GPT-6.2 Cyber, a model specialized for vulnerability research and binary reverse engineering, accessible through the Daybreak Red program.",
+      "why_it_matters": "This release targets the cybersecurity market by providing specialized tooling for automated security analysis.",
+      "topic_ids": [
+        "foundation-models",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ]
+    },
+    {
+      "cluster_id": "3bf6047c1404228b",
+      "title": "Frontier Model Forum updates",
+      "summary": "The Frontier Model Forum has appointed a new Executive Director and established a $10 million AI Safety Fund. The industry body aims to set safety standards and facilitate information sharing among researchers and policymakers.",
+      "why_it_matters": "Major AI labs are coordinating efforts to standardize safety practices and provide funding for external safety research.",
+      "topic_ids": [
+        "foundation-models",
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/frontier-model-forum-updates"
+        },
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/frontier-model-forum"
+        },
+        {
+          "name": "Hacker News Front Page",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "policy": [
+      {
+        "cluster_id": "48563e6cfd429872",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, while concurrently implementing new restrictions that prevent these models from assisting with certain types of AI research.",
+        "why_it_matters": "Anthropic is balancing performance upgrades with increasingly restrictive safety policies that impact the research community.",
+        "topic_ids": [
+          "foundation-models",
+          "research",
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+          }
+        ]
+      },
+      {
+        "cluster_id": "573baa22f4c74270",
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "summary": "Neel Nanda, a researcher at Google DeepMind, has resigned, citing concerns over the rapid pace of frontier AI development and the potential obsolescence of current safety mechanisms.",
+        "why_it_matters": "Continued attrition of top researchers due to safety pacing concerns signals ongoing internal tension within leading AI labs.",
+        "topic_ids": [
+          "big-tech",
+          "research",
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+          }
+        ]
+      }
+    ],
+    "foundation-models": [
+      {
+        "cluster_id": "9935b53850acd722",
+        "title": "Introducing OpenAI Voyager",
+        "summary": "OpenAI introduced Voyager, a new program designed to grant companies and researchers access to advanced AI capabilities for solving complex, high-impact problems.",
+        "why_it_matters": "This program positions OpenAI to directly influence the application of frontier models in solving previously intractable industrial and research challenges.",
+        "topic_ids": [
+          "foundation-models",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/index/voyager"
+          }
+        ]
+      },
+      {
+        "cluster_id": "446ffdd3202a17c5",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "summary": "Physicists have utilized the GPT-Ada model to model an accelerating universe and simulate the Standard Model in real time, as detailed in two new preprints.",
+        "why_it_matters": "Demonstrates the practical utility of foundation models in accelerating high-level physics research.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/index/gpt-ada-physics"
+          }
+        ]
+      },
+      {
+        "cluster_id": "ee1c08d1485d9edb",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "summary": "Anthropic recently generated over 250 scientific conjectures using the Claude model to analyze genomic data, highlighting the potential for AI in biological hypothesis generation.",
+        "why_it_matters": "AI-driven discovery processes could significantly shift the pace of innovation in life sciences.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+          }
+        ]
+      },
+      {
+        "cluster_id": "84fa61836dd1ca8c",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "OpenAI has moved to loosen restrictions on its models for cybersecurity professionals to assist with faster system patching.",
+        "why_it_matters": "Responds to enterprise feedback on the tension between safety guardrails and the needs of security operations.",
+        "topic_ids": [
+          "foundation-models",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+          }
+        ]
+      }
+    ],
+    "big-tech": [
+      {
+        "cluster_id": "1b1770165e947ad5",
+        "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+        "summary": "Reports highlight the significant methane emissions and environmental impact associated with the surge in data center construction for AI compute.",
+        "why_it_matters": "The energy-intensive nature of AI scaling is leading to increased scrutiny of the industry's environmental footprint.",
+        "topic_ids": [
+          "big-tech",
+          "hardware"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}

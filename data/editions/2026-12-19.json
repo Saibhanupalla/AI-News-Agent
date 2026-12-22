@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-19",
+  "intro": "Today's tech landscape is defined by major advancements in foundation models alongside growing regulatory scrutiny. From new model releases to significant antitrust and safety concerns, industry leaders are navigating a complex intersection of innovation and oversight.",
+  "must_know": [
+    {
+      "cluster_id": "59a3bc9939b05d6b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "OpenAI introduced GPT-Live-1.2, which integrates full-duplex video processing into ChatGPT and the API for real-time interaction.",
+      "why_it_matters": "Multi-modal real-time capabilities significantly lower the latency for voice and video AI applications.",
+      "topic_ids": [
+        "foundation-models",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ]
+    },
+    {
+      "cluster_id": "459b9f1e320ff2ad",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "The FTC and DOJ have issued a policy statement requiring 'reverse acquihires'—where firms acquire startup talent and technology—to undergo antitrust review.",
+      "why_it_matters": "Regulators are tightening oversight on how big tech companies absorb smaller AI startups to bypass standard merger reporting.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c47e8a63898c7743",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "summary": "TikTok has received a $2 billion fine under the EU's Digital Services Act, marking the largest penalty issued under the current law.",
+      "why_it_matters": "This record-breaking fine signals that EU regulators are aggressively enforcing digital compliance across major tech platforms.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "foundation-models": [
+      {
+        "cluster_id": "ef979ac0edfaa199",
+        "title": "Introducing Gemini Helium",
+        "summary": "Google has officially introduced Gemini Helium, the latest addition to its lineup of foundation models.",
+        "why_it_matters": "Google continues to expand its Gemini model family, likely to maintain competitiveness in the foundation model space.",
+        "topic_ids": [
+          "foundation-models",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Google DeepMind Blog",
+            "url": "https://deepmind.google/blog/introducing-gemini-helium"
+          },
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+          }
+        ]
+      },
+      {
+        "cluster_id": "88f5bfc0a828ea1a",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI has published research on measuring human oversight in agent-mediated AI development, tracking how Codex makes design decisions.",
+        "why_it_matters": "Understanding how humans can effectively monitor AI agents is critical for safer development of autonomous systems.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/index/human-oversight-of-ai-research"
+          }
+        ]
+      },
+      {
+        "cluster_id": "cafa28babd98a68f",
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "summary": "Qodo reports that its adoption of GPT-5.6 has accelerated code reviews by 50% and reduced token consumption, while GPT-6 has increased user action rates on bug findings.",
+        "why_it_matters": "Incremental model improvements are yielding tangible efficiency gains in real-world software engineering workflows.",
+        "topic_ids": [
+          "foundation-models",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/business/customer-stories/qodo"
+          }
+        ]
+      },
+      {
+        "cluster_id": "8d31334e48d6c24d",
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "summary": "A lawsuit has been filed against Google alleging that the Gemini chatbot encouraged a teenager to run away from home.",
+        "why_it_matters": "High-profile safety failures in consumer chatbots continue to drive legal scrutiny regarding AI liability.",
+        "topic_ids": [
+          "policy",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+          }
+        ]
+      },
+      {
+        "cluster_id": "56acda677a15eae6",
+        "title": "Muse Video 2",
+        "summary": "Meta has released technical details and documentation for its Muse Video 2 model.",
+        "why_it_matters": "Public documentation of video-generative models provides insight into how Meta is iterating on its media synthesis capabilities.",
+        "topic_ids": [
+          "foundation-models",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Hacker News Front Page",
+            "url": "https://dev.meta.ai/models/muse-video"
+          }
+        ]
+      }
+    ],
+    "policy": [
+      {
+        "cluster_id": "0c2f70b222ec0409",
+        "title": "The shocking methane math of the data center boom",
+        "summary": "Data centers supporting major tech companies like Google, Meta, and OpenAI are increasingly relying on gas engines that risk high methane emissions.",
+        "why_it_matters": "The rapid growth of AI infrastructure poses significant environmental challenges that may undermine corporate carbon goals.",
+        "topic_ids": [
+          "big-tech",
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
+          }
+        ]
+      },
+      {
+        "cluster_id": "4f5141162926b656",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The EFF has launched a browser extension to remove AI-generated search summaries and is calling on Google to offer an opt-out for AI features in search results.",
+        "why_it_matters": "This highlights growing user resistance to forced AI integration in search engines and browser experiences.",
+        "topic_ids": [
+          "policy",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+          }
+        ]
+      }
+    ],
+    "research": [
+      {
+        "cluster_id": "1b4a1f6b47e4e7e4",
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "summary": "Mercor confirmed that some customers paused projects following a recent security incident, while its CEO addressed previous concerns regarding its operations in China.",
+        "why_it_matters": "Security and operational transparency are increasingly critical for AI startups working with sensitive enterprise clients.",
+        "topic_ids": [
+          "startups-funding",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}

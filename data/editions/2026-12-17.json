@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-17",
+  "intro": "Today's tech landscape is defined by a shift toward stricter oversight and corporate responsibility. From regulatory settlements to internal concerns over safety standards, the focus is increasingly on how companies balance innovation with public impact.",
+  "must_know": [
+    {
+      "cluster_id": "8518ed88916f0a01",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers allege that commercial pressures and internal incentives have undermined corporate AI safety standards.",
+      "why_it_matters": "Ongoing criticism regarding corporate AI safety governance is being formalized through legal and investigative scrutiny.",
+      "topic_ids": [
+        "foundation-models",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+        }
+      ]
+    },
+    {
+      "cluster_id": "700014129179da01",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google will allow school administrators to disable AI features in Search following a $1 billion settlement with the Federal Trade Commission. This reverses the company's previous policy that mandated AI integration for institutional users.",
+      "why_it_matters": "Schools are gaining more control over the AI tools used in educational environments, addressing privacy and pedagogical concerns.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
+        },
+        {
+          "name": "Google News: AI",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnE1N1J0bjRvcE50ZHgyd0pNV3J5dVBUVXc1ZVRpWmFGdGM0S0w0SE94b2NfeW91VzVBT0UtQm5neFFSTEVCZFNiTEpleXRSckJ2U3RJV095X21vVk5hTENsZ0x4bV9mZ3Q5ZVI0UTM0bXhEQUpDUDhHd0dBVFNBeUVyWTZSamRET0c3dy1hbERkXzkwTl9fZnl1aWNKb2M5UzZuMTRSRjNiMjFuQ2tXNQ?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c4216e1eab126aa1",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google has launched Titanium, a dedicated cyber security model used to help researchers identify zero-day vulnerabilities in critical systems.",
+      "why_it_matters": "Foundation models are increasingly being specialized for high-stakes defensive security tasks.",
+      "topic_ids": [
+        "foundation-models",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "policy": [
+      {
+        "cluster_id": "c64ced234a59e0dc",
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "summary": "Several state attorneys general are utilizing existing negligence and public nuisance laws to challenge frontier AI development, bypassing the need for new specialized legislation.",
+        "why_it_matters": "Legal risks for AI labs are increasing as state-level officials find new ways to regulate them using traditional legal frameworks.",
+        "topic_ids": [
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+          }
+        ]
+      }
+    ],
+    "big-tech": [
+      {
+        "cluster_id": "a34afa437a6d9b46",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "summary": "Meta is rolling out its Muse AI agent to its smart glasses in the US as a beta feature. Users can now interact with the assistant via voice commands to perform tasks while shopping or navigating.",
+        "why_it_matters": "Meta continues to integrate its advanced AI agents directly into wearable hardware.",
+        "topic_ids": [
+          "tools",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+          }
+        ]
+      },
+      {
+        "cluster_id": "c414574a156a1941",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Meta's Muse agent has gained the capability to generate images and videos that can be shared across the company's social media platforms. The update is timed ahead of the holiday season.",
+        "why_it_matters": "Generative media capabilities are becoming standardized features in mainstream consumer social platforms.",
+        "topic_ids": [
+          "tools",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop"
+          }
+        ]
+      },
+      {
+        "cluster_id": "7a2e7a72798799ec",
+        "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+        "summary": "The US Department of Energy has approved a $4.8 billion loan for Fervo Energy to expand its geothermal power plant operations, which will provide energy to Google.",
+        "why_it_matters": "Massive scaling of AI infrastructure is forcing large tech companies to invest deeply in dedicated, sustainable energy sources.",
+        "topic_ids": [
+          "big-tech",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "c1097af6ccd6cbae",
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "summary": "Cognition, the maker of the Devin coding agent, has acquired cybersecurity startup Zellic, marking its second acquisition in two months.",
+        "why_it_matters": "The race to build comprehensive AI engineering platforms is triggering a consolidation trend among specialized coding and security startups.",
+        "topic_ids": [
+          "startups-funding",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+          }
+        ]
+      }
+    ],
+    "startups-funding": [
+      {
+        "cluster_id": "0089c32502ed78a0",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "summary": "Cyera, a startup specializing in security for AI agents, has raised $1 billion, bringing its valuation to $20 billion.",
+        "why_it_matters": "Investors are pouring significant capital into the security infrastructure layer required for enterprise AI agents.",
+        "topic_ids": [
+          "startups-funding"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "4f754e2a41a9af21",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy that previously required school-focused search products to include AI overviews. The move follows an FTC settlement, allowing schools to choose a version of the tool without AI features.",
+      "why_it_matters": "This represents a significant concession in the deployment of forced AI features in education.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "update",
+      "update_delta": "Google confirmed it will provide school administrators with a version of Search that excludes AI features.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        }
+      ]
+    }
+  ]
+}
