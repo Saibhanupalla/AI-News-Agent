@@ -39,6 +39,11 @@ commit dates. The daily bot's `Edition: YYYY-MM-DD` commits are summarized per m
   Reuters, Google News" was one Reuters story). From the M3 review.
 - Pre-V2 editions, which have an intro instead of a one-line headline, label it "The
   day" rather than "The day in one line". From the M3 review.
+- The shipped-URL ledger and the story index now fold in any edition on disk they
+  haven't seen (e.g. ones published on another branch before a merge), so those URLs
+  are never republished and returning stories still join their timelines. The story
+  index records which editions it covers and was regenerated (779 stories through
+  2026-12-22). From the M4 review.
 
 ## 2026-12-08 — V2 M3: "The Daily Brief" redesign
 

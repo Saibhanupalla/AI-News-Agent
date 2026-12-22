@@ -75,6 +75,36 @@ def test_index_round_trips_and_is_seeded_from_editions_when_missing(tmp_path: Pa
     assert load_story_index(path).events["lab-model"].dates == ["2026-09-01"]
 
 
+def test_a_saved_index_catches_up_with_editions_it_never_saw(tmp_path: Path) -> None:
+    # E.g. editions another branch's bot published before a merge.
+    editions_dir = tmp_path / "editions"
+    editions_dir.mkdir()
+    first = edition("2026-09-01", item("a1", "Lab ships model", ["u1"], "lab-model"))
+    (editions_dir / "2026-09-01.json").write_text(json.dumps(first))
+    path = tmp_path / "index.json"
+    save_story_index(load_story_index(path, editions_dir), path)
+    later = edition("2026-09-04", item("b2", "Lab model gets API", ["u1", "u2"], "lab-api"))
+    (editions_dir / "2026-09-04.json").write_text(json.dumps(later))
+
+    caught_up = load_story_index(path, editions_dir)
+
+    assert caught_up.events["lab-model"].dates == ["2026-09-01", "2026-09-04"]
+    assert caught_up.events["lab-model"].aliases == ["lab-api"]
+    assert caught_up.editions == ["2026-09-01", "2026-09-04"]
+    assert caught_up == rebuild_story_index(editions_dir)
+    save_story_index(caught_up, path)
+    assert load_story_index(path, editions_dir) == caught_up
+
+
+def test_an_empty_edition_is_recorded_so_it_does_not_force_rebuilds(tmp_path: Path) -> None:
+    editions_dir = tmp_path / "editions"
+    editions_dir.mkdir()
+    (editions_dir / "2026-09-02.json").write_text(json.dumps(edition("2026-09-02")))
+    index = load_story_index(tmp_path / "missing.json", editions_dir)
+    assert index.editions == ["2026-09-02"]
+    assert index.seen_dates() == {"2026-09-02"}
+
+
 def test_story_from_ten_days_ago_resurfaces_as_a_possible_update() -> None:
     # Beyond the 7-day memory, but inside the index's 30-day window.
     index = StoryIndex()

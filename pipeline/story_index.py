@@ -33,6 +33,15 @@ class IndexedEvent(BaseModel):
 
 class StoryIndex(BaseModel):
     events: dict[str, IndexedEvent] = Field(default_factory=dict)
+    # Edition dates folded in, so editions published elsewhere (e.g. by another branch's
+    # bot) are noticed and indexed on the next load.
+    editions: list[str] = Field(default_factory=list)
+
+    def seen_dates(self) -> set[str]:
+        dates = set(self.editions)
+        for event in self.events.values():
+            dates.update(event.dates)
+        return dates
 
     def find(self, key: str, urls: list[str]) -> IndexedEvent | None:
         if key in self.events:
@@ -74,6 +83,8 @@ def _edition_items(payload: dict[str, Any]) -> list[dict[str, Any]]:
 
 def index_edition(index: StoryIndex, payload: dict[str, Any]) -> StoryIndex:
     date = payload["date"]
+    if date not in index.editions:
+        index.editions = sorted([*index.editions, date])
     for item in _edition_items(payload):
         urls = [s["url"] for s in item.get("sources", []) if s.get("url")]
         key = item.get("event_key") or item["cluster_id"]
@@ -89,17 +100,25 @@ def rebuild_story_index(editions_dir: Path) -> StoryIndex:
 
 
 def load_story_index(path: Path, editions_dir: Path | None = None) -> StoryIndex:
-    if path.exists():
-        return StoryIndex.model_validate_json(path.read_text())
-    if editions_dir is not None and editions_dir.exists():
+    """The saved index, rebuilt from `editions_dir` if it is missing or lacks any edition.
+
+    A full rebuild (rather than appending) keeps event keys identical to the site's
+    grouping, which always walks editions oldest first.
+    """
+    index = StoryIndex.model_validate_json(path.read_text()) if path.exists() else None
+    if editions_dir is None or not editions_dir.exists():
+        return index or StoryIndex()
+    on_disk = {p.stem for p in editions_dir.glob("*.json")}
+    if index is None or on_disk - index.seen_dates():
         return rebuild_story_index(editions_dir)
-    return StoryIndex()
+    return index
 
 
 def save_story_index(index: StoryIndex, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     ordered = dict(sorted(index.events.items()))
-    path.write_text(StoryIndex(events=ordered).model_dump_json(indent=1) + "\n")
+    saved = StoryIndex(events=ordered, editions=sorted(index.editions))
+    path.write_text(saved.model_dump_json(indent=1) + "\n")
 
 
 def match_event(cluster: Cluster, index: StoryIndex, today: str) -> IndexedEvent | None:

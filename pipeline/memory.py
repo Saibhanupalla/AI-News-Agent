@@ -89,12 +89,17 @@ def rebuild_ledger(editions_dir: Path) -> dict[str, str]:
 
 
 def load_ledger(path: Path, editions_dir: Path | None = None) -> dict[str, str]:
-    """Canonical URL -> first date shipped. Seeded from past editions when missing."""
-    if path.exists():
-        return dict(json.loads(path.read_text())["urls"])
+    """Canonical URL -> first date shipped.
+
+    Every edition in `editions_dir` is folded in (oldest date wins), so editions the saved
+    ledger never saw, e.g. ones published by another branch, still count as shipped.
+    """
+    ledger: dict[str, str] = dict(json.loads(path.read_text())["urls"]) if path.exists() else {}
     if editions_dir is not None and editions_dir.exists():
-        return rebuild_ledger(editions_dir)
-    return {}
+        for url, date in rebuild_ledger(editions_dir).items():
+            if url not in ledger or date < ledger[url]:
+                ledger[url] = date
+    return ledger
 
 
 def save_ledger(ledger: dict[str, str], path: Path) -> None:

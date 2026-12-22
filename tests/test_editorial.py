@@ -18,7 +18,7 @@ from pipeline.edition import (
 from pipeline.freshness import apply_freshness
 from pipeline.ingest import clean_text, ingest_feed
 from pipeline.llm import ClusterAnnotation, EditorialDecision
-from pipeline.memory import load_ledger, rebuild_ledger
+from pipeline.memory import load_ledger, rebuild_ledger, save_ledger
 from pipeline.models import Article, Cluster, DropReason, Feed, StoryMemory, StoryType
 from pipeline.publishers import publisher_for_url, unwrap_google_news
 from pipeline.quality import apply_quality
@@ -102,6 +102,26 @@ def test_ledger_is_seeded_from_past_editions_with_first_date(tmp_path: Path) -> 
     )
     assert rebuild_ledger(tmp_path) == {"https://a/1": "2026-09-01", "https://a/2": "2026-09-05"}
     assert load_ledger(tmp_path / "missing.json", tmp_path)["https://a/2"] == "2026-09-05"
+
+
+def test_ledger_folds_in_editions_it_never_saw(tmp_path: Path) -> None:
+    # E.g. editions another branch's bot published before a merge.
+    editions = tmp_path / "editions"
+    editions.mkdir()
+    path = tmp_path / "ledger.json"
+    save_ledger({"https://a/1": "2026-09-05", "https://kept/0": "2026-08-01"}, path)
+    write_json(editions / "2026-09-01.json", edition_payload("2026-09-01", ["https://a/1"]))
+    write_json(editions / "2026-09-09.json", edition_payload("2026-09-09", ["https://new/2"]))
+
+    ledger = load_ledger(path, editions)
+
+    assert ledger == {
+        "https://a/1": "2026-09-01",
+        "https://kept/0": "2026-08-01",
+        "https://new/2": "2026-09-09",
+    }
+    save_ledger(ledger, path)
+    assert load_ledger(path, editions) == ledger
 
 
 def test_writing_an_edition_records_only_shipped_urls(data_dir: Path) -> None:
