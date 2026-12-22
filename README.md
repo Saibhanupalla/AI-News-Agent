@@ -62,7 +62,7 @@ repository secrets, never in the repo.
    Build settings: framework preset "Astro", root directory `web`, build command
    `npm run build` (Astro, then the Pagefind search index), output directory `dist`.
    Set the environment variable `SITE_URL` to the site's public URL (default
-   `https://ai-news-agent.pages.dev`); canonical links, Open Graph images, RSS and the
+   `https://ai-news-agent-5ad.pages.dev`); canonical links, Open Graph images, RSS and the
    sitemap use it. Every push (including the daily bot commit) rebuilds the site.
 4. Test it: Actions tab > "Daily edition" > Run workflow (tick "dry run" first if you
    want a no-LLM rehearsal).
