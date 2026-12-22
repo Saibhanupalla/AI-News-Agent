@@ -1,139 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-gpt6-cyber-security",
-      "urls": [
-        "https://openai.com/index/dynamic-weird-machine-programming"
-      ],
-      "title": "Dynamic Weird Machine Programming",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "OpenAI is utilizing GPT-6 Cyber and dynamic weird machine programming to evaluate security vulnerabilities in NGINX HTTP/2. The research suggests that certain software flaws are more exploitable than previous assessments indicated.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "openai-enterprise-adoption-2026",
-      "urls": [
-        "https://openai.com/index/enterprise-ai-in-2027"
-      ],
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Enterprise adoption of AI more than doubled in 2026, with agentic workflows becoming increasingly prevalent across various industries. OpenAI highlights the growing performance gap between organizations that successfully integrate these systems and those that do not.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "meesho-ai-code-review",
-      "urls": [
-        "https://openai.com/business/customer-stories/meesho-code-review-codex"
-      ],
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Meesho has implemented an AI-powered code review system using GPT-6.1 Sol and the Codex SDK. The tool automatically handles low-risk pull requests while escalating complex code changes for human intervention.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-superintelligence-safety-policy",
-      "urls": [
-        "https://openai.com/index/preserving-human-understanding"
-      ],
-      "title": "Preserving human understanding in the age of superintelligence",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "OpenAI has published its framework for maintaining human oversight in superintelligence research. The company explicitly states it will avoid pursuing recursive self-improvement strategies for its models.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "ollive-ai-liability-tools",
-      "urls": [
-        "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-      ],
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Ollive AI is developing an insurance layer for AI liability utilizing OpenAI’s Decisions API and Codex. The system is designed to flag policy violations and facilitate automated testing of security fixes.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ai-doctor-clones",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs"
-      ],
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Startups are increasingly creating AI digital clones of doctors for use in medical market research. These digital twins replace human participants in studies traditionally paid for by pharmaceutical companies.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nvidia-kumo-tabular-model",
-      "urls": [
-        "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-      ],
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "NVIDIA has introduced the Kumo-Labs Tabular Language Prediction Model. This tool enables in-context learning capabilities specifically for tabular data within large language models.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-lyria-4-music",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
-      ],
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Google's updated music-generation AI, Lyria 4, now generates songs based on a predefined structure. Users can specify instrumentation, lyrics, and sections like verse or bridge, with the ability to revise specific timestamps without regenerating the entire track.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "galileo-app-launch",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
-      ],
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Former Microsoft executive Joe Belfiore has launched Galileo, an AI app designed to unify disparate chat histories across platforms into a single searchable database. The app aims to organize information rather than serve as a standalone chatbot.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "public-pro-ai-trading",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
-      ],
-      "title": "Public’s new trading platform is built around AI",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Brokerage platform Public is launching Public Pro, a new interface integrated with AI-driven trading tools. The platform allows users to query an AI assistant for stock trends and create custom trading indicators.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "tesla-fsd-eu-approval",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
-        "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
-      ],
-      "title": "Tesla gets the green light for FSD rollout in Europe",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Tesla has secured formal approval from EU member states to deploy its advanced driver-assistance system within the bloc. This development is viewed as a significant operational goal for the company.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "nvidia-china-export-pause",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
-      ],
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "first_seen": "2026-12-15",
-      "last_shipped": "2026-12-15",
-      "last_summary": "Nvidia is reportedly pausing shipments of certain AI chips to China. This action occurs despite the chips currently remaining compliant with existing U.S. export control regulations.",
-      "was_must_know": false
-    },
-    {
       "event_key": "deutsche-telekom-openai-integration",
       "urls": [
         "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
@@ -642,6 +509,118 @@
       "first_seen": "2026-12-21",
       "last_shipped": "2026-12-21",
       "last_summary": "DeepSeek AI has open-sourced 3FS, a high-performance distributed filesystem. The release is intended to support the high-throughput requirements of training large-scale foundation models.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "frontier-model-forum-update",
+      "urls": [
+        "https://openai.com/index/frontier-model-forum-updates",
+        "https://openai.com/index/frontier-model-forum",
+        "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum"
+      ],
+      "title": "Frontier Model Forum updates",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "The Frontier Model Forum has appointed a new Executive Director and established a $10 million AI Safety Fund. The industry body aims to set safety standards and facilitate information sharing among researchers and policymakers.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-voyager-launch",
+      "urls": [
+        "https://openai.com/index/voyager"
+      ],
+      "title": "Introducing OpenAI Voyager",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "OpenAI introduced Voyager, a new program designed to grant companies and researchers access to advanced AI capabilities for solving complex, high-impact problems.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "gpt-ada-physics-research",
+      "urls": [
+        "https://openai.com/index/gpt-ada-physics"
+      ],
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "Physicists have utilized the GPT-Ada model to model an accelerating universe and simulate the Standard Model in real time, as detailed in two new preprints.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "openai-cybersecurity-model",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber"
+      ],
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "OpenAI introduced GPT-6.2 Cyber, a model specialized for vulnerability research and binary reverse engineering, accessible through the Daybreak Red program.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "anthropic-genomics-research",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+      ],
+      "title": "Why biologists sense an AI reckoning ahead",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "Anthropic recently generated over 250 scientific conjectures using the Claude model to analyze genomic data, highlighting the potential for AI in biological hypothesis generation.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "ai-environmental-impact",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35"
+      ],
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "Reports highlight the significant methane emissions and environmental impact associated with the surge in data center construction for AI compute.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nvidia-chip-export-legislation",
+      "urls": [
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      ],
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "Congress has passed three bills restricting chip exports following a significant security scandal at Nvidia, aiming to tighten control over AI-related hardware transfers.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "anthropic-model-release-restrictions",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      ],
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, while concurrently implementing new restrictions that prevent these models from assisting with certain types of AI research.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "openai-cybersecurity-policy-adjustment",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+      ],
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "OpenAI has moved to loosen restrictions on its models for cybersecurity professionals to assist with faster system patching.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nanda-google-resignation",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+      ],
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "first_seen": "2026-12-22",
+      "last_shipped": "2026-12-22",
+      "last_summary": "Neel Nanda, a researcher at Google DeepMind, has resigned, citing concerns over the rapid pace of frontier AI development and the potential obsolescence of current safety mechanisms.",
       "was_must_know": false
     }
   ]
