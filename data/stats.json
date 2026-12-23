@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:43:32+00:00",
+  "feeds": {
+    "total": 16,
+    "with_items": 13
+  },
+  "articles_in": 218,
+  "clusters": 212,
+  "after_freshness": 208,
+  "after_quality": 15,
+  "shipped": 9,
+  "sources": 6,
+  "dropped": {
+    "duplicate_url": 4,
+    "evergreen": 3,
+    "low_quality": 38,
+    "off_topic": 129,
+    "source_cap": 23
+  },
+  "models": [
+    "gemini-3.1-flash-lite"
+  ]
+}

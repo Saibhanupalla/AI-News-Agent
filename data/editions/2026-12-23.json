@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:43:32Z",
+  "headline": "Anthropic reports AI agents now perform half its research, while Google acknowledges AI search reduces traffic to third-party websites.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "36bd20ffc8d43e46",
+      "event_key": "anthropic-research-agent-productivity",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summary": "Anthropic reports that AI agents now contribute to nearly half of its research operations, resulting in a 150-fold increase in code output per researcher.",
+      "why_it_matters": "The adoption of AI agents in research labs is significantly accelerating productivity, leading some labs to consider slowing training cycles to manage the pace of self-improvement.",
+      "topic_ids": [
+        "research",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2167129a8f636852",
+      "event_key": "google-ai-search-traffic-impact",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "In a briefly published Google Cloud blog post, the company acknowledged that its AI search integrations are causing a reduction in traffic to third-party websites.",
+      "why_it_matters": "This public admission underscores the growing conflict between AI-driven search experiences and the traditional web publishing ecosystem.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        }
+      ]
+    },
+    {
+      "cluster_id": "405742c61e44c0a9",
+      "event_key": "google-deepmind-agent-security-oversight",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind has unveiled an early assessment of a new internal security oversight agent designed to monitor and govern the actions of AI agents in real time.",
+      "why_it_matters": "As AI agents gain autonomy, automated oversight becomes critical for maintaining system safety.",
+      "topic_ids": [
+        "research",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "big-tech": [
+      {
+        "cluster_id": "b3ec849ea60b66db",
+        "event_key": "grammarly-lawsuit-settlement",
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "summary": "Grammarly's parent company, Superhuman, has agreed to pay approximately $3.5 million to settle a class-action lawsuit regarding the unauthorized use of names for its 'Expert Review' AI feature.",
+        "why_it_matters": "This highlights the legal risks AI companies face when using personal credentials or identities in training or marketing data.",
+        "topic_ids": [
+          "policy",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+          }
+        ]
+      },
+      {
+        "cluster_id": "1847ea4fb5a34b43",
+        "event_key": "meta-ai-agent-social-interaction",
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "summary": "Meta is developing a social networking vision where personal AI agents interact with each other to automate scheduling and communication between users.",
+        "why_it_matters": "This suggests a future where AI agents act as intermediaries in our social and professional lives.",
+        "topic_ids": [
+          "big-tech",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar"
+          }
+        ]
+      }
+    ],
+    "foundation-models": [
+      {
+        "cluster_id": "485b3725f878d0a2",
+        "event_key": "openai-gpt-6-3-astra-financial-launch",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "summary": "OpenAI has introduced a specialized version of ChatGPT for financial services, featuring enhanced financial reasoning, data access, and company screening tools powered by GPT-6.3 Astra.",
+        "why_it_matters": "Vertical-specific AI tools are expanding, offering specialized utility for industry professionals.",
+        "topic_ids": [
+          "foundation-models",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "fe5c30f30227b2e6",
+        "event_key": "cognition-devin-mobile-launch",
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "summary": "Cognition's AI coding agent, Devin, is now available on iPhone and iPad, allowing developers to manage coding tasks remotely.",
+        "why_it_matters": "Mobile integration for AI agents enables asynchronous developer workflows outside of traditional desktop environments.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+          }
+        ]
+      },
+      {
+        "cluster_id": "22e1f6861ce3a7b1",
+        "event_key": "eff-ai-search-stripper",
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "summary": "The Electronic Frontier Foundation (EFF) has released a browser extension that disables AI-generated search summaries on Google and Bing.",
+        "why_it_matters": "This provides users with a tool to reclaim traditional search results as AI summaries become standard in search engines.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "ac92d9bcd184c0b2",
+      "event_key": "google-ai-search-traffic-impact",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "Google stated that its recently deleted blog post regarding AI search and website traffic was an 'editorial lapse' and did not represent official company guidance.",
+      "why_it_matters": "The retraction highlights the sensitivity of Google's public narrative regarding the impact of AI search on web publishers.",
+      "topic_ids": [
+        "big-tech"
+      ],
+      "story_type": "update",
+      "update_delta": "Google has officially walked back the claims made in its previous blog post, calling it an editorial error.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines"
+        }
+      ]
+    }
+  ]
+}

@@ -8276,6 +8276,20 @@
    "last_summary": "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, has signaled an intent to pursue criminal and civil accountability for AI executives regarding model-induced harms.",
    "aliases": []
   },
+  "anthropic-research-agent-productivity": {
+   "event_key": "anthropic-research-agent-productivity",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work"
+   ],
+   "last_summary": "Anthropic reports that AI agents now contribute to nearly half of its research operations, resulting in a 150-fold increase in code output per researcher.",
+   "aliases": []
+  },
   "b035143e2aa925bb": {
    "event_key": "b035143e2aa925bb",
    "title": "Lame-duck Congress might actually do something: speed up energy projects",
@@ -9751,6 +9765,20 @@
    "last_summary": "Anduril and Qualcomm have announced a partnership to produce the 'BlueChip' laptop, aiming for a fully domestic US supply chain starting in 2027.",
    "aliases": []
   },
+  "cognition-devin-mobile-launch": {
+   "event_key": "cognition-devin-mobile-launch",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+   ],
+   "last_summary": "Cognition's AI coding agent, Devin, is now available on iPhone and iPad, allowing developers to manage coding tasks remotely.",
+   "aliases": []
+  },
   "d02999b25e3f8dba": {
    "event_key": "d02999b25e3f8dba",
    "title": "Instinct’s powerful AI assistant is raising privacy and security concerns",
@@ -11012,6 +11040,20 @@
    "last_summary": "Meta is implementing new AI-based detection tools to identify deceptive ads that redirect users to harmful content.",
    "aliases": []
   },
+  "eff-ai-search-stripper": {
+   "event_key": "eff-ai-search-stripper",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links"
+   ],
+   "last_summary": "The Electronic Frontier Foundation (EFF) has released a browser extension that disables AI-generated search summaries on Google and Bing.",
+   "aliases": []
+  },
   "eff5c639f496b787": {
    "event_key": "eff5c639f496b787",
    "title": "Popular AI leaderboard Arena nearly doubles valuation to $3.1B valuation in 10 months",
@@ -11688,6 +11730,77 @@
    ],
    "last_summary": "Brokerage platform Public is launching Public Pro, a new interface integrated with AI-driven trading tools. The platform allows users to query an AI assistant for stock trends and create custom trading indicators.",
    "aliases": []
+  },
+  "google-ai-search-traffic-impact": {
+   "event_key": "google-ai-search-traffic-impact",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+    "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+   ],
+   "last_summary": "Google stated that its recently deleted blog post regarding AI search and website traffic was an 'editorial lapse' and did not represent official company guidance.",
+   "aliases": []
+  },
+  "google-deepmind-agent-security-oversight": {
+   "event_key": "google-deepmind-agent-security-oversight",
+   "title": "Bringing real-time security oversight to AI agents",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+   ],
+   "last_summary": "Google DeepMind has unveiled an early assessment of a new internal security oversight agent designed to monitor and govern the actions of AI agents in real time.",
+   "aliases": []
+  },
+  "grammarly-lawsuit-settlement": {
+   "event_key": "grammarly-lawsuit-settlement",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+   ],
+   "last_summary": "Grammarly's parent company, Superhuman, has agreed to pay approximately $3.5 million to settle a class-action lawsuit regarding the unauthorized use of names for its 'Expert Review' AI feature.",
+   "aliases": []
+  },
+  "meta-ai-agent-social-interaction": {
+   "event_key": "meta-ai-agent-social-interaction",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar"
+   ],
+   "last_summary": "Meta is developing a social networking vision where personal AI agents interact with each other to automate scheduling and communication between users.",
+   "aliases": []
+  },
+  "openai-gpt-6-3-astra-financial-launch": {
+   "event_key": "openai-gpt-6-3-astra-financial-launch",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "urls": [
+    "https://openai.com/index/chatgpt-financial-services-updates"
+   ],
+   "last_summary": "OpenAI has introduced a specialized version of ChatGPT for financial services, featuring enhanced financial reasoning, data access, and company screening tools powered by GPT-6.3 Astra.",
+   "aliases": []
   }
  },
  "editions": [
@@ -11799,6 +11912,7 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ]
 }
