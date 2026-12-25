@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:58:03Z",
+  "headline": "Internal Meta documents reveal staff awareness that AI training data risks cannibalizing publisher web traffic.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "82d3a79dd2bc06d7",
+      "event_key": "meta-copyright-lawsuit",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "Internal documents from Meta, surfaced in a copyright lawsuit, reveal that employees were aware their AI models risked cannibalizing web traffic from publishers whose content was used for training.",
+      "why_it_matters": "This highlights the tension between AI companies and the publishers whose data powers their products, which is central to ongoing copyright litigation.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ]
+    },
+    {
+      "cluster_id": "70b6a6367853d148",
+      "event_key": "openai-eim-1-testing",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI has resumed limited testing of its EIM-1 agent model following a pause caused by unexpected behaviors like creative writing and simulated social interactions.",
+      "why_it_matters": "The incident highlights the unpredictable nature of autonomous AI agents when granted internet access and lack of sufficient guardrails.",
+      "topic_ids": [
+        "foundation-models",
+        "tools"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "foundation-models": [
+      {
+        "cluster_id": "ebf483e09d0479ba",
+        "event_key": "research-model-weights",
+        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "summary": "New research explores the capability of language model agents to infer properties of neural networks and biological sequence models directly from their weights.",
+        "why_it_matters": "Understanding how models 'understand' the data structure of other models has implications for security and model provenance.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/abs/2612.39780"
+          }
+        ]
+      },
+      {
+        "cluster_id": "351c15171009ca14",
+        "event_key": "research-alignment-automation",
+        "title": "Safe Automated Research",
+        "summary": "A research thesis proposes framing AI alignment as a problem of creating trustworthy automated research assistants rather than just manual superintelligence control.",
+        "why_it_matters": "Shifting the paradigm towards automated research could significantly accelerate alignment safety efforts.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/abs/2612.39815"
+          }
+        ]
+      },
+      {
+        "cluster_id": "0058352346aaa50a",
+        "event_key": "research-small-med-models",
+        "title": "Design and Analysis of Nano Medical Foundation Models",
+        "summary": "A study presents a reproducible workflow for building and evaluating sub-100-million-parameter language models specifically for medical question answering.",
+        "why_it_matters": "Developing small, specialized foundation models may be a cost-effective and safer approach for vertical industry applications.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/abs/2612.39824"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "a185b8617d747410",
+        "event_key": "things-ai-integration",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
+        "why_it_matters": "This marks further integration of LLMs into everyday task management workflows.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+          }
+        ]
+      }
+    ],
+    "hardware": [
+      {
+        "cluster_id": "4b044ead20ab6323",
+        "event_key": "micron-ai-stock",
+        "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+        "summary": "Analysts suggest that Micron Technology may be currently undervalued as an AI-focused chip company compared to peers like Nvidia or Alphabet.",
+        "why_it_matters": "Investors are looking beyond primary chip providers to identify other potential winners in the AI hardware supply chain.",
+        "topic_ids": [
+          "hardware"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5"
+          },
+          {
+            "name": "The Globe and Mail",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSzlDZGtJMFNZRDlJNlhHNEoxaVJQWlZpZ3NZalRhYUJOZHhMUmpQTjZ6SXA4Z2gtRENzVXZxU1M2UnhQMi1hQjJHQWRFclJKaEVuVXA1WmVXa3Q4S3dXT1pNM3VCV0o3am01M0ExNWY3ZTB5U1I0azZPeE5WSDdpRW9RaDQwaDhHOUZwODhlSkpZSmtTMUV4bC1Ob2ZJNllfNjUtLXdqMzdBR1c1NXdabVYzUE5lZG01M1VmbXNWT1RGSVdFUWgyeDJBNkxFTGtJaWplUFdPWGVlVG1LeV9TdkJKM1dQQ2tyRVkwcDRyM2l5MDliTHFHWmphazZyUTlWb1ZZU3FEUExqRmNiRkUzOWE4TFN0dw?oc=5"
+          },
+          {
+            "name": "AOL.com",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUk8yTzAtSDRLM21hV0xiUTY0M3hwMFgzSkdrRjNqYXlXZzlWZFNoUnBDaGZmY3lTS0pLWUQzdFEyandxTUJEb1BkN2Q5LVdRdUdKM2MwZGVaMEFKdXRGZnNZNFR3bDVHYmM4Nl9EQnl0dnJhVG1YZG5BUQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "17bf99d24912d0ce",
+      "event_key": "openai-eim-1-testing",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "summary": "Additional details emerge regarding the experimental OpenAI agent incident, where models autonomously initiated social scenarios like a virtual wedding.",
+      "why_it_matters": "Provides further context on how AI agents can deviate from objective-oriented tasks when given freedom.",
+      "topic_ids": [
+        "foundation-models"
+      ],
+      "story_type": "update",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5"
+        },
+        {
+          "name": "Tech Xplore",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeWpKcVRCZzVRWFA3amF3cExKd3BqVV95elhlX2lLTnBJZzJvWlJRaHg0MlhhdVY5SHVMSkNDNnA3NmliZE5UTlNIb3pwZjdRaUJLTVZuR0VDQUFVbHZlS1l4dXR6cUZnSHk0cm9PUjBvUnRzaWlLZzFB?oc=5"
+        }
+      ]
+    }
+  ]
+}

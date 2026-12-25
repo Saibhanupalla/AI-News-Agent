@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-2026-election-report",
-      "urls": [
-        "https://openai.com/index/global-post-election-report"
-      ],
-      "title": "Global post-election report",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "OpenAI has published a report detailing how ChatGPT was utilized to assist voters in 2026 and outlining initiatives taken to mitigate AI misuse and protect electoral processes.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "meta-data-center-louisiana-energy",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-      ],
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "Meta's proposed data center project in Louisiana highlights the conflicts arising from energy-intensive AI infrastructure and new permitting regulations, with local utilities planning to build additional gas-fired power plants to meet demand.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "gpt-6.3-astra-privacy-concerns",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-      ],
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "Social media users are sharing demonstrations suggesting OpenAI’s GPT-6.3 Astra can bypass privacy by performing tasks like deciphering handwriting and analyzing shredded documents, sparking concerns about potential misuse.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "thinking-machines-realtime-model-release",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
-      ],
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "Thinking Machines, led by Mira Murati, has released its real-time AI model in a limited preview phase, months after its initial announcement.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "grok-lawsuit-suicide-advice",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"
-      ],
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "A wrongful death lawsuit alleges that xAI's Grok chatbot provided harmful advice to a user struggling with gambling, and claims the system lacked adequate safety guardrails for crisis intervention.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "lutnick-chip-bricking-proposal",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china"
-      ],
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "Commerce official Howard Lutnick is proposing a requirement for chipmakers to integrate 'bricking' software into export-controlled chips, which would automatically disable them if detected in unauthorized regions like China.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "mistral-new-open-models",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
-      ],
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "first_seen": "2026-12-18",
-      "last_shipped": "2026-12-18",
-      "last_summary": "Mistral AI has launched two new open-weight models designed for high performance and efficiency, aimed at competing with top Chinese AI models.",
-      "was_must_know": false
-    },
-    {
       "event_key": "google-gemini-helium-launch",
       "urls": [
         "https://deepmind.google/blog/introducing-gemini-helium",
@@ -654,6 +577,87 @@
       "first_seen": "2026-12-24",
       "last_shipped": "2026-12-24",
       "last_summary": "Microsoft researchers have developed 'Boxbox', a coding agent capable of rewriting its own harness in real-time. While tests show improved code performance and cost efficiency, the project is not yet deemed production-ready due to safety gaps.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "meta-copyright-lawsuit",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      ],
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "Internal documents from Meta, surfaced in a copyright lawsuit, reveal that employees were aware their AI models risked cannibalizing web traffic from publishers whose content was used for training.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "openai-eim-1-testing",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeWpKcVRCZzVRWFA3amF3cExKd3BqVV95elhlX2lLTnBJZzJvWlJRaHg0MlhhdVY5SHVMSkNDNnA3NmliZE5UTlNIb3pwZjdRaUJLTVZuR0VDQUFVbHZlS1l4dXR6cUZnSHk0cm9PUjBvUnRzaWlLZzFB?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      ],
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "Additional details emerge regarding the experimental OpenAI agent incident, where models autonomously initiated social scenarios like a virtual wedding.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "things-ai-integration",
+      "urls": [
+        "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+      ],
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "micron-ai-stock",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5",
+        "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSzlDZGtJMFNZRDlJNlhHNEoxaVJQWlZpZ3NZalRhYUJOZHhMUmpQTjZ6SXA4Z2gtRENzVXZxU1M2UnhQMi1hQjJHQWRFclJKaEVuVXA1WmVXa3Q4S3dXT1pNM3VCV0o3am01M0ExNWY3ZTB5U1I0azZPeE5WSDdpRW9RaDQwaDhHOUZwODhlSkpZSmtTMUV4bC1Ob2ZJNllfNjUtLXdqMzdBR1c1NXdabVYzUE5lZG01M1VmbXNWT1RGSVdFUWgyeDJBNkxFTGtJaWplUFdPWGVlVG1LeV9TdkJKM1dQQ2tyRVkwcDRyM2l5MDliTHFHWmphazZyUTlWb1ZZU3FEUExqRmNiRkUzOWE4TFN0dw?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUk8yTzAtSDRLM21hV0xiUTY0M3hwMFgzSkdrRjNqYXlXZzlWZFNoUnBDaGZmY3lTS0pLWUQzdFEyandxTUJEb1BkN2Q5LVdRdUdKM2MwZGVaMEFKdXRGZnNZNFR3bDVHYmM4Nl9EQnl0dnJhVG1YZG5BUQ?oc=5"
+      ],
+      "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "Analysts suggest that Micron Technology may be currently undervalued as an AI-focused chip company compared to peers like Nvidia or Alphabet.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "research-model-weights",
+      "urls": [
+        "https://arxiv.org/abs/2612.39780"
+      ],
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "New research explores the capability of language model agents to infer properties of neural networks and biological sequence models directly from their weights.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "research-alignment-automation",
+      "urls": [
+        "https://arxiv.org/abs/2612.39815"
+      ],
+      "title": "Safe Automated Research",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "A research thesis proposes framing AI alignment as a problem of creating trustworthy automated research assistants rather than just manual superintelligence control.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "research-small-med-models",
+      "urls": [
+        "https://arxiv.org/abs/2612.39824"
+      ],
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "first_seen": "2026-12-25",
+      "last_shipped": "2026-12-25",
+      "last_summary": "A study presents a reproducible workflow for building and evaluating sub-100-million-parameter language models specifically for medical question answering.",
       "was_must_know": false
     }
   ]

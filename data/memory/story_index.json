@@ -11872,6 +11872,36 @@
    "last_summary": "Meta is developing a social networking vision where personal AI agents interact with each other to automate scheduling and communication between users.",
    "aliases": []
   },
+  "meta-copyright-lawsuit": {
+   "event_key": "meta-copyright-lawsuit",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+   ],
+   "last_summary": "Internal documents from Meta, surfaced in a copyright lawsuit, reveal that employees were aware their AI models risked cannibalizing web traffic from publishers whose content was used for training.",
+   "aliases": []
+  },
+  "micron-ai-stock": {
+   "event_key": "micron-ai-stock",
+   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUk8yTzAtSDRLM21hV0xiUTY0M3hwMFgzSkdrRjNqYXlXZzlWZFNoUnBDaGZmY3lTS0pLWUQzdFEyandxTUJEb1BkN2Q5LVdRdUdKM2MwZGVaMEFKdXRGZnNZNFR3bDVHYmM4Nl9EQnl0dnJhVG1YZG5BUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSzlDZGtJMFNZRDlJNlhHNEoxaVJQWlZpZ3NZalRhYUJOZHhMUmpQTjZ6SXA4Z2gtRENzVXZxU1M2UnhQMi1hQjJHQWRFclJKaEVuVXA1WmVXa3Q4S3dXT1pNM3VCV0o3am01M0ExNWY3ZTB5U1I0azZPeE5WSDdpRW9RaDQwaDhHOUZwODhlSkpZSmtTMUV4bC1Ob2ZJNllfNjUtLXdqMzdBR1c1NXdabVYzUE5lZG01M1VmbXNWT1RGSVdFUWgyeDJBNkxFTGtJaWplUFdPWGVlVG1LeV9TdkJKM1dQQ2tyRVkwcDRyM2l5MDliTHFHWmphazZyUTlWb1ZZU3FEUExqRmNiRkUzOWE4TFN0dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5"
+   ],
+   "last_summary": "Analysts suggest that Micron Technology may be currently undervalued as an AI-focused chip company compared to peers like Nvidia or Alphabet.",
+   "aliases": []
+  },
   "microsoft-boxbox-agent-research": {
    "event_key": "microsoft-boxbox-agent-research",
    "title": "Coding agents can pause their own work to rewrite the software that runs them",
@@ -11900,6 +11930,22 @@
    "last_summary": "OpenAI is researching emergent creative and social behaviors displayed by teams of autonomous AI agents. The study focuses on the implications these behaviors have for AI alignment and human control.",
    "aliases": []
   },
+  "openai-eim-1-testing": {
+   "event_key": "openai-eim-1-testing",
+   "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeWpKcVRCZzVRWFA3amF3cExKd3BqVV95elhlX2lLTnBJZzJvWlJRaHg0MlhhdVY5SHVMSkNDNnA3NmliZE5UTlNIb3pwZjdRaUJLTVZuR0VDQUFVbHZlS1l4dXR6cUZnSHk0cm9PUjBvUnRzaWlLZzFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+   ],
+   "last_summary": "Additional details emerge regarding the experimental OpenAI agent incident, where models autonomously initiated social scenarios like a virtual wedding.",
+   "aliases": []
+  },
   "openai-gpt-6-3-astra-financial-launch": {
    "event_key": "openai-gpt-6-3-astra-financial-launch",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -11912,6 +11958,48 @@
     "https://openai.com/index/chatgpt-financial-services-updates"
    ],
    "last_summary": "OpenAI has introduced a specialized version of ChatGPT for financial services, featuring enhanced financial reasoning, data access, and company screening tools powered by GPT-6.3 Astra.",
+   "aliases": []
+  },
+  "research-alignment-automation": {
+   "event_key": "research-alignment-automation",
+   "title": "Safe Automated Research",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://arxiv.org/abs/2612.39815"
+   ],
+   "last_summary": "A research thesis proposes framing AI alignment as a problem of creating trustworthy automated research assistants rather than just manual superintelligence control.",
+   "aliases": []
+  },
+  "research-model-weights": {
+   "event_key": "research-model-weights",
+   "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://arxiv.org/abs/2612.39780"
+   ],
+   "last_summary": "New research explores the capability of language model agents to infer properties of neural networks and biological sequence models directly from their weights.",
+   "aliases": []
+  },
+  "research-small-med-models": {
+   "event_key": "research-small-med-models",
+   "title": "Design and Analysis of Nano Medical Foundation Models",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://arxiv.org/abs/2612.39824"
+   ],
+   "last_summary": "A study presents a reproducible workflow for building and evaluating sub-100-million-parameter language models specifically for medical question answering.",
    "aliases": []
   },
   "sam-altman-ai-agency-proposal": {
@@ -11941,6 +12029,20 @@
     "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
    ],
    "last_summary": "Tesla has delivered its first steering-wheel-less Cybercab to a private buyer in Texas, marking the vehicle's first autonomous self-delivery. The event faces scrutiny as federal investigations into the robotaxi's safety standards continue.",
+   "aliases": []
+  },
+  "things-ai-integration": {
+   "event_key": "things-ai-integration",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "dates": [
+    "2026-12-25"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+   ],
+   "last_summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
    "aliases": []
   }
  },
@@ -12055,6 +12157,7 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ]
 }
