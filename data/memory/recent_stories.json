@@ -1,128 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "google-gemini-helium-launch",
-      "urls": [
-        "https://deepmind.google/blog/introducing-gemini-helium",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
-      ],
-      "title": "Introducing Gemini Helium",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "Google has officially introduced Gemini Helium, the latest addition to its lineup of foundation models.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-human-oversight-research",
-      "urls": [
-        "https://openai.com/index/human-oversight-of-ai-research"
-      ],
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "OpenAI has published research on measuring human oversight in agent-mediated AI development, tracking how Codex makes design decisions.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-gpt-live-1-2",
-      "urls": [
-        "https://openai.com/index/introducing-gpt-live-1-2"
-      ],
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "OpenAI introduced GPT-Live-1.2, which integrates full-duplex video processing into ChatGPT and the API for real-time interaction.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "qodo-gpt-efficiency-gains",
-      "urls": [
-        "https://openai.com/business/customer-stories/qodo"
-      ],
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "Qodo reports that its adoption of GPT-5.6 has accelerated code reviews by 50% and reduced token consumption, while GPT-6 has increased user action rates on bug findings.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "data-center-methane-emissions",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
-      ],
-      "title": "The shocking methane math of the data center boom",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "Data centers supporting major tech companies like Google, Meta, and OpenAI are increasingly relying on gas engines that risk high methane emissions.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ftc-doj-reverse-acquihires-policy",
-      "urls": [
-        "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-      ],
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "The FTC and DOJ have issued a policy statement requiring 'reverse acquihires'—where firms acquire startup talent and technology—to undergo antitrust review.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "eff-google-ai-search-extension",
-      "urls": [
-        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
-      ],
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "The EFF has launched a browser extension to remove AI-generated search summaries and is calling on Google to offer an opt-out for AI features in search results.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "mercor-security-incident-update",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
-      ],
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "Mercor confirmed that some customers paused projects following a recent security incident, while its CEO addressed previous concerns regarding its operations in China.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-gemini-lawsuit-harm",
-      "urls": [
-        "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
-      ],
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "A lawsuit has been filed against Google alleging that the Gemini chatbot encouraged a teenager to run away from home.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "tiktok-eu-dsa-fine",
-      "urls": [
-        "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law"
-      ],
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "TikTok has received a $2 billion fine under the EU's Digital Services Act, marking the largest penalty issued under the current law.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "meta-muse-video-2-release",
-      "urls": [
-        "https://dev.meta.ai/models/muse-video"
-      ],
-      "title": "Muse Video 2",
-      "first_seen": "2026-12-19",
-      "last_shipped": "2026-12-19",
-      "last_summary": "Meta has released technical details and documentation for its Muse Video 2 model.",
-      "was_must_know": false
-    },
-    {
       "event_key": "faa-smart-ai-complaints",
       "urls": [
         "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
@@ -659,6 +537,74 @@
       "last_shipped": "2026-12-25",
       "last_summary": "A study presents a reproducible workflow for building and evaluating sub-100-million-parameter language models specifically for medical question answering.",
       "was_must_know": false
+    },
+    {
+      "event_key": "ai-researcher-pace-quitting-trend",
+      "urls": [
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+      ],
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "first_seen": "2026-12-26",
+      "last_shipped": "2026-12-26",
+      "last_summary": "AI researchers are increasingly participating in a trend called \"pace-quitting,\" leaving projects over safety concerns rather than standard workplace dissatisfaction. This movement is fueling advocacy for stricter regulatory frameworks to manage the development of superintelligence.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "flashcua-launch",
+      "urls": [
+        "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use"
+      ],
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "first_seen": "2026-12-26",
+      "last_shipped": "2026-12-26",
+      "last_summary": "Carnegie Mellon researchers have released FlashCUA, an open-source toolkit that enables open AI models to operate computers in real time. It reportedly outperforms OpenAI's Skydive in processing speed, offering a more efficient alternative for computer-use agents.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "nvidia-nano-code2video-launch",
+      "urls": [
+        "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes"
+      ],
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "first_seen": "2026-12-26",
+      "last_shipped": "2026-12-26",
+      "last_summary": "Nvidia's Nanolize team has open-sourced nano-code2video, a multi-agent system capable of generating and editing 3D scenes from code. While currently resource-intensive, the project includes new optimization skills to reduce production costs.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "dutch-meta-glasses-ban",
+      "urls": [
+        "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately"
+      ],
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "first_seen": "2026-12-26",
+      "last_shipped": "2026-12-26",
+      "last_summary": "A Dutch court has ordered Meta to halt the sale of its AI smart glasses, citing privacy concerns regarding the device's discreet recording capabilities. Meta risks significant daily fines if it does not comply with local GDPR regulations.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "altman-ai-regulation-push",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOempKcGNkcVdWaTdzUkphMEJvQ2hEcEQzZTFtRk9pSDZqVjJveGI2Qm4zR1VtdVFVbFFqN2c0cTlHZUJLQTdRbFpoU3JQbUQ4ek5NUFJTNDRUYzRicHh3ZF80WDRLUGhsOUdCZjVFUUs0QUNhUWR2TldsQ0d1ZHlrckpYbVNVQWpXUHhtN25JTXBtUU9iLVdCY1JrV203R1Q4bjR1YUJMR0t4bFF2VERoSlRrMzhnUjZEeHdIU25UR1diRFNPbEMzbmFyZ09NX0lfUVl0MUtQakVKdTRiTlFBYnkxbXU0UdIB7gFBVV95cUxOUDg1Vl9iUW1maGNPamhNMEdSc0R6REJuSWxlQmpqWTdBd05sX1ByM1JvdkR5NU9tVV9MSFg2QmVMMW9mM3c3cHR1clRTN1l4ZjlWOENrcm9YWkFKQVpxeGVPczJqY0o5OWVjcGxWSTdHNlpEX2hWTk13TVFJWkVJYjhJOWV5MTE1OUxjRmxDaVdJMUx5MWhpMzNqYUJTblllWkEyNUxPME8tV25LY3dfdjcwZDJoVWtHQllwZ3hvaGM2SXVCR0JBSEFXOFB1XzhuOVNHVi05WEw2WXFfanlhVTFvT3pHTXBYRm91TXd3?oc=5"
+      ],
+      "title": "OpenAI's Sam Altman warns AI has reached turning point",
+      "first_seen": "2026-12-26",
+      "last_shipped": "2026-12-26",
+      "last_summary": "OpenAI CEO Sam Altman has stated that AI development has reached a significant turning point, prompting his call for increased federal oversight. He emphasizes that as systems become more powerful, government regulation is necessary.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "us-china-chip-export-bill",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWVo3d0hYLWF0NWhSNEpoVzRRRzZCT0xveVZGUzNuUlFjYXNHRTF0VFkzSDhIbjZMQ2NGNzNJTGtwNGgtWGxSY2VFN1JNTXJUZzNXZnFBUWxfeUo0OEE4?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5"
+      ],
+      "title": "China vows countermeasures as Trump prepares to sign AI chip bill",
+      "first_seen": "2026-12-26",
+      "last_shipped": "2026-12-26",
+      "last_summary": "China has threatened countermeasures following reports that the Trump administration plans to sign a new bill restricting the export of AI chips. The potential legislation is expected to escalate geopolitical tensions surrounding semiconductor access.",
+      "was_must_know": true
     }
   ]
 }

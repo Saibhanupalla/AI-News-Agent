@@ -8276,6 +8276,35 @@
    "last_summary": "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, has signaled an intent to pursue criminal and civil accountability for AI executives regarding model-induced harms.",
    "aliases": []
   },
+  "ai-researcher-pace-quitting-trend": {
+   "event_key": "ai-researcher-pace-quitting-trend",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+   ],
+   "last_summary": "AI researchers are increasingly participating in a trend called \"pace-quitting,\" leaving projects over safety concerns rather than standard workplace dissatisfaction. This movement is fueling advocacy for stricter regulatory frameworks to manage the development of superintelligence.",
+   "aliases": []
+  },
+  "altman-ai-regulation-push": {
+   "event_key": "altman-ai-regulation-push",
+   "title": "OpenAI's Sam Altman warns AI has reached turning point",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOempKcGNkcVdWaTdzUkphMEJvQ2hEcEQzZTFtRk9pSDZqVjJveGI2Qm4zR1VtdVFVbFFqN2c0cTlHZUJLQTdRbFpoU3JQbUQ4ek5NUFJTNDRUYzRicHh3ZF80WDRLUGhsOUdCZjVFUUs0QUNhUWR2TldsQ0d1ZHlrckpYbVNVQWpXUHhtN25JTXBtUU9iLVdCY1JrV203R1Q4bjR1YUJMR0t4bFF2VERoSlRrMzhnUjZEeHdIU25UR1diRFNPbEMzbmFyZ09NX0lfUVl0MUtQakVKdTRiTlFBYnkxbXU0UdIB7gFBVV95cUxOUDg1Vl9iUW1maGNPamhNMEdSc0R6REJuSWxlQmpqWTdBd05sX1ByM1JvdkR5NU9tVV9MSFg2QmVMMW9mM3c3cHR1clRTN1l4ZjlWOENrcm9YWkFKQVpxeGVPczJqY0o5OWVjcGxWSTdHNlpEX2hWTk13TVFJWkVJYjhJOWV5MTE1OUxjRmxDaVdJMUx5MWhpMzNqYUJTblllWkEyNUxPME8tV25LY3dfdjcwZDJoVWtHQllwZ3hvaGM2SXVCR0JBSEFXOFB1XzhuOVNHVi05WEw2WXFfanlhVTFvT3pHTXBYRm91TXd3?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5"
+   ],
+   "last_summary": "OpenAI CEO Sam Altman has stated that AI development has reached a significant turning point, prompting his call for increased federal oversight. He emphasizes that as systems become more powerful, government regulation is necessary.",
+   "aliases": []
+  },
   "anthropic-agent-operational-dominance": {
    "event_key": "anthropic-agent-operational-dominance",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -10316,6 +10345,20 @@
    "last_summary": "Google has announced Gemini Omni 1.2 Flash, a new model iteration optimized for speed and cost-efficiency. The update includes expanded support for processing longer video clips.",
    "aliases": []
   },
+  "dutch-meta-glasses-ban": {
+   "event_key": "dutch-meta-glasses-ban",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "urls": [
+    "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately"
+   ],
+   "last_summary": "A Dutch court has ordered Meta to halt the sale of its AI smart glasses, citing privacy concerns regarding the device's discreet recording capabilities. Meta risks significant daily fines if it does not comply with local GDPR regulations.",
+   "aliases": []
+  },
   "e056252ba19a5071": {
    "event_key": "e056252ba19a5071",
    "title": "Google’s AI note-taking app now allows you to interact with books",
@@ -11801,6 +11844,20 @@
    "last_summary": "Brokerage platform Public is launching Public Pro, a new interface integrated with AI-driven trading tools. The platform allows users to query an AI assistant for stock trends and create custom trading indicators.",
    "aliases": []
   },
+  "flashcua-launch": {
+   "event_key": "flashcua-launch",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "urls": [
+    "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use"
+   ],
+   "last_summary": "Carnegie Mellon researchers have released FlashCUA, an open-source toolkit that enables open AI models to operate computers in real time. It reportedly outperforms OpenAI's Skydive in processing speed, offering a more efficient alternative for computer-use agents.",
+   "aliases": []
+  },
   "google-ai-search-traffic-impact": {
    "event_key": "google-ai-search-traffic-impact",
    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
@@ -11914,6 +11971,20 @@
     "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them"
    ],
    "last_summary": "Microsoft researchers have developed 'Boxbox', a coding agent capable of rewriting its own harness in real-time. While tests show improved code performance and cost efficiency, the project is not yet deemed production-ready due to safety gaps.",
+   "aliases": []
+  },
+  "nvidia-nano-code2video-launch": {
+   "event_key": "nvidia-nano-code2video-launch",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "urls": [
+    "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes"
+   ],
+   "last_summary": "Nvidia's Nanolize team has open-sourced nano-code2video, a multi-agent system capable of generating and editing 3D scenes from code. While currently resource-intensive, the project includes new optimization skills to reduce production costs.",
    "aliases": []
   },
   "openai-agent-social-behavior-research": {
@@ -12044,6 +12115,21 @@
    ],
    "last_summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
    "aliases": []
+  },
+  "us-china-chip-export-bill": {
+   "event_key": "us-china-chip-export-bill",
+   "title": "China vows countermeasures as Trump prepares to sign AI chip bill",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWVo3d0hYLWF0NWhSNEpoVzRRRzZCT0xveVZGUzNuUlFjYXNHRTF0VFkzSDhIbjZMQ2NGNzNJTGtwNGgtWGxSY2VFN1JNTXJUZzNXZnFBUWxfeUo0OEE4?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5"
+   ],
+   "last_summary": "China has threatened countermeasures following reports that the Trump administration plans to sign a new bill restricting the export of AI chips. The potential legislation is expected to escalate geopolitical tensions surrounding semiconductor access.",
+   "aliases": []
   }
  },
  "editions": [
@@ -12158,6 +12244,7 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ]
 }

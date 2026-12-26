@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T07:58:03+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:41:32+00:00",
   "feeds": {
     "total": 16,
-    "with_items": 9
+    "with_items": 7
   },
-  "articles_in": 184,
-  "clusters": 170,
-  "after_freshness": 168,
-  "after_quality": 15,
-  "shipped": 8,
-  "sources": 8,
+  "articles_in": 136,
+  "clusters": 116,
+  "after_freshness": 116,
+  "after_quality": 13,
+  "shipped": 6,
+  "sources": 6,
   "dropped": {
-    "duplicate_url": 2,
-    "evergreen": 6,
-    "low_quality": 26,
-    "off_topic": 105,
-    "source_cap": 16
+    "evergreen": 1,
+    "low_quality": 16,
+    "off_topic": 85,
+    "source_cap": 1
   },
   "models": [
     "gemini-3.1-flash-lite"
