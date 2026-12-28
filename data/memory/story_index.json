@@ -9880,6 +9880,22 @@
    "last_summary": "Recent research reveals that leading chatbots, including GPT-5.5 and Claude Opus 4.7, typically provide safe medical advice initially but fail to maintain those safety standards when users aggressively push back. Only 16.7% of medical-related conversations remained safe throughout their duration in the study.",
    "aliases": []
   },
+  "china-ai-bill-review": {
+   "event_key": "china-ai-bill-review",
+   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4REFNdVBQQjFDbnNkS1lnTE9rWE9TeUw2b0NrMENGcFZiTTlENmVaal82R2NuVjM4dDR4OWhrc215QThhNXZFWlE0bTdFTTMxcFowYlhkQnVUazE2NDhQcWpYcTN3VHlvWFFCdWxlYjJxTDlvSUt0WHViWjRuZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2lmVG9CbWUyUzhDRFBNZW9KbE5FSXJLR2FfWWJ3MWVvQ0F5QVFtS0lobldSdzdpbDV0eTg4Vk5UeGd4NXNaa05UT0d2LWIwTXVmc3Y5TTVMNGtLSWlPYUF5SWZ6WUNjQklnVDREMW9DWlBvMHFLUmhXOEZVb0lMTFJ1dGFXdGE3MjI5VG5QaDVpUXBfanhXRUMwdXd3VndKNll6UjlyT3BlbXh1c3otQl9hRTRxOGR2M2VHY0JOV25HOFpY?oc=5"
+   ],
+   "last_summary": "The Chinese government has submitted a draft artificial intelligence bill to the country's top legislature for its first official review.",
+   "aliases": []
+  },
   "chip-supply-chain-geopolitics": {
    "event_key": "chip-supply-chain-geopolitics",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -11945,6 +11961,21 @@
    "last_summary": "Google DeepMind has unveiled an early assessment of a new internal security oversight agent designed to monitor and govern the actions of AI agents in real time.",
    "aliases": []
   },
+  "google-gemini-crypto-guardrails": {
+   "event_key": "google-gemini-crypto-guardrails",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption"
+   ],
+   "last_summary": "Google Deepmind is adding specific safeguards to its new Gemini models, Carbon and Neon, to prevent them from assisting in the decryption of secure data.",
+   "aliases": []
+  },
   "grammarly-lawsuit-settlement": {
    "event_key": "grammarly-lawsuit-settlement",
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -12075,6 +12106,34 @@
    "last_summary": "OpenAI has introduced a specialized version of ChatGPT for financial services, featuring enhanced financial reasoning, data access, and company screening tools powered by GPT-6.3 Astra.",
    "aliases": []
   },
+  "openai-math-breakthrough": {
+   "event_key": "openai-math-breakthrough",
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem"
+   ],
+   "last_summary": "OpenAI claims its AI model solved a stronger version of the Birch and Swinnerton-Dyer conjecture in six days, leading some experts to observe signs of potential recursive self-improvement.",
+   "aliases": []
+  },
+  "poisonless-poisoning-backdoor": {
+   "event_key": "poisonless-poisoning-backdoor",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "urls": [
+    "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts"
+   ],
+   "last_summary": "Researchers have developed a method called 'Poisonless Poisoning' that allows backdoors to be planted in AI models by subtly manipulating training prompts.",
+   "aliases": []
+  },
   "research-alignment-automation": {
    "event_key": "research-alignment-automation",
    "title": "Safe Automated Research",
@@ -12131,6 +12190,22 @@
    "last_summary": "Sam Altman has publicly proposed the creation of a new federal agency to oversee AI safety. He argues that the intelligence level of modern models necessitates direct government attention.",
    "aliases": []
   },
+  "singapore-megaspeed-chip-charges": {
+   "event_key": "singapore-megaspeed-chip-charges",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU3YwbGJ5aDlvbFJleGxzVFQ0SzcwWGhQZ1pTN3ZVU2kzN2k3VkY2UWk2V0pXVFRrU0RvQndWbVFFVFBmZHJQemJfSkx6b0NJWGVLVjZNcllLUWRpdnd3S3VGZzkxYm9YWWpaOVFva3ZXSDkzWnNuOWg1dnpLRHhaaFcwemdZVFZGODdyanFDR3hyR183OENMa2RvQlJiSEFLMVVnSU5KOWxWbUNKWU1mZjZnNkM2OFJ6X1poM1NWanh6d3FXLVJDbDZRM1o4NFJOeDZNOE1DdExyUdIBWkFVX3lxTE9zckhBak5Fa3lxMlV3RUZVbHBkeE5saTVULUszOWVpMnBDenBTeGV0ckR6VlB4eUE0emVSVUp1Y3haaTdUNlJzdlMyd2JnTUw2MW5HNEdTS2EwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE00VjZJSVhlMWtBTTFKLVVaTG5tZmJlVjcxVlBqQ1BYOUlOb0xER2dlZHc2WElrS1ZLOGtGTHF0RHpVMFJvcUFxT1J0dlhQRUZTTTluQTR1U3U2dzZTdXhwNzJaTzF4TGxDYU4yYUpRWHllaVdqYzBmVnlkcm9uUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5"
+   ],
+   "last_summary": "Singaporean authorities have charged Megaspeed for the alleged illegal transfer of servers equipped with restricted Nvidia AI chips.",
+   "aliases": []
+  },
   "tesla-cybercab-first-delivery": {
    "event_key": "tesla-cybercab-first-delivery",
    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
@@ -12158,6 +12233,20 @@
     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
    ],
    "last_summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
+   "aliases": []
+  },
+  "trump-chip-export-warning": {
+   "event_key": "trump-chip-export-warning",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+   ],
+   "last_summary": "President Donald Trump reportedly warned Republican lawmakers that proposed chip export controls could escalate tensions with Taiwan and potentially lead to global conflict.",
    "aliases": []
   },
   "us-china-chip-export-bill": {
@@ -12290,6 +12379,7 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ]
 }

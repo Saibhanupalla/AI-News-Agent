@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:42:53Z",
+  "headline": "OpenAI solves Millennium Prize math problem as China moves to pass comprehensive artificial intelligence legislation.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "5db488285b3b67f4",
+      "event_key": "openai-math-breakthrough",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI claims its AI model solved a stronger version of the Birch and Swinnerton-Dyer conjecture in six days, leading some experts to observe signs of potential recursive self-improvement.",
+      "why_it_matters": "Successful application of AI to long-standing mathematical problems marks a significant milestone in machine reasoning.",
+      "topic_ids": [
+        "research",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem"
+        }
+      ]
+    },
+    {
+      "cluster_id": "ef8c11e4eb34e271",
+      "event_key": "china-ai-bill-review",
+      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+      "summary": "The Chinese government has submitted a draft artificial intelligence bill to the country's top legislature for its first official review.",
+      "why_it_matters": "China is moving to formalize regulatory oversight of its domestic AI sector as the technology matures.",
+      "topic_ids": [
+        "policy",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2lmVG9CbWUyUzhDRFBNZW9KbE5FSXJLR2FfWWJ3MWVvQ0F5QVFtS0lobldSdzdpbDV0eTg4Vk5UeGd4NXNaa05UT0d2LWIwTXVmc3Y5TTVMNGtLSWlPYUF5SWZ6WUNjQklnVDREMW9DWlBvMHFLUmhXOEZVb0lMTFJ1dGFXdGE3MjI5VG5QaDVpUXBfanhXRUMwdXd3VndKNll6UjlyT3BlbXh1c3otQl9hRTRxOGR2M2VHY0JOV25HOFpY?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4REFNdVBQQjFDbnNkS1lnTE9rWE9TeUw2b0NrMENGcFZiTTlENmVaal82R2NuVjM4dDR4OWhrc215QThhNXZFWlE0bTdFTTMxcFowYlhkQnVUazE2NDhQcWpYcTN3VHlvWFFCdWxlYjJxTDlvSUt0WHViWjRuZw?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "7f526381658765fe",
+      "event_key": "trump-chip-export-warning",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "President Donald Trump reportedly warned Republican lawmakers that proposed chip export controls could escalate tensions with Taiwan and potentially lead to global conflict.",
+      "why_it_matters": "The warning highlights the geopolitical risks associated with tightening trade restrictions on critical semiconductor technology.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "research": [
+      {
+        "cluster_id": "49fd1d6b16db4dc7",
+        "event_key": "poisonless-poisoning-backdoor",
+        "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+        "summary": "Researchers have developed a method called 'Poisonless Poisoning' that allows backdoors to be planted in AI models by subtly manipulating training prompts.",
+        "why_it_matters": "This reveals a new vulnerability in model training pipelines that bypasses standard content filters.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts"
+          }
+        ]
+      }
+    ],
+    "policy": [
+      {
+        "cluster_id": "7a583aa16738fabb",
+        "event_key": "singapore-megaspeed-chip-charges",
+        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "summary": "Singaporean authorities have charged Megaspeed for the alleged illegal transfer of servers equipped with restricted Nvidia AI chips.",
+        "why_it_matters": "The case highlights the global enforcement efforts surrounding chip export controls and sensitive technology transfers.",
+        "topic_ids": [
+          "policy",
+          "hardware"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "CBS News",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00VjZJSVhlMWtBTTFKLVVaTG5tZmJlVjcxVlBqQ1BYOUlOb0xER2dlZHc2WElrS1ZLOGtGTHF0RHpVMFJvcUFxT1J0dlhQRUZTTTluQTR1U3U2dzZTdXhwNzJaTzF4TGxDYU4yYUpRWHllaVdqYzBmVnlkcm9uUQ?oc=5"
+          },
+          {
+            "name": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5"
+          },
+          {
+            "name": "MLex",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU3YwbGJ5aDlvbFJleGxzVFQ0SzcwWGhQZ1pTN3ZVU2kzN2k3VkY2UWk2V0pXVFRrU0RvQndWbVFFVFBmZHJQemJfSkx6b0NJWGVLVjZNcllLUWRpdnd3S3VGZzkxYm9YWWpaOVFva3ZXSDkzWnNuOWg1dnpLRHhaaFcwemdZVFZGODdyanFDR3hyR183OENMa2RvQlJiSEFLMVVnSU5KOWxWbUNKWU1mZjZnNkM2OFJ6X1poM1NWanh6d3FXLVJDbDZRM1o4NFJOeDZNOE1DdExyUdIBWkFVX3lxTE9zckhBak5Fa3lxMlV3RUZVbHBkeE5saTVULUszOWVpMnBDenBTeGV0ckR6VlB4eUE0emVSVUp1Y3haaTdUNlJzdlMyd2JnTUw2MW5HNEdTS2EwUQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "foundation-models": [
+      {
+        "cluster_id": "20ffc8394e1413d4",
+        "event_key": "google-gemini-crypto-guardrails",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "Google is implementing new safety guardrails to ensure its Gemini AI models cannot be used to undermine cryptographic security protocols.",
+        "why_it_matters": "As AI becomes more capable, major tech companies are proactively restricting features that could facilitate cyberattacks.",
+        "topic_ids": [
+          "foundation-models",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "bc302e82ef75be11",
+      "event_key": "google-gemini-crypto-guardrails",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summary": "Google Deepmind is adding specific safeguards to its new Gemini models, Carbon and Neon, to prevent them from assisting in the decryption of secure data.",
+      "why_it_matters": "Developers are increasingly addressing the dual-use nature of foundation models concerning cybersecurity.",
+      "topic_ids": [
+        "foundation-models",
+        "big-tech"
+      ],
+      "story_type": "update",
+      "update_delta": "New details specify the affected models as Carbon and Neon and highlight the industry's response to encryption risks.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption"
+        }
+      ]
+    }
+  ]
+}
