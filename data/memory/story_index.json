@@ -8276,6 +8276,20 @@
    "last_summary": "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, has signaled an intent to pursue criminal and civil accountability for AI executives regarding model-induced harms.",
    "aliases": []
   },
+  "ai-agent-liability-research": {
+   "event_key": "ai-agent-liability-research",
+   "title": "Users could be liable for what AI agents do, even when they have little control over them",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "urls": [
+    "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them"
+   ],
+   "last_summary": "Researchers from Harvard, Stanford, and MIT argue that AI providers should be held liable for agent actions, as many system prompts currently prioritize provider interests over those of the user. Their analysis shows that a significant portion of system instructions may work against the user's intent.",
+   "aliases": []
+  },
   "ai-fake-citations-study": {
    "event_key": "ai-fake-citations-study",
    "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -8345,6 +8359,20 @@
     "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"
    ],
    "last_summary": "Reports indicate that Anthropic employees have stopped writing most of their own code, relying instead on a massive network of AI agents. These agents communicate internally and enforce their own operational rules.",
+   "aliases": []
+  },
+  "anthropic-claude-privacy-controversy": {
+   "event_key": "anthropic-claude-privacy-controversy",
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
+   ],
+   "last_summary": "Anthropic disabled a internal verification module named 'Umber Finch' in its Claude desktop app following user reports that it tracked keyboard and mouse activity. Anthropic stated the module was intended for account farming detection and did not read user conversations.",
    "aliases": []
   },
   "anthropic-model-7-research": {
@@ -12120,6 +12148,20 @@
    "last_summary": "OpenAI claims its AI model solved a stronger version of the Birch and Swinnerton-Dyer conjecture in six days, leading some experts to observe signs of potential recursive self-improvement.",
    "aliases": []
   },
+  "perplexity-ai-evaluation-framework": {
+   "event_key": "perplexity-ai-evaluation-framework",
+   "title": "Can a word-guessing game keep AI under control?",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+   ],
+   "last_summary": "Perplexity is exploring new methods to measure the capabilities and safety of frontier AI models through complex evaluation tasks. These approaches aim to move beyond simple benchmarks to more accurately reflect real-world performance.",
+   "aliases": []
+  },
   "poisonless-poisoning-backdoor": {
    "event_key": "poisonless-poisoning-backdoor",
    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
@@ -12190,6 +12232,20 @@
    "last_summary": "Sam Altman has publicly proposed the creation of a new federal agency to oversee AI safety. He argues that the intelligence level of modern models necessitates direct government attention.",
    "aliases": []
   },
+  "senior-swe-bench-prompt-study": {
+   "event_key": "senior-swe-bench-prompt-study",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "urls": [
+    "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows"
+   ],
+   "last_summary": "A new benchmark, Senior SWE-bench, reveals that leading AI models struggle to complete programming tasks when given vague instructions. Researchers found that providing more precise prompts improved success rates by an average of 24.6 percentage points.",
+   "aliases": []
+  },
   "singapore-megaspeed-chip-charges": {
    "event_key": "singapore-megaspeed-chip-charges",
    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -12233,6 +12289,20 @@
     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
    ],
    "last_summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
+   "aliases": []
+  },
+  "trump-ai-export-control-bill": {
+   "event_key": "trump-ai-export-control-bill",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   ],
+   "last_summary": "President Donald Trump stated he will not sign a new bill imposing export controls on advanced AI chips intended for China, though he will allow the legislation to proceed into law. Trump criticized the bill as \"misguided\" and warned it would damage the U.S.-China relationship.",
    "aliases": []
   },
   "trump-chip-export-warning": {
@@ -12380,6 +12450,7 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ]
 }

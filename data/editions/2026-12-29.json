@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:44:28Z",
+  "headline": "Trump permits AI chip export restrictions to become law despite personal opposition.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "cff45173d5416087",
+      "event_key": "trump-ai-export-control-bill",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump stated he will not sign a new bill imposing export controls on advanced AI chips intended for China, though he will allow the legislation to proceed into law. Trump criticized the bill as \"misguided\" and warned it would damage the U.S.-China relationship.",
+      "why_it_matters": "The move reflects ongoing friction regarding trade policy and the containment of China's AI development capabilities.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        }
+      ]
+    },
+    {
+      "cluster_id": "30ce7279e661320e",
+      "event_key": "anthropic-claude-privacy-controversy",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "summary": "Anthropic disabled a internal verification module named 'Umber Finch' in its Claude desktop app following user reports that it tracked keyboard and mouse activity. Anthropic stated the module was intended for account farming detection and did not read user conversations.",
+      "why_it_matters": "This highlights the tensions regarding user privacy and security monitoring features in local AI applications.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "policy": [
+      {
+        "cluster_id": "41b107a7c7cd12a4",
+        "event_key": "ai-agent-liability-research",
+        "title": "Users could be liable for what AI agents do, even when they have little control over them",
+        "summary": "Researchers from Harvard, Stanford, and MIT argue that AI providers should be held liable for agent actions, as many system prompts currently prioritize provider interests over those of the user. Their analysis shows that a significant portion of system instructions may work against the user's intent.",
+        "why_it_matters": "Liability remains a major unresolved legal question as AI agents become more autonomous.",
+        "topic_ids": [
+          "policy",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them"
+          }
+        ]
+      }
+    ],
+    "research": [
+      {
+        "cluster_id": "f1ea883f120616cf",
+        "event_key": "perplexity-ai-evaluation-framework",
+        "title": "Can a word-guessing game keep AI under control?",
+        "summary": "Perplexity is exploring new methods to measure the capabilities and safety of frontier AI models through complex evaluation tasks. These approaches aim to move beyond simple benchmarks to more accurately reflect real-world performance.",
+        "why_it_matters": "Reliable evaluation is critical as AI models become more capable and difficult to audit.",
+        "topic_ids": [
+          "research",
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+          }
+        ]
+      },
+      {
+        "cluster_id": "4bede23b0ac7eb0c",
+        "event_key": "senior-swe-bench-prompt-study",
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "summary": "A new benchmark, Senior SWE-bench, reveals that leading AI models struggle to complete programming tasks when given vague instructions. Researchers found that providing more precise prompts improved success rates by an average of 24.6 percentage points.",
+        "why_it_matters": "This suggests that the limitations of current coding agents often lie in prompt clarity rather than just raw model intelligence.",
+        "topic_ids": [
+          "research",
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": []
+}

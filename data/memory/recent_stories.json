@@ -1,118 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "frontier-model-forum-update",
-      "urls": [
-        "https://openai.com/index/frontier-model-forum-updates",
-        "https://openai.com/index/frontier-model-forum",
-        "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum"
-      ],
-      "title": "Frontier Model Forum updates",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "The Frontier Model Forum has appointed a new Executive Director and established a $10 million AI Safety Fund. The industry body aims to set safety standards and facilitate information sharing among researchers and policymakers.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "openai-voyager-launch",
-      "urls": [
-        "https://openai.com/index/voyager"
-      ],
-      "title": "Introducing OpenAI Voyager",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "OpenAI introduced Voyager, a new program designed to grant companies and researchers access to advanced AI capabilities for solving complex, high-impact problems.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "gpt-ada-physics-research",
-      "urls": [
-        "https://openai.com/index/gpt-ada-physics"
-      ],
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "Physicists have utilized the GPT-Ada model to model an accelerating universe and simulate the Standard Model in real time, as detailed in two new preprints.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-cybersecurity-model",
-      "urls": [
-        "https://openai.com/index/introducing-gpt-6-2-cyber"
-      ],
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "OpenAI introduced GPT-6.2 Cyber, a model specialized for vulnerability research and binary reverse engineering, accessible through the Daybreak Red program.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "anthropic-genomics-research",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
-      ],
-      "title": "Why biologists sense an AI reckoning ahead",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "Anthropic recently generated over 250 scientific conjectures using the Claude model to analyze genomic data, highlighting the potential for AI in biological hypothesis generation.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "ai-environmental-impact",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35"
-      ],
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "Reports highlight the significant methane emissions and environmental impact associated with the surge in data center construction for AI compute.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nvidia-chip-export-legislation",
-      "urls": [
-        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-      ],
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "Congress has passed three bills restricting chip exports following a significant security scandal at Nvidia, aiming to tighten control over AI-related hardware transfers.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "anthropic-model-release-restrictions",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-      ],
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, while concurrently implementing new restrictions that prevent these models from assisting with certain types of AI research.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-cybersecurity-policy-adjustment",
-      "urls": [
-        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
-      ],
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "OpenAI has moved to loosen restrictions on its models for cybersecurity professionals to assist with faster system patching.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "nanda-google-resignation",
-      "urls": [
-        "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
-      ],
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "first_seen": "2026-12-22",
-      "last_shipped": "2026-12-22",
-      "last_summary": "Neel Nanda, a researcher at Google DeepMind, has resigned, citing concerns over the rapid pace of frontier AI development and the potential obsolescence of current safety mechanisms.",
-      "was_must_know": false
-    },
-    {
       "event_key": "openai-gpt-6-3-astra-financial-launch",
       "urls": [
         "https://openai.com/index/chatgpt-financial-services-updates"
@@ -566,6 +454,61 @@
       "last_shipped": "2026-12-28",
       "last_summary": "OpenAI claims its AI model solved a stronger version of the Birch and Swinnerton-Dyer conjecture in six days, leading some experts to observe signs of potential recursive self-improvement.",
       "was_must_know": true
+    },
+    {
+      "event_key": "trump-ai-export-control-bill",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      ],
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "first_seen": "2026-12-29",
+      "last_shipped": "2026-12-29",
+      "last_summary": "President Donald Trump stated he will not sign a new bill imposing export controls on advanced AI chips intended for China, though he will allow the legislation to proceed into law. Trump criticized the bill as \"misguided\" and warned it would damage the U.S.-China relationship.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "perplexity-ai-evaluation-framework",
+      "urls": [
+        "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+      ],
+      "title": "Can a word-guessing game keep AI under control?",
+      "first_seen": "2026-12-29",
+      "last_shipped": "2026-12-29",
+      "last_summary": "Perplexity is exploring new methods to measure the capabilities and safety of frontier AI models through complex evaluation tasks. These approaches aim to move beyond simple benchmarks to more accurately reflect real-world performance.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "senior-swe-bench-prompt-study",
+      "urls": [
+        "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows"
+      ],
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "first_seen": "2026-12-29",
+      "last_shipped": "2026-12-29",
+      "last_summary": "A new benchmark, Senior SWE-bench, reveals that leading AI models struggle to complete programming tasks when given vague instructions. Researchers found that providing more precise prompts improved success rates by an average of 24.6 percentage points.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-claude-privacy-controversy",
+      "urls": [
+        "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
+      ],
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "first_seen": "2026-12-29",
+      "last_shipped": "2026-12-29",
+      "last_summary": "Anthropic disabled a internal verification module named 'Umber Finch' in its Claude desktop app following user reports that it tracked keyboard and mouse activity. Anthropic stated the module was intended for account farming detection and did not read user conversations.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "ai-agent-liability-research",
+      "urls": [
+        "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them"
+      ],
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "first_seen": "2026-12-29",
+      "last_shipped": "2026-12-29",
+      "last_summary": "Researchers from Harvard, Stanford, and MIT argue that AI providers should be held liable for agent actions, as many system prompts currently prioritize provider interests over those of the user. Their analysis shows that a significant portion of system instructions may work against the user's intent.",
+      "was_must_know": false
     }
   ]
 }
