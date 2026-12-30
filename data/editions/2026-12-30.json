@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:24:59Z",
+  "headline": "Google confirms unauthorized actors stole Gemini 4 source code in a Christmas security breach.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "4a1a372755fe5427",
+      "event_key": "google-gemini-code-theft",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "Google reported a security breach occurring over December 24 and 25, 2026, where an unauthorized actor stole source code related to Gemini 4 Hydrogen and Gemini 4 Carbon models. The company stated that no user data was compromised.",
+      "why_it_matters": "The theft of proprietary model code highlights rising security risks for top-tier AI developers as they face increasingly sophisticated cyberattacks.",
+      "topic_ids": [
+        "big-tech",
+        "foundation-models",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "496c8199f6890ff2",
+      "event_key": "congress-ai-safety-hearings",
+      "title": "Congress to question five tech CEOs on artificial intelligence safety",
+      "summary": "Congress is preparing to hold hearings where executives from five major tech companies will testify regarding artificial intelligence safety measures.",
+      "why_it_matters": "Congressional scrutiny is a major driver of potential AI policy and regulatory frameworks moving into the new year.",
+      "topic_ids": [
+        "policy",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "KGW",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUNQUVc4LURpdnJOUVdVMnpDMDNSWDl5VEQxZHhDQm00OUJmay1XQ1c5T3Z0LXAwQ2ZoQjNpTC1MS0lpbC1xajN5MkpBVFNQREZ2NGhLZGpRbTN4NF9UM3NPajd3QVBjUG05bnlYZThKUHJtNEdjX1VpSXdkTlBJRjJSNi1JZENUUVRuZ1V1Y21DNjhIdWZ0b1hCb0toWGhsVXUwdTlYYjZiYnBLd1p2RTRvMG1fU25jNmJqeWJWakItMDVIcUExQUFWUUdjak9uYnpzek1mTG1jU0VkTXo0ZnlzQTllTnRSQW5YTEtpZw?oc=5"
+        },
+        {
+          "name": "WQAD",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT1V3b3pXWi16dGkyUkt2bUkzallVWG5sdUIxeFdwSG5WaHAxTm0wOU1rYW4xQ08xUi1fMjN6bVdObW9KQlpXblJMNWRoOVJqUDhLZG1scXdTT05FcjBrbDY3MUFfcC16elU3Tm5lV3JzQTZyQUlxQ0JtZ3d5VnM1VWhBZGtVZ3ZRT3NMNHZna2Z2SHVzOHhBVnhXcWdxY2s4a29IZ19aM2kzWG01Q3lOZXVRa3c1R2RlUWFTRWYxNEtGc1ZHWkgyaDZCd2NBdS1pUEJoZUlvbXJwbzQ4dFhCVg?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWN5ZWlURWZMb3RiWkhYc3JSRXRJRTBrSGpEcWhWbjJzVW9TQUNfcUZUb1Y5ZUI4elhCTld2M3pFSzc4b0p5bUpXS2pZX0VtSzhtVlg2MV9EeFo3YlV1emRnOUJGQ3ctTWJreV8xaW8xSm9SN2hoWDhacEhYVEJZWUUxRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "410813efb31a7a33",
+      "event_key": "playstation-ai-data-training",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony updated its PlayStation privacy policy on December 26, 2026, revealing that personal user data may have been used to train its AI models for several months prior to the notification.",
+      "why_it_matters": "The disclosure highlights potential tensions regarding user consent and transparency in the ongoing race to train AI models using consumer data.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "big-tech": [
+      {
+        "cluster_id": "1e753c59111cefed",
+        "event_key": "meta-ai-chief-comments",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "summary": "Recordings from a private event revealed Meta's AI chief, Alexandr Wang, criticizing human capabilities and predicting a future where AI renders human labor obsolete.",
+        "why_it_matters": "The contrast between these private comments and public corporate narratives raises questions about the internal cultural and ethical views of leading AI firms.",
+        "topic_ids": [
+          "big-tech",
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "fb64b2a073927b77",
+      "event_key": "google-gemini-code-theft",
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "summary": "Google has confirmed that a hacker infiltrated a testing environment on Christmas, stealing source code for its Gemini 4 model series.",
+      "why_it_matters": "This is a significant security incident involving a flagship model, emphasizing the high-value target that AI intellectual property has become.",
+      "topic_ids": [
+        "big-tech",
+        "foundation-models"
+      ],
+      "story_type": "update",
+      "update_delta": "The incident is confirmed to have occurred during the Christmas holiday period.",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5"
+        },
+        {
+          "name": "Your Valley",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkhHeEdSQ1h6dlQydGRQT1VyWHA1SnNxTVFRc3l1SmZrZjUzall3TzNTTDlrSFZOZW9rVkE4MV9qZEZ3OFZ3WFhqOFk0dzJhNGwxOU9oZmYySTJHYm9aQVFGS2NkekxCM1J0UUlmbjlPQmthT2F1WlFvOFlQaU9HWkpJVmR6SU10NWtnZWNrVFVZd3lEUHBIN3d3NjRxMDluREVBTmV3bnl3Zw?oc=5"
+        },
+        {
+          "name": "Audacy",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1ZwUjN1dmNfbjkzUlc0VE55bHRPVlpwdzdCSjAzN1paWmZGaXQ4VEdRTTZid3lMSFpadWFLNHZ5VWczMFVHNWZTLVhYT25OV2x0T2tKZk14dlNDODFOWTFlNlB4REtFQmR2YkFobnNaQXpFREhJYzF4VGU2NGVNeVI3eS1RYnB4b0lobFJod01xM0RlUzZBSFQzSl95dFVM?oc=5"
+        }
+      ]
+    }
+  ]
+}

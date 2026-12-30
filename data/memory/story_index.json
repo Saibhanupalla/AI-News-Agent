@@ -9966,6 +9966,22 @@
    "last_summary": "Cognition's AI coding agent, Devin, is now available on iPhone and iPad, allowing developers to manage coding tasks remotely.",
    "aliases": []
   },
+  "congress-ai-safety-hearings": {
+   "event_key": "congress-ai-safety-hearings",
+   "title": "Congress to question five tech CEOs on artificial intelligence safety",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "dates": [
+    "2026-12-30"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT1V3b3pXWi16dGkyUkt2bUkzallVWG5sdUIxeFdwSG5WaHAxTm0wOU1rYW4xQ08xUi1fMjN6bVdObW9KQlpXblJMNWRoOVJqUDhLZG1scXdTT05FcjBrbDY3MUFfcC16elU3Tm5lV3JzQTZyQUlxQ0JtZ3d5VnM1VWhBZGtVZ3ZRT3NMNHZna2Z2SHVzOHhBVnhXcWdxY2s4a29IZ19aM2kzWG01Q3lOZXVRa3c1R2RlUWFTRWYxNEtGc1ZHWkgyaDZCd2NBdS1pUEJoZUlvbXJwbzQ4dFhCVg?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUNQUVc4LURpdnJOUVdVMnpDMDNSWDl5VEQxZHhDQm00OUJmay1XQ1c5T3Z0LXAwQ2ZoQjNpTC1MS0lpbC1xajN5MkpBVFNQREZ2NGhLZGpRbTN4NF9UM3NPajd3QVBjUG05bnlYZThKUHJtNEdjX1VpSXdkTlBJRjJSNi1JZENUUVRuZ1V1Y21DNjhIdWZ0b1hCb0toWGhsVXUwdTlYYjZiYnBLd1p2RTRvMG1fU25jNmJqeWJWakItMDVIcUExQUFWUUdjak9uYnpzek1mTG1jU0VkTXo0ZnlzQTllTnRSQW5YTEtpZw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWN5ZWlURWZMb3RiWkhYc3JSRXRJRTBrSGpEcWhWbjJzVW9TQUNfcUZUb1Y5ZUI4elhCTld2M3pFSzc4b0p5bUpXS2pZX0VtSzhtVlg2MV9EeFo3YlV1emRnOUJGQ3ctTWJreV8xaW8xSm9SN2hoWDhacEhYVEJZWUUxRQ?oc=5"
+   ],
+   "last_summary": "Congress is preparing to hold hearings where executives from five major tech companies will testify regarding artificial intelligence safety measures.",
+   "aliases": []
+  },
   "d02999b25e3f8dba": {
    "event_key": "d02999b25e3f8dba",
    "title": "Instinct’s powerful AI assistant is raising privacy and security concerns",
@@ -11989,6 +12005,24 @@
    "last_summary": "Google DeepMind has unveiled an early assessment of a new internal security oversight agent designed to monitor and govern the actions of AI agents in real time.",
    "aliases": []
   },
+  "google-gemini-code-theft": {
+   "event_key": "google-gemini-code-theft",
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "dates": [
+    "2026-12-30"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1ZwUjN1dmNfbjkzUlc0VE55bHRPVlpwdzdCSjAzN1paWmZGaXQ4VEdRTTZid3lMSFpadWFLNHZ5VWczMFVHNWZTLVhYT25OV2x0T2tKZk14dlNDODFOWTFlNlB4REtFQmR2YkFobnNaQXpFREhJYzF4VGU2NGVNeVI3eS1RYnB4b0lobFJod01xM0RlUzZBSFQzSl95dFVM?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkhHeEdSQ1h6dlQydGRQT1VyWHA1SnNxTVFRc3l1SmZrZjUzall3TzNTTDlrSFZOZW9rVkE4MV9qZEZ3OFZ3WFhqOFk0dzJhNGwxOU9oZmYySTJHYm9aQVFGS2NkekxCM1J0UUlmbjlPQmthT2F1WlFvOFlQaU9HWkpJVmR6SU10NWtnZWNrVFVZd3lEUHBIN3d3NjRxMDluREVBTmV3bnl3Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
+   ],
+   "last_summary": "Google has confirmed that a hacker infiltrated a testing environment on Christmas, stealing source code for its Gemini 4 model series.",
+   "aliases": []
+  },
   "google-gemini-crypto-guardrails": {
    "event_key": "google-gemini-crypto-guardrails",
    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
@@ -12030,6 +12064,20 @@
     "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar"
    ],
    "last_summary": "Meta is developing a social networking vision where personal AI agents interact with each other to automate scheduling and communication between users.",
+   "aliases": []
+  },
+  "meta-ai-chief-comments": {
+   "event_key": "meta-ai-chief-comments",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "dates": [
+    "2026-12-30"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   ],
+   "last_summary": "Recordings from a private event revealed Meta's AI chief, Alexandr Wang, criticizing human capabilities and predicting a future where AI renders human labor obsolete.",
    "aliases": []
   },
   "meta-copyright-lawsuit": {
@@ -12160,6 +12208,20 @@
     "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
    ],
    "last_summary": "Perplexity is exploring new methods to measure the capabilities and safety of frontier AI models through complex evaluation tasks. These approaches aim to move beyond simple benchmarks to more accurately reflect real-world performance.",
+   "aliases": []
+  },
+  "playstation-ai-data-training": {
+   "event_key": "playstation-ai-data-training",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "dates": [
+    "2026-12-30"
+   ],
+   "urls": [
+    "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+   ],
+   "last_summary": "Sony updated its PlayStation privacy policy on December 26, 2026, revealing that personal user data may have been used to train its AI models for several months prior to the notification.",
    "aliases": []
   },
   "poisonless-poisoning-backdoor": {
@@ -12451,6 +12513,7 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ]
 }

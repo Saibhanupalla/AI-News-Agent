@@ -1,95 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "openai-gpt-6-3-astra-financial-launch",
-      "urls": [
-        "https://openai.com/index/chatgpt-financial-services-updates"
-      ],
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "OpenAI has introduced a specialized version of ChatGPT for financial services, featuring enhanced financial reasoning, data access, and company screening tools powered by GPT-6.3 Astra.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-deepmind-agent-security-oversight",
-      "urls": [
-        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
-      ],
-      "title": "Bringing real-time security oversight to AI agents",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "Google DeepMind has unveiled an early assessment of a new internal security oversight agent designed to monitor and govern the actions of AI agents in real time.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "grammarly-lawsuit-settlement",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-      ],
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "Grammarly's parent company, Superhuman, has agreed to pay approximately $3.5 million to settle a class-action lawsuit regarding the unauthorized use of names for its 'Expert Review' AI feature.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "google-ai-search-traffic-impact",
-      "urls": [
-        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-      ],
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "Google stated that its recently deleted blog post regarding AI search and website traffic was an 'editorial lapse' and did not represent official company guidance.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "cognition-devin-mobile-launch",
-      "urls": [
-        "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
-      ],
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "Cognition's AI coding agent, Devin, is now available on iPhone and iPad, allowing developers to manage coding tasks remotely.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "meta-ai-agent-social-interaction",
-      "urls": [
-        "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar"
-      ],
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "Meta is developing a social networking vision where personal AI agents interact with each other to automate scheduling and communication between users.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "eff-ai-search-stripper",
-      "urls": [
-        "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links"
-      ],
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "The Electronic Frontier Foundation (EFF) has released a browser extension that disables AI-generated search summaries on Google and Bing.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-research-agent-productivity",
-      "urls": [
-        "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work"
-      ],
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "first_seen": "2026-12-23",
-      "last_shipped": "2026-12-23",
-      "last_summary": "Anthropic reports that AI agents now contribute to nearly half of its research operations, resulting in a 150-fold increase in code output per researcher.",
-      "was_must_know": true
-    },
-    {
       "event_key": "tesla-cybercab-first-delivery",
       "urls": [
         "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
@@ -509,6 +420,56 @@
       "last_shipped": "2026-12-29",
       "last_summary": "Researchers from Harvard, Stanford, and MIT argue that AI providers should be held liable for agent actions, as many system prompts currently prioritize provider interests over those of the user. Their analysis shows that a significant portion of system instructions may work against the user's intent.",
       "was_must_know": false
+    },
+    {
+      "event_key": "google-gemini-code-theft",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1ZwUjN1dmNfbjkzUlc0VE55bHRPVlpwdzdCSjAzN1paWmZGaXQ4VEdRTTZid3lMSFpadWFLNHZ5VWczMFVHNWZTLVhYT25OV2x0T2tKZk14dlNDODFOWTFlNlB4REtFQmR2YkFobnNaQXpFREhJYzF4VGU2NGVNeVI3eS1RYnB4b0lobFJod01xM0RlUzZBSFQzSl95dFVM?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkhHeEdSQ1h6dlQydGRQT1VyWHA1SnNxTVFRc3l1SmZrZjUzall3TzNTTDlrSFZOZW9rVkE4MV9qZEZ3OFZ3WFhqOFk0dzJhNGwxOU9oZmYySTJHYm9aQVFGS2NkekxCM1J0UUlmbjlPQmthT2F1WlFvOFlQaU9HWkpJVmR6SU10NWtnZWNrVFVZd3lEUHBIN3d3NjRxMDluREVBTmV3bnl3Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+        "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
+      ],
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "first_seen": "2026-12-30",
+      "last_shipped": "2026-12-30",
+      "last_summary": "Google has confirmed that a hacker infiltrated a testing environment on Christmas, stealing source code for its Gemini 4 model series.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "meta-ai-chief-comments",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ],
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "first_seen": "2026-12-30",
+      "last_shipped": "2026-12-30",
+      "last_summary": "Recordings from a private event revealed Meta's AI chief, Alexandr Wang, criticizing human capabilities and predicting a future where AI renders human labor obsolete.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "playstation-ai-data-training",
+      "urls": [
+        "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      ],
+      "title": "PlayStation has been training AI on your personal data for months",
+      "first_seen": "2026-12-30",
+      "last_shipped": "2026-12-30",
+      "last_summary": "Sony updated its PlayStation privacy policy on December 26, 2026, revealing that personal user data may have been used to train its AI models for several months prior to the notification.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "congress-ai-safety-hearings",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUNQUVc4LURpdnJOUVdVMnpDMDNSWDl5VEQxZHhDQm00OUJmay1XQ1c5T3Z0LXAwQ2ZoQjNpTC1MS0lpbC1xajN5MkpBVFNQREZ2NGhLZGpRbTN4NF9UM3NPajd3QVBjUG05bnlYZThKUHJtNEdjX1VpSXdkTlBJRjJSNi1JZENUUVRuZ1V1Y21DNjhIdWZ0b1hCb0toWGhsVXUwdTlYYjZiYnBLd1p2RTRvMG1fU25jNmJqeWJWakItMDVIcUExQUFWUUdjak9uYnpzek1mTG1jU0VkTXo0ZnlzQTllTnRSQW5YTEtpZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT1V3b3pXWi16dGkyUkt2bUkzallVWG5sdUIxeFdwSG5WaHAxTm0wOU1rYW4xQ08xUi1fMjN6bVdObW9KQlpXblJMNWRoOVJqUDhLZG1scXdTT05FcjBrbDY3MUFfcC16elU3Tm5lV3JzQTZyQUlxQ0JtZ3d5VnM1VWhBZGtVZ3ZRT3NMNHZna2Z2SHVzOHhBVnhXcWdxY2s4a29IZ19aM2kzWG01Q3lOZXVRa3c1R2RlUWFTRWYxNEtGc1ZHWkgyaDZCd2NBdS1pUEJoZUlvbXJwbzQ4dFhCVg?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWN5ZWlURWZMb3RiWkhYc3JSRXRJRTBrSGpEcWhWbjJzVW9TQUNfcUZUb1Y5ZUI4elhCTld2M3pFSzc4b0p5bUpXS2pZX0VtSzhtVlg2MV9EeFo3YlV1emRnOUJGQ3ctTWJreV8xaW8xSm9SN2hoWDhacEhYVEJZWUUxRQ?oc=5"
+      ],
+      "title": "Congress to question five tech CEOs on artificial intelligence safety",
+      "first_seen": "2026-12-30",
+      "last_shipped": "2026-12-30",
+      "last_summary": "Congress is preparing to hold hearings where executives from five major tech companies will testify regarding artificial intelligence safety measures.",
+      "was_must_know": true
     }
   ]
 }
