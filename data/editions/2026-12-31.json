@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:27:32Z",
+  "headline": "The FBI investigates a significant security breach involving the theft of proprietary Gemini AI code from Google.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "d59403fd4f355a26",
+      "event_key": "nvidia-neocloud-support",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "The 'neocloud' providers that built their businesses on Nvidia-backed compute are facing a volatile year as Nvidia potentially shifts its strategic support. Many of these startups relied on heavy financial and infrastructure backing from the chipmaker to compete with traditional cloud giants.",
+      "why_it_matters": "A cooling of Nvidia's support for specialized AI cloud providers could trigger significant consolidation or instability in the AI infrastructure market.",
+      "topic_ids": [
+        "startups-funding",
+        "hardware",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "big-tech": [
+      {
+        "cluster_id": "8fc32d8966601f43",
+        "event_key": "google-gemini-code-theft",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "summary": "The FBI is investigating a security breach at Google where hackers successfully stole proprietary code for recently released Gemini AI models. Google is working with federal authorities to assess the impact of the incident on its intellectual property.",
+        "why_it_matters": "The theft of core AI model source code marks a significant escalation in corporate espionage targeting the foundation model industry.",
+        "topic_ids": [
+          "big-tech",
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          }
+        ]
+      },
+      {
+        "cluster_id": "307960b2b7004a75",
+        "event_key": "meta-ai-internal-discord",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "Reports suggest a discrepancy between Meta's public stance on AI development and the private internal assessments expressed by its Chief AI Officer. The situation underscores the internal pressures facing major AI laboratories regarding transparency and long-term expectations.",
+        "why_it_matters": "Public communication from AI labs is often carefully curated, but internal dissent can reveal the true state of technological confidence.",
+        "topic_ids": [
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+          }
+        ]
+      }
+    ],
+    "policy": [
+      {
+        "cluster_id": "d6cff5ef57462a4c",
+        "event_key": "south-korea-ai-call-policy",
+        "title": "When AI agents call, South Korea says it's OK to hang up",
+        "summary": "South Korea has issued emergency guidelines authorizing government employees to terminate calls with AI agents. This policy responds to a rapid surge in the usage of AI-driven automated communication tools within the country.",
+        "why_it_matters": "This represents one of the first official governmental responses to the challenges posed by ubiquitous AI-driven telemarketing and automated contact.",
+        "topic_ids": [
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up"
+          }
+        ]
+      }
+    ],
+    "foundation-models": [
+      {
+        "cluster_id": "9044fbf2c64e0fc4",
+        "event_key": "bytedance-seedworld-launch",
+        "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+        "summary": "ByteDance has unveiled SeedWorld, a programmable world model capable of simulating physics, memory, and spatial environments. The model is intended for 4D world creation and has demonstrated utility in training robots for real-world tasks.",
+        "why_it_matters": "World models represent a new frontier in AI, moving beyond text and images to interactive, simulated environments that can train physical agents.",
+        "topic_ids": [
+          "foundation-models"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds"
+          }
+        ]
+      }
+    ],
+    "research": [
+      {
+        "cluster_id": "100bede812cd786e",
+        "event_key": "neural-implant-trainer-role",
+        "title": "Job titles of the future: Neural implant trainer",
+        "summary": "MIT Technology Review highlights the evolving role of 'neural implant trainers,' professionals who guide patients through the technical calibration of brain-computer interfaces. This shift reflects the transition of neuro-tech from lab experiments to practical assistive tools.",
+        "why_it_matters": "As neural implants enter clinical practice, new human-centric roles are emerging to bridge the gap between complex hardware and patient recovery.",
+        "topic_ids": [
+          "research"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "2c4f3d4a89e9c6ff",
+      "event_key": "google-gemini-code-theft",
+      "title": "Google says AI code for models was stolen by hacker on Christmas Day",
+      "summary": "Google has confirmed that an unauthorized actor gained access to testing environments on Christmas Day, stealing proprietary code for its Gemini 4 Hydrogen and Carbon models. The company maintains that no user data was compromised in the breach.",
+      "why_it_matters": "This adds detail to reports of the recent high-profile breach, confirming the timeline and specific models impacted by the theft.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "update",
+      "update_delta": "The incident has been narrowed down to a Christmas Day breach affecting the Gemini 4 Hydrogen and Carbon codebases.",
+      "sources": [
+        {
+          "name": "KEYE",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVNGbG1BY2JydXNKcHZDLVJmVVRVM0Y4UVdmOGNHSjlKQmIzNV80RHhrNDkxM1R2UzkwNkdHMGRGcGlid3ByLW5wM1BrczNLTWl2WUZlb0hpMUZkd19mVzRVSHJzSkxxcEhrYklwWWVDS0RtREphOFBaLUVIR0FwdkR2WmR5cjZBZEd1MW0xS0JPRHVseExOZWtkc3lTYUxtXzV4VnJlZmI5MFhvT2ZId2lqWHZFOEtCcGVlTW1RYTQxd1NOOGpiOXg5Y3JWWFBBOXhLY1VIMW1VZU0?oc=5"
+        },
+        {
+          "name": "KATV",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWW9jaVpxM0pEY2pvbHNiWjNUV1VzQ1RMbE5sRWtNTnViZmxXR2NyS1o5Z1FVQzFkUjZnQ00yMDlRdldLSzJiTWtXVl9IX0NTQU4zM3V5N2tiUFVtcUhMZ19jZDA3TVdoQWY1dVlzZjBGcm41b0c3ZFJNMlZzUUROcTNVRFpWNWYwYzFTZWl3QzFkcFBYdFJxd3ZZc01seFUxaG1hVnowby13SUxmbmpKTFVYYTdGdENPR3IzenQ3bEpmVGZaeUs0Z0FjT2dYLU9nTmcyZg?oc=5"
+        },
+        {
+          "name": "WPDE",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLTFzRHc1dDhpTENtanBhXzR2Zld0WGpQNmM1bFVvaTg5QkpRZUE3OTBxZG9WMUVLcXRiR2tjeVJDZjg1cm10YTNBMlFHMDVOcm03a05aSmNvXzZKMkYwbUprWnZvWGtzWDZTWjdsd0ZDWFJ1U2tlbmJQbzhEa1dHRW9leUFoYWI0cEx3N3psOHFBV296Ti1XdEt6WDUzNnZjRmtMTDNPSEs0Q3p3Q1ZZc2VIb293U2FJYV9xQTNuWkRRNGM2OF9iOXdoLU9BSHA5djRiZQ?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cdf75bc93f86ee77",
+      "event_key": "google-gemini-code-theft",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "summary": "Alphabet has classified the recent Gemini code theft as a 'material' event but has remained silent on whether model weights were compromised. The company is urging industry collaboration to combat sophisticated attacks on AI infrastructure.",
+      "why_it_matters": "The potential exposure of AI model weights remains the primary concern for security researchers following a breach of a major LLM codebase.",
+      "topic_ids": [
+        "big-tech",
+        "policy"
+      ],
+      "story_type": "update",
+      "update_delta": "Google has officially termed the breach 'material' while refusing to confirm or deny the loss of model weights.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too"
+        }
+      ]
+    }
+  ]
+}

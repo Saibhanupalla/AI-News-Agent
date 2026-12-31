@@ -9188,6 +9188,20 @@
    "last_summary": "Nvidia has released a series of open-weight AI models designed to support enterprise agent deployment and on-device processing.",
    "aliases": []
   },
+  "bytedance-seedworld-launch": {
+   "event_key": "bytedance-seedworld-launch",
+   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "urls": [
+    "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds"
+   ],
+   "last_summary": "ByteDance has unveiled SeedWorld, a programmable world model capable of simulating physics, memory, and spatial environments. The model is intended for 4D world creation and has demonstrated utility in training robots for real-world tasks.",
+   "aliases": []
+  },
   "c0364833b41073ca": {
    "event_key": "c0364833b41073ca",
    "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT",
@@ -12007,20 +12021,26 @@
   },
   "google-gemini-code-theft": {
    "event_key": "google-gemini-code-theft",
-   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "dates": [
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "urls": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLTFzRHc1dDhpTENtanBhXzR2Zld0WGpQNmM1bFVvaTg5QkpRZUE3OTBxZG9WMUVLcXRiR2tjeVJDZjg1cm10YTNBMlFHMDVOcm03a05aSmNvXzZKMkYwbUprWnZvWGtzWDZTWjdsd0ZDWFJ1U2tlbmJQbzhEa1dHRW9leUFoYWI0cEx3N3psOHFBV296Ti1XdEt6WDUzNnZjRmtMTDNPSEs0Q3p3Q1ZZc2VIb293U2FJYV9xQTNuWkRRNGM2OF9iOXdoLU9BSHA5djRiZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWW9jaVpxM0pEY2pvbHNiWjNUV1VzQ1RMbE5sRWtNTnViZmxXR2NyS1o5Z1FVQzFkUjZnQ00yMDlRdldLSzJiTWtXVl9IX0NTQU4zM3V5N2tiUFVtcUhMZ19jZDA3TVdoQWY1dVlzZjBGcm41b0c3ZFJNMlZzUUROcTNVRFpWNWYwYzFTZWl3QzFkcFBYdFJxd3ZZc01seFUxaG1hVnowby13SUxmbmpKTFVYYTdGdENPR3IzenQ3bEpmVGZaeUs0Z0FjT2dYLU9nTmcyZg?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVNGbG1BY2JydXNKcHZDLVJmVVRVM0Y4UVdmOGNHSjlKQmIzNV80RHhrNDkxM1R2UzkwNkdHMGRGcGlid3ByLW5wM1BrczNLTWl2WUZlb0hpMUZkd19mVzRVSHJzSkxxcEhrYklwWWVDS0RtREphOFBaLUVIR0FwdkR2WmR5cjZBZEd1MW0xS0JPRHVseExOZWtkc3lTYUxtXzV4VnJlZmI5MFhvT2ZId2lqWHZFOEtCcGVlTW1RYTQxd1NOOGpiOXg5Y3JWWFBBOXhLY1VIMW1VZU0?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1ZwUjN1dmNfbjkzUlc0VE55bHRPVlpwdzdCSjAzN1paWmZGaXQ4VEdRTTZid3lMSFpadWFLNHZ5VWczMFVHNWZTLVhYT25OV2x0T2tKZk14dlNDODFOWTFlNlB4REtFQmR2YkFobnNaQXpFREhJYzF4VGU2NGVNeVI3eS1RYnB4b0lobFJod01xM0RlUzZBSFQzSl95dFVM?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkhHeEdSQ1h6dlQydGRQT1VyWHA1SnNxTVFRc3l1SmZrZjUzall3TzNTTDlrSFZOZW9rVkE4MV9qZEZ3OFZ3WFhqOFk0dzJhNGwxOU9oZmYySTJHYm9aQVFGS2NkekxCM1J0UUlmbjlPQmthT2F1WlFvOFlQaU9HWkpJVmR6SU10NWtnZWNrVFVZd3lEUHBIN3d3NjRxMDluREVBTmV3bnl3Zw?oc=5",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
+    "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
    ],
-   "last_summary": "Google has confirmed that a hacker infiltrated a testing environment on Christmas, stealing source code for its Gemini 4 model series.",
+   "last_summary": "Alphabet has classified the recent Gemini code theft as a 'material' event but has remained silent on whether model weights were compromised. The company is urging industry collaboration to combat sophisticated attacks on AI infrastructure.",
    "aliases": []
   },
   "google-gemini-crypto-guardrails": {
@@ -12080,6 +12100,20 @@
    "last_summary": "Recordings from a private event revealed Meta's AI chief, Alexandr Wang, criticizing human capabilities and predicting a future where AI renders human labor obsolete.",
    "aliases": []
   },
+  "meta-ai-internal-discord": {
+   "event_key": "meta-ai-internal-discord",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+   ],
+   "last_summary": "Reports suggest a discrepancy between Meta's public stance on AI development and the private internal assessments expressed by its Chief AI Officer. The situation underscores the internal pressures facing major AI laboratories regarding transparency and long-term expectations.",
+   "aliases": []
+  },
   "meta-copyright-lawsuit": {
    "event_key": "meta-copyright-lawsuit",
    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -12124,6 +12158,20 @@
    "last_summary": "Microsoft researchers have developed 'Boxbox', a coding agent capable of rewriting its own harness in real-time. While tests show improved code performance and cost efficiency, the project is not yet deemed production-ready due to safety gaps.",
    "aliases": []
   },
+  "neural-implant-trainer-role": {
+   "event_key": "neural-implant-trainer-role",
+   "title": "Job titles of the future: Neural implant trainer",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer"
+   ],
+   "last_summary": "MIT Technology Review highlights the evolving role of 'neural implant trainers,' professionals who guide patients through the technical calibration of brain-computer interfaces. This shift reflects the transition of neuro-tech from lab experiments to practical assistive tools.",
+   "aliases": []
+  },
   "nvidia-nano-code2video-launch": {
    "event_key": "nvidia-nano-code2video-launch",
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
@@ -12136,6 +12184,20 @@
     "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes"
    ],
    "last_summary": "Nvidia's Nanolize team has open-sourced nano-code2video, a multi-agent system capable of generating and editing 3D scenes from code. While currently resource-intensive, the project includes new optimization skills to reduce production costs.",
+   "aliases": []
+  },
+  "nvidia-neocloud-support": {
+   "event_key": "nvidia-neocloud-support",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+   ],
+   "last_summary": "The 'neocloud' providers that built their businesses on Nvidia-backed compute are facing a volatile year as Nvidia potentially shifts its strategic support. Many of these startups relied on heavy financial and infrastructure backing from the chipmaker to compete with traditional cloud giants.",
    "aliases": []
   },
   "openai-agent-social-behavior-research": {
@@ -12322,6 +12384,20 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5"
    ],
    "last_summary": "Singaporean authorities have charged Megaspeed for the alleged illegal transfer of servers equipped with restricted Nvidia AI chips.",
+   "aliases": []
+  },
+  "south-korea-ai-call-policy": {
+   "event_key": "south-korea-ai-call-policy",
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "urls": [
+    "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up"
+   ],
+   "last_summary": "South Korea has issued emergency guidelines authorizing government employees to terminate calls with AI agents. This policy responds to a rapid surge in the usage of AI-driven automated communication tools within the country.",
    "aliases": []
   },
   "tesla-cybercab-first-delivery": {
@@ -12514,6 +12590,7 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ]
 }

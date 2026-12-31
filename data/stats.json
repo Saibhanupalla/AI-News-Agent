@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T08:24:59+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:27:32+00:00",
   "feeds": {
     "total": 16,
     "with_items": 9
   },
-  "articles_in": 189,
-  "clusters": 171,
-  "after_freshness": 170,
+  "articles_in": 186,
+  "clusters": 177,
+  "after_freshness": 176,
   "after_quality": 15,
-  "shipped": 5,
-  "sources": 9,
+  "shipped": 8,
+  "sources": 7,
   "dropped": {
     "duplicate_url": 1,
-    "evergreen": 2,
-    "low_quality": 37,
-    "off_topic": 93,
+    "evergreen": 1,
+    "low_quality": 28,
+    "off_topic": 109,
     "source_cap": 23
   },
   "models": [

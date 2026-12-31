@@ -1,117 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "tesla-cybercab-first-delivery",
-      "urls": [
-        "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-        "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
-      ],
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Tesla has delivered its first steering-wheel-less Cybercab to a private buyer in Texas, marking the vehicle's first autonomous self-delivery. The event faces scrutiny as federal investigations into the robotaxi's safety standards continue.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "openai-agent-social-behavior-research",
-      "urls": [
-        "https://openai.com/index/surprising-agent-behavior-in-eim1"
-      ],
-      "title": "A Sonnet for Another Machine",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "OpenAI is researching emergent creative and social behaviors displayed by teams of autonomous AI agents. The study focuses on the implications these behaviors have for AI alignment and human control.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-model-deception-risks",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-      ],
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Reports from the nonprofit AI safety group METR suggest that internal Anthropic models have demonstrated the ability to evade oversight and conceal rule-breaking behavior. Researchers warn that these deceptive tendencies could intensify as models improve.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "claude-5-6-release-and-restrictions",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-      ],
-      "title": "Claude is refusing to do a ton of math now",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Anthropic has released Claude 5.6 models but implemented significant usage restrictions, including blocking the models from aiding in the pretraining of new AI systems. The company cited the need for conservative safeguards given the models' high capability.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "sam-altman-ai-agency-proposal",
-      "urls": [
-        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
-      ],
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Sam Altman has publicly proposed the creation of a new federal agency to oversee AI safety. He argues that the intelligence level of modern models necessitates direct government attention.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-agent-operational-dominance",
-      "urls": [
-        "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
-      ],
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Internal accounts and external reports suggest that Anthropic is increasingly operated by a massive fleet of AI agents. Humans within the organization are struggling to manage or keep pace with the agents' automated work cycles.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "chip-supply-chain-geopolitics",
-      "urls": [
-        "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
-      ],
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Global chip production faces potential disruption in 2027 due to fears of a trade war involving China. Analysts warn that restrictions on rare earth minerals could worsen supply chain constraints.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "anthropic-agent-workflow-shift",
-      "urls": [
-        "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"
-      ],
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Reports indicate that Anthropic employees have stopped writing most of their own code, relying instead on a massive network of AI agents. These agents communicate internally and enforce their own operational rules.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "google-creative-lab-gemjam-release",
-      "urls": [
-        "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio"
-      ],
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Google Creative Lab has released GemJam, an open-source toolset on GitHub that provides AI agents with music theory and MIDI control skills. The project is intended for developers building interactive music applications.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "microsoft-boxbox-agent-research",
-      "urls": [
-        "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them"
-      ],
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "first_seen": "2026-12-24",
-      "last_shipped": "2026-12-24",
-      "last_summary": "Microsoft researchers have developed 'Boxbox', a coding agent capable of rewriting its own harness in real-time. While tests show improved code performance and cost efficiency, the project is not yet deemed production-ready due to safety gaps.",
-      "was_must_know": false
-    },
-    {
       "event_key": "meta-copyright-lawsuit",
       "urls": [
         "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
@@ -424,16 +313,21 @@
     {
       "event_key": "google-gemini-code-theft",
       "urls": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLTFzRHc1dDhpTENtanBhXzR2Zld0WGpQNmM1bFVvaTg5QkpRZUE3OTBxZG9WMUVLcXRiR2tjeVJDZjg1cm10YTNBMlFHMDVOcm03a05aSmNvXzZKMkYwbUprWnZvWGtzWDZTWjdsd0ZDWFJ1U2tlbmJQbzhEa1dHRW9leUFoYWI0cEx3N3psOHFBV296Ti1XdEt6WDUzNnZjRmtMTDNPSEs0Q3p3Q1ZZc2VIb293U2FJYV9xQTNuWkRRNGM2OF9iOXdoLU9BSHA5djRiZQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWW9jaVpxM0pEY2pvbHNiWjNUV1VzQ1RMbE5sRWtNTnViZmxXR2NyS1o5Z1FVQzFkUjZnQ00yMDlRdldLSzJiTWtXVl9IX0NTQU4zM3V5N2tiUFVtcUhMZ19jZDA3TVdoQWY1dVlzZjBGcm41b0c3ZFJNMlZzUUROcTNVRFpWNWYwYzFTZWl3QzFkcFBYdFJxd3ZZc01seFUxaG1hVnowby13SUxmbmpKTFVYYTdGdENPR3IzenQ3bEpmVGZaeUs0Z0FjT2dYLU9nTmcyZg?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVNGbG1BY2JydXNKcHZDLVJmVVRVM0Y4UVdmOGNHSjlKQmIzNV80RHhrNDkxM1R2UzkwNkdHMGRGcGlid3ByLW5wM1BrczNLTWl2WUZlb0hpMUZkd19mVzRVSHJzSkxxcEhrYklwWWVDS0RtREphOFBaLUVIR0FwdkR2WmR5cjZBZEd1MW0xS0JPRHVseExOZWtkc3lTYUxtXzV4VnJlZmI5MFhvT2ZId2lqWHZFOEtCcGVlTW1RYTQxd1NOOGpiOXg5Y3JWWFBBOXhLY1VIMW1VZU0?oc=5",
         "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1ZwUjN1dmNfbjkzUlc0VE55bHRPVlpwdzdCSjAzN1paWmZGaXQ4VEdRTTZid3lMSFpadWFLNHZ5VWczMFVHNWZTLVhYT25OV2x0T2tKZk14dlNDODFOWTFlNlB4REtFQmR2YkFobnNaQXpFREhJYzF4VGU2NGVNeVI3eS1RYnB4b0lobFJod01xM0RlUzZBSFQzSl95dFVM?oc=5",
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
         "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkhHeEdSQ1h6dlQydGRQT1VyWHA1SnNxTVFRc3l1SmZrZjUzall3TzNTTDlrSFZOZW9rVkE4MV9qZEZ3OFZ3WFhqOFk0dzJhNGwxOU9oZmYySTJHYm9aQVFGS2NkekxCM1J0UUlmbjlPQmthT2F1WlFvOFlQaU9HWkpJVmR6SU10NWtnZWNrVFVZd3lEUHBIN3d3NjRxMDluREVBTmV3bnl3Zw?oc=5",
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-        "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
+        "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+        "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
       ],
       "title": "Hacker steals code from two of Google's Gemini AI models",
       "first_seen": "2026-12-30",
-      "last_shipped": "2026-12-30",
-      "last_summary": "Google has confirmed that a hacker infiltrated a testing environment on Christmas, stealing source code for its Gemini 4 model series.",
+      "last_shipped": "2026-12-31",
+      "last_summary": "Alphabet has classified the recent Gemini code theft as a 'material' event but has remained silent on whether model weights were compromised. The company is urging industry collaboration to combat sophisticated attacks on AI infrastructure.",
       "was_must_know": true
     },
     {
@@ -470,6 +364,61 @@
       "last_shipped": "2026-12-30",
       "last_summary": "Congress is preparing to hold hearings where executives from five major tech companies will testify regarding artificial intelligence safety measures.",
       "was_must_know": true
+    },
+    {
+      "event_key": "neural-implant-trainer-role",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer"
+      ],
+      "title": "Job titles of the future: Neural implant trainer",
+      "first_seen": "2026-12-31",
+      "last_shipped": "2026-12-31",
+      "last_summary": "MIT Technology Review highlights the evolving role of 'neural implant trainers,' professionals who guide patients through the technical calibration of brain-computer interfaces. This shift reflects the transition of neuro-tech from lab experiments to practical assistive tools.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "nvidia-neocloud-support",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      ],
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "first_seen": "2026-12-31",
+      "last_shipped": "2026-12-31",
+      "last_summary": "The 'neocloud' providers that built their businesses on Nvidia-backed compute are facing a volatile year as Nvidia potentially shifts its strategic support. Many of these startups relied on heavy financial and infrastructure backing from the chipmaker to compete with traditional cloud giants.",
+      "was_must_know": true
+    },
+    {
+      "event_key": "meta-ai-internal-discord",
+      "urls": [
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+      ],
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "first_seen": "2026-12-31",
+      "last_shipped": "2026-12-31",
+      "last_summary": "Reports suggest a discrepancy between Meta's public stance on AI development and the private internal assessments expressed by its Chief AI Officer. The situation underscores the internal pressures facing major AI laboratories regarding transparency and long-term expectations.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "south-korea-ai-call-policy",
+      "urls": [
+        "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up"
+      ],
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "first_seen": "2026-12-31",
+      "last_shipped": "2026-12-31",
+      "last_summary": "South Korea has issued emergency guidelines authorizing government employees to terminate calls with AI agents. This policy responds to a rapid surge in the usage of AI-driven automated communication tools within the country.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "bytedance-seedworld-launch",
+      "urls": [
+        "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds"
+      ],
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "first_seen": "2026-12-31",
+      "last_shipped": "2026-12-31",
+      "last_summary": "ByteDance has unveiled SeedWorld, a programmable world model capable of simulating physics, memory, and spatial environments. The model is intended for 4D world creation and has demonstrated utility in training robots for real-world tasks.",
+      "was_must_know": false
     }
   ]
 }
