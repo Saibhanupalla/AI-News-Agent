@@ -8361,6 +8361,20 @@
    "last_summary": "Reports indicate that Anthropic employees have stopped writing most of their own code, relying instead on a massive network of AI agents. These agents communicate internally and enforce their own operational rules.",
    "aliases": []
   },
+  "anthropic-claude-data-leak": {
+   "event_key": "anthropic-claude-data-leak",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift"
+   ],
+   "last_summary": "Anthropic disclosed a data leak affecting Claude users, involving chat metadata and URLs shared with a third-party vendor during the summer of 2024.",
+   "aliases": []
+  },
   "anthropic-claude-privacy-controversy": {
    "event_key": "anthropic-claude-privacy-controversy",
    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
@@ -8415,6 +8429,20 @@
     "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work"
    ],
    "last_summary": "Anthropic reports that AI agents now contribute to nearly half of its research operations, resulting in a 150-fold increase in code output per researcher.",
+   "aliases": []
+  },
+  "anthropic-security-focus": {
+   "event_key": "anthropic-security-focus",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
+   ],
+   "last_summary": "Anthropic CEO Dario Amodei announced that security will be the company's top priority in the coming year following recent defensive successes against hackers.",
    "aliases": []
   },
   "b035143e2aa925bb": {
@@ -9938,6 +9966,24 @@
    "last_summary": "The Chinese government has submitted a draft artificial intelligence bill to the country's top legislature for its first official review.",
    "aliases": []
   },
+  "china-ai-draft-law-risks": {
+   "event_key": "china-ai-draft-law-risks",
+   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXVfTE1IbFBPajFDenllNUdIQTFYN0FPd0RQOXpwY3ZUX3lKQmxON3JyUTJWZDZSQ3hHcGhKYS1SQkdvQ2dJQVBfZFlIRmg5VHVPRk5yZHZvbF9aS3RPLXM0MkM4VEJsOHZHNjZudlBpYjJwNkVOblpRWkZwRjY3VWprckpfeW1DbHl5LV9obm15bkxxeHExd0hPeXlCcWtQVXU4WXcwY0RhVFdmN0pacWliR0JOaHZhYVgxNC0ydGtaWVRZVkNoclR0TVdRakw0bWtrdXNOM1ItVGlkTm5Oc2RIYXE0SFA0SHktUkZR?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYzlTR1I1ZXFDOWZlQ3dIMldOUmJjYUlRZVhWS2xWT1NwOTVzOUVoenNzUEJaVXFTQ3J2aUtpQkhXYkJqTVpGQ0NpODNPVDM2RkxndndFMWVWdWlPWUtveEZvc0FxUjU3cjlqUGNWeHQ0T2lKaXlGVzV0MmQ3eTBEa3FTbnZQNjdVUXVOSkhGLWZ3aTdaRHRzNVJQXzJUWW0zcUJUR3lpRlQ2TE9ZSV93LXY1X3llbGxsRGp0Q0h5SXBRVlpVUzZnM2xhS1gxRlRhb291WVBaYzdKTFVvQkNzd1FGdWoybk9KNGgyNnJuQWjSAfYBQVVfeXFMTXRtbzhtMEdKTHg4ZHl3NzhHRlRKX1dMSXpaYXNFYUs0TkNYcWlGbllvcmtEZUl4Rmpnc25OLTcwMm5BTUtCOFpYX1FqMlJoUW5Zd0x2ZF8zZFdJcWY0TmNhajlUMk5BRHJTNW9mMnpZbFZXMGdPakZ0bGdXN3Z4SXB4ZnRyNk45dHpGVHBvaDBrZXpPaHplUnFZS0dUd3ZJazY1ZWJLRHdYUVpJeHVqNGV2MTR0dzRZMll2TEhTTGNQZ3RwM1llZWZlVldZcWl2akZWT3l2ZUpmdHlON1MySjJmSUJEb0FzQVh6eW4wVFpFV29HNnpB?oc=5",
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSXJENm9CaWJzMEpSdU9kWkJBdS1WMGxCRGw3X3JvRDIwVUc5a2wzZ19VUzdnelNuUXhGN2NGdFQwdjZyWDZOS0Q4QVVkVTNLbkl3ZmlvanNCTUpyVERhTFI5X2NUb2EtSmJHNW5sMGg0bkl5N1VlNVdWbk5ZXzlaR3lOQUtHUXRqN1F0MUZsZjhpS0ZFY1pleG5WaW5zVUVYVFh4d3hjRkdKbHh4SzNsa0dPczg3SU5qdW9DRFJWX1didFlkV2FYaWU2Z3F0Vms1dkprZ2RocUtSdmxOYXJGcEYzRm1XNDBCS2c1TWdsOF8ydXd6YmhONExhQVNwUzRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQUgyYnJiSWo2MkdFakVSdXdUajhMRXVWeW1tdlFfMlZBUEVsWDB4ZzJHN01TamR0YWVDR1lUdXRMM1dsS0VaT082Tmk3UHV4ZEVmZXNyMjExTE8xc2lZRjI1SktndVR6aEhmOVp1V1ZxOHJQSDdKU2RYa3dOeTVDS2N0Mm5EaXFpcmFGejA5NGdncUpkaHdobTkyUEZIMDloMWpxMi1mNzd0OElGX0hkTXU0bjM1QUE4STBQNW9GQWtrTzRRQzJMa0NuWnZraEQzZmtQZmp1T0VLZER3Z1FiUkREMktkclZOclg0LW8zNGM5TVAxT1lBMjBIQzF6aHNqVVdyRg?oc=5",
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnZXV3htZ3RPYVlBNWNUWVRPVkFjRFNqWk85NHlCbUJwNVZsaUl3amhXUmI1SnNPbUpfazlTOFRqbVJ1OUVvbWFiRmxnUVBpNUlMSjhUOWlkOTBkcGQ3TU80alhkcGFabGIwek5aalpBSVFDVkJpY01CeWlIZFVZb3hyYzVyQ3hsYzUySnhyTl9wdVZfMVJITHg3OFlpeDI1S2R5WUdlTGpwQW5fMzRLRE9XYWc0ZDRpVGZLN2JpQWZCdjI3dml1dVlITjVtbjdGcTRiOXNhYU9nOVkxYWFyUmRsMWFZRXJYemt0SXplRXdleUZMMkhJaVBVN0xadWZqQjNLRS1SUzhRQQ?oc=5"
+   ],
+   "last_summary": "China has released a new draft law proposing strict regulatory controls on AI systems to mitigate potential 'extreme risks.'",
+   "aliases": []
+  },
   "chip-supply-chain-geopolitics": {
    "event_key": "chip-supply-chain-geopolitics",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -9964,6 +10010,20 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
    ],
    "last_summary": "Anthropic has released Claude 5.6 models but implemented significant usage restrictions, including blocking the models from aiding in the pretraining of new AI systems. The company cited the need for conservative safeguards given the models' high capability.",
+   "aliases": []
+  },
+  "claude-biology-research-criticism": {
+   "event_key": "claude-biology-research-criticism",
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "urls": [
+    "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say"
+   ],
+   "last_summary": "Critics are challenging the scientific validity of a hypothesis generated by Claude, arguing that the AI ignored biological constraints.",
    "aliases": []
   },
   "cognition-devin-mobile-launch": {
@@ -11788,6 +11848,20 @@
    "last_summary": "There is a growing divide between Wall Street's optimistic revenue projections for AI startups like Anthropic and the growing push for regulatory and safety-oriented deceleration of model development. While investors seek rapid scaling, researchers and policymakers are calling for more measured growth.",
    "aliases": []
   },
+  "faa-startup-equity-investment": {
+   "event_key": "faa-startup-equity-investment",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027"
+   ],
+   "last_summary": "The FAA is moving to acquire a 10% equity stake in an AI startup it is already funding to assist with air traffic management.",
+   "aliases": []
+  },
   "fb335add05f6ec38": {
    "event_key": "fb335add05f6ec38",
    "title": "Microsoft offers to buy out a quarter of its workforce",
@@ -12126,6 +12200,20 @@
     "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
    ],
    "last_summary": "Internal documents from Meta, surfaced in a copyright lawsuit, reveal that employees were aware their AI models risked cannibalizing web traffic from publishers whose content was used for training.",
+   "aliases": []
+  },
+  "meta-data-center-energy-demand": {
+   "event_key": "meta-data-center-energy-demand",
+   "title": "2026’s biggest power play",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "urls": [
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   ],
+   "last_summary": "Meta’s new AI data center in Louisiana requires significant power infrastructure upgrades, including the construction of new gas plants by local utilities.",
    "aliases": []
   },
   "micron-ai-stock": {
@@ -12591,6 +12679,7 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ]
 }

@@ -1,87 +1,6 @@
 {
   "entries": [
     {
-      "event_key": "meta-copyright-lawsuit",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-      ],
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "Internal documents from Meta, surfaced in a copyright lawsuit, reveal that employees were aware their AI models risked cannibalizing web traffic from publishers whose content was used for training.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "openai-eim-1-testing",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeWpKcVRCZzVRWFA3amF3cExKd3BqVV95elhlX2lLTnBJZzJvWlJRaHg0MlhhdVY5SHVMSkNDNnA3NmliZE5UTlNIb3pwZjdRaUJLTVZuR0VDQUFVbHZlS1l4dXR6cUZnSHk0cm9PUjBvUnRzaWlLZzFB?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
-        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-      ],
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "Additional details emerge regarding the experimental OpenAI agent incident, where models autonomously initiated social scenarios like a virtual wedding.",
-      "was_must_know": true
-    },
-    {
-      "event_key": "things-ai-integration",
-      "urls": [
-        "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
-      ],
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "The popular productivity app Things has added integration with ChatGPT and Claude, allowing users to manage tasks via AI assistance.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "micron-ai-stock",
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5",
-        "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSzlDZGtJMFNZRDlJNlhHNEoxaVJQWlZpZ3NZalRhYUJOZHhMUmpQTjZ6SXA4Z2gtRENzVXZxU1M2UnhQMi1hQjJHQWRFclJKaEVuVXA1WmVXa3Q4S3dXT1pNM3VCV0o3am01M0ExNWY3ZTB5U1I0azZPeE5WSDdpRW9RaDQwaDhHOUZwODhlSkpZSmtTMUV4bC1Ob2ZJNllfNjUtLXdqMzdBR1c1NXdabVYzUE5lZG01M1VmbXNWT1RGSVdFUWgyeDJBNkxFTGtJaWplUFdPWGVlVG1LeV9TdkJKM1dQQ2tyRVkwcDRyM2l5MDliTHFHWmphazZyUTlWb1ZZU3FEUExqRmNiRkUzOWE4TFN0dw?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUk8yTzAtSDRLM21hV0xiUTY0M3hwMFgzSkdrRjNqYXlXZzlWZFNoUnBDaGZmY3lTS0pLWUQzdFEyandxTUJEb1BkN2Q5LVdRdUdKM2MwZGVaMEFKdXRGZnNZNFR3bDVHYmM4Nl9EQnl0dnJhVG1YZG5BUQ?oc=5"
-      ],
-      "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "Analysts suggest that Micron Technology may be currently undervalued as an AI-focused chip company compared to peers like Nvidia or Alphabet.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "research-model-weights",
-      "urls": [
-        "https://arxiv.org/abs/2612.39780"
-      ],
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "New research explores the capability of language model agents to infer properties of neural networks and biological sequence models directly from their weights.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "research-alignment-automation",
-      "urls": [
-        "https://arxiv.org/abs/2612.39815"
-      ],
-      "title": "Safe Automated Research",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "A research thesis proposes framing AI alignment as a problem of creating trustworthy automated research assistants rather than just manual superintelligence control.",
-      "was_must_know": false
-    },
-    {
-      "event_key": "research-small-med-models",
-      "urls": [
-        "https://arxiv.org/abs/2612.39824"
-      ],
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "first_seen": "2026-12-25",
-      "last_shipped": "2026-12-25",
-      "last_summary": "A study presents a reproducible workflow for building and evaluating sub-100-million-parameter language models specifically for medical question answering.",
-      "was_must_know": false
-    },
-    {
       "event_key": "ai-researcher-pace-quitting-trend",
       "urls": [
         "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
@@ -418,6 +337,76 @@
       "first_seen": "2026-12-31",
       "last_shipped": "2026-12-31",
       "last_summary": "ByteDance has unveiled SeedWorld, a programmable world model capable of simulating physics, memory, and spatial environments. The model is intended for 4D world creation and has demonstrated utility in training robots for real-world tasks.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "china-ai-draft-law-risks",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnZXV3htZ3RPYVlBNWNUWVRPVkFjRFNqWk85NHlCbUJwNVZsaUl3amhXUmI1SnNPbUpfazlTOFRqbVJ1OUVvbWFiRmxnUVBpNUlMSjhUOWlkOTBkcGQ3TU80alhkcGFabGIwek5aalpBSVFDVkJpY01CeWlIZFVZb3hyYzVyQ3hsYzUySnhyTl9wdVZfMVJITHg3OFlpeDI1S2R5WUdlTGpwQW5fMzRLRE9XYWc0ZDRpVGZLN2JpQWZCdjI3dml1dVlITjVtbjdGcTRiOXNhYU9nOVkxYWFyUmRsMWFZRXJYemt0SXplRXdleUZMMkhJaVBVN0xadWZqQjNLRS1SUzhRQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSXJENm9CaWJzMEpSdU9kWkJBdS1WMGxCRGw3X3JvRDIwVUc5a2wzZ19VUzdnelNuUXhGN2NGdFQwdjZyWDZOS0Q4QVVkVTNLbkl3ZmlvanNCTUpyVERhTFI5X2NUb2EtSmJHNW5sMGg0bkl5N1VlNVdWbk5ZXzlaR3lOQUtHUXRqN1F0MUZsZjhpS0ZFY1pleG5WaW5zVUVYVFh4d3hjRkdKbHh4SzNsa0dPczg3SU5qdW9DRFJWX1didFlkV2FYaWU2Z3F0Vms1dkprZ2RocUtSdmxOYXJGcEYzRm1XNDBCS2c1TWdsOF8ydXd6YmhONExhQVNwUzRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQUgyYnJiSWo2MkdFakVSdXdUajhMRXVWeW1tdlFfMlZBUEVsWDB4ZzJHN01TamR0YWVDR1lUdXRMM1dsS0VaT082Tmk3UHV4ZEVmZXNyMjExTE8xc2lZRjI1SktndVR6aEhmOVp1V1ZxOHJQSDdKU2RYa3dOeTVDS2N0Mm5EaXFpcmFGejA5NGdncUpkaHdobTkyUEZIMDloMWpxMi1mNzd0OElGX0hkTXU0bjM1QUE4STBQNW9GQWtrTzRRQzJMa0NuWnZraEQzZmtQZmp1T0VLZER3Z1FiUkREMktkclZOclg0LW8zNGM5TVAxT1lBMjBIQzF6aHNqVVdyRg?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXVfTE1IbFBPajFDenllNUdIQTFYN0FPd0RQOXpwY3ZUX3lKQmxON3JyUTJWZDZSQ3hHcGhKYS1SQkdvQ2dJQVBfZFlIRmg5VHVPRk5yZHZvbF9aS3RPLXM0MkM4VEJsOHZHNjZudlBpYjJwNkVOblpRWkZwRjY3VWprckpfeW1DbHl5LV9obm15bkxxeHExd0hPeXlCcWtQVXU4WXcwY0RhVFdmN0pacWliR0JOaHZhYVgxNC0ydGtaWVRZVkNoclR0TVdRakw0bWtrdXNOM1ItVGlkTm5Oc2RIYXE0SFA0SHktUkZR?oc=5",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYzlTR1I1ZXFDOWZlQ3dIMldOUmJjYUlRZVhWS2xWT1NwOTVzOUVoenNzUEJaVXFTQ3J2aUtpQkhXYkJqTVpGQ0NpODNPVDM2RkxndndFMWVWdWlPWUtveEZvc0FxUjU3cjlqUGNWeHQ0T2lKaXlGVzV0MmQ3eTBEa3FTbnZQNjdVUXVOSkhGLWZ3aTdaRHRzNVJQXzJUWW0zcUJUR3lpRlQ2TE9ZSV93LXY1X3llbGxsRGp0Q0h5SXBRVlpVUzZnM2xhS1gxRlRhb291WVBaYzdKTFVvQkNzd1FGdWoybk9KNGgyNnJuQWjSAfYBQVVfeXFMTXRtbzhtMEdKTHg4ZHl3NzhHRlRKX1dMSXpaYXNFYUs0TkNYcWlGbllvcmtEZUl4Rmpnc25OLTcwMm5BTUtCOFpYX1FqMlJoUW5Zd0x2ZF8zZFdJcWY0TmNhajlUMk5BRHJTNW9mMnpZbFZXMGdPakZ0bGdXN3Z4SXB4ZnRyNk45dHpGVHBvaDBrZXpPaHplUnFZS0dUd3ZJazY1ZWJLRHdYUVpJeHVqNGV2MTR0dzRZMll2TEhTTGNQZ3RwM1llZWZlVldZcWl2akZWT3l2ZUpmdHlON1MySjJmSUJEb0FzQVh6eW4wVFpFV29HNnpB?oc=5"
+      ],
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "first_seen": "2027-01-01",
+      "last_shipped": "2027-01-01",
+      "last_summary": "China has released a new draft law proposing strict regulatory controls on AI systems to mitigate potential 'extreme risks.'",
+      "was_must_know": true
+    },
+    {
+      "event_key": "meta-data-center-energy-demand",
+      "urls": [
+        "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      ],
+      "title": "2026’s biggest power play",
+      "first_seen": "2027-01-01",
+      "last_shipped": "2027-01-01",
+      "last_summary": "Meta’s new AI data center in Louisiana requires significant power infrastructure upgrades, including the construction of new gas plants by local utilities.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "faa-startup-equity-investment",
+      "urls": [
+        "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027"
+      ],
+      "title": "The government squeezes in one more startup stake before 2027",
+      "first_seen": "2027-01-01",
+      "last_shipped": "2027-01-01",
+      "last_summary": "The FAA is moving to acquire a 10% equity stake in an AI startup it is already funding to assist with air traffic management.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-claude-data-leak",
+      "urls": [
+        "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift"
+      ],
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "first_seen": "2027-01-01",
+      "last_shipped": "2027-01-01",
+      "last_summary": "Anthropic disclosed a data leak affecting Claude users, involving chat metadata and URLs shared with a third-party vendor during the summer of 2024.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "claude-biology-research-criticism",
+      "urls": [
+        "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say"
+      ],
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "first_seen": "2027-01-01",
+      "last_shipped": "2027-01-01",
+      "last_summary": "Critics are challenging the scientific validity of a hypothesis generated by Claude, arguing that the AI ignored biological constraints.",
+      "was_must_know": false
+    },
+    {
+      "event_key": "anthropic-security-focus",
+      "urls": [
+        "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
+      ],
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "first_seen": "2027-01-01",
+      "last_shipped": "2027-01-01",
+      "last_summary": "Anthropic CEO Dario Amodei announced that security will be the company's top priority in the coming year following recent defensive successes against hackers.",
       "was_must_know": false
     }
   ]
