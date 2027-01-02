@@ -8290,6 +8290,20 @@
    "last_summary": "Researchers from Harvard, Stanford, and MIT argue that AI providers should be held liable for agent actions, as many system prompts currently prioritize provider interests over those of the user. Their analysis shows that a significant portion of system instructions may work against the user's intent.",
    "aliases": []
   },
+  "ai-automated-cyberattacks": {
+   "event_key": "ai-automated-cyberattacks",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "urls": [
+    "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate"
+   ],
+   "last_summary": "Cyberattacks surged over the holidays as malicious actors increasingly utilized AI agents to automate exploits of known security vulnerabilities.",
+   "aliases": []
+  },
   "ai-fake-citations-study": {
    "event_key": "ai-fake-citations-study",
    "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -8387,6 +8401,21 @@
     "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
    ],
    "last_summary": "Anthropic disabled a internal verification module named 'Umber Finch' in its Claude desktop app following user reports that it tracked keyboard and mouse activity. Anthropic stated the module was intended for account farming detection and did not read user conversations.",
+   "aliases": []
+  },
+  "anthropic-data-leak": {
+   "event_key": "anthropic-data-leak",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   ],
+   "last_summary": "Anthropic disclosed that it unintentionally shared Claude user chat titles and location data with a third-party fraud prevention platform for over two years.",
    "aliases": []
   },
   "anthropic-model-7-research": {
@@ -9878,6 +9907,20 @@
    "last_summary": "Startup Drogue plans to power floating data centers using ocean thermal energy, with a prototype expected within two years.",
    "aliases": []
   },
+  "ces-2027": {
+   "event_key": "ces-2027",
+   "title": "What to expect at CES 2027",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+   ],
+   "last_summary": "CES 2027 begins next week in Las Vegas, featuring demonstrations of the latest consumer electronics and AI-integrated hardware gadgets.",
+   "aliases": []
+  },
   "cf3d8ead7771d329": {
    "event_key": "cf3d8ead7771d329",
    "title": "The Pentagon now has its own version of ChatGPT and Grok",
@@ -9968,20 +10011,26 @@
   },
   "china-ai-draft-law-risks": {
    "event_key": "china-ai-draft-law-risks",
-   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "dates": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "urls": [
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXVfTE1IbFBPajFDenllNUdIQTFYN0FPd0RQOXpwY3ZUX3lKQmxON3JyUTJWZDZSQ3hHcGhKYS1SQkdvQ2dJQVBfZFlIRmg5VHVPRk5yZHZvbF9aS3RPLXM0MkM4VEJsOHZHNjZudlBpYjJwNkVOblpRWkZwRjY3VWprckpfeW1DbHl5LV9obm15bkxxeHExd0hPeXlCcWtQVXU4WXcwY0RhVFdmN0pacWliR0JOaHZhYVgxNC0ydGtaWVRZVkNoclR0TVdRakw0bWtrdXNOM1ItVGlkTm5Oc2RIYXE0SFA0SHktUkZR?oc=5",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYzlTR1I1ZXFDOWZlQ3dIMldOUmJjYUlRZVhWS2xWT1NwOTVzOUVoenNzUEJaVXFTQ3J2aUtpQkhXYkJqTVpGQ0NpODNPVDM2RkxndndFMWVWdWlPWUtveEZvc0FxUjU3cjlqUGNWeHQ0T2lKaXlGVzV0MmQ3eTBEa3FTbnZQNjdVUXVOSkhGLWZ3aTdaRHRzNVJQXzJUWW0zcUJUR3lpRlQ2TE9ZSV93LXY1X3llbGxsRGp0Q0h5SXBRVlpVUzZnM2xhS1gxRlRhb291WVBaYzdKTFVvQkNzd1FGdWoybk9KNGgyNnJuQWjSAfYBQVVfeXFMTXRtbzhtMEdKTHg4ZHl3NzhHRlRKX1dMSXpaYXNFYUs0TkNYcWlGbllvcmtEZUl4Rmpnc25OLTcwMm5BTUtCOFpYX1FqMlJoUW5Zd0x2ZF8zZFdJcWY0TmNhajlUMk5BRHJTNW9mMnpZbFZXMGdPakZ0bGdXN3Z4SXB4ZnRyNk45dHpGVHBvaDBrZXpPaHplUnFZS0dUd3ZJazY1ZWJLRHdYUVpJeHVqNGV2MTR0dzRZMll2TEhTTGNQZ3RwM1llZWZlVldZcWl2akZWT3l2ZUpmdHlON1MySjJmSUJEb0FzQVh6eW4wVFpFV29HNnpB?oc=5",
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS1B2R3dpYkdlSndkN2JYbDBfQ3IxT0hWckpHeUZfWlU5d2FpWGRSVFljY0xiV2RscWpDVm90Mk1jbmRsdmwyNnVycjU4bExzMldJZFVVMEZqcnlFamU1Z0J1ZkY2N1hDZjRuX0p0WERkWHIxV29mZ0o4VWxYQkpCWVRScksxMFVqOF9YY3lFYWtXWHlRYl9QdGcyYTFUSXZSMTA5TWpxMW5nQnhPVHRrR1I1WXYwZy1UekY1dll4elBIMFplV2JFMnZHYlI3ejFNNFVTdkF1R3dHbzAtdHQxcmhnb0ZHNnZGY3B5U2s4SmJ0ZVZO?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUWMtYm1NTndGS0dIVU14WGZ2dFBWakpQaUl2QXdKaWdiM1VmWDdmMTR5SUd0aVRDdWR0aXRBWGx4c3A2MGR3YzBhX0tOYjRKWjhnNTRkVHFaYVZzMEQ2TFItWWJKVGdWS1lEd0FBOTZqZld3V3lLSUN5ZXdMcXNqeEZHRWg4Q09tcEpOUzJzT3ZXcDRvZWh6RmhBR0xPUGNfZ2NvaWo0Z193aDAweFZqMWJ3MmtMY0sxb1EwQVIzNmhDd2pNQi1RNVFQTHNVYkxGNlRqQWJkWm1rcld1Z3pfaFlBVTFzM1FUNDgyRXBlUXlwV09va2o5VkR2MzZFLUU?oc=5",
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSXJENm9CaWJzMEpSdU9kWkJBdS1WMGxCRGw3X3JvRDIwVUc5a2wzZ19VUzdnelNuUXhGN2NGdFQwdjZyWDZOS0Q4QVVkVTNLbkl3ZmlvanNCTUpyVERhTFI5X2NUb2EtSmJHNW5sMGg0bkl5N1VlNVdWbk5ZXzlaR3lOQUtHUXRqN1F0MUZsZjhpS0ZFY1pleG5WaW5zVUVYVFh4d3hjRkdKbHh4SzNsa0dPczg3SU5qdW9DRFJWX1didFlkV2FYaWU2Z3F0Vms1dkprZ2RocUtSdmxOYXJGcEYzRm1XNDBCS2c1TWdsOF8ydXd6YmhONExhQVNwUzRQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQUgyYnJiSWo2MkdFakVSdXdUajhMRXVWeW1tdlFfMlZBUEVsWDB4ZzJHN01TamR0YWVDR1lUdXRMM1dsS0VaT082Tmk3UHV4ZEVmZXNyMjExTE8xc2lZRjI1SktndVR6aEhmOVp1V1ZxOHJQSDdKU2RYa3dOeTVDS2N0Mm5EaXFpcmFGejA5NGdncUpkaHdobTkyUEZIMDloMWpxMi1mNzd0OElGX0hkTXU0bjM1QUE4STBQNW9GQWtrTzRRQzJMa0NuWnZraEQzZmtQZmp1T0VLZER3Z1FiUkREMktkclZOclg0LW8zNGM5TVAxT1lBMjBIQzF6aHNqVVdyRg?oc=5",
-    "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnZXV3htZ3RPYVlBNWNUWVRPVkFjRFNqWk85NHlCbUJwNVZsaUl3amhXUmI1SnNPbUpfazlTOFRqbVJ1OUVvbWFiRmxnUVBpNUlMSjhUOWlkOTBkcGQ3TU80alhkcGFabGIwek5aalpBSVFDVkJpY01CeWlIZFVZb3hyYzVyQ3hsYzUySnhyTl9wdVZfMVJITHg3OFlpeDI1S2R5WUdlTGpwQW5fMzRLRE9XYWc0ZDRpVGZLN2JpQWZCdjI3dml1dVlITjVtbjdGcTRiOXNhYU9nOVkxYWFyUmRsMWFZRXJYemt0SXplRXdleUZMMkhJaVBVN0xadWZqQjNLRS1SUzhRQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnZXV3htZ3RPYVlBNWNUWVRPVkFjRFNqWk85NHlCbUJwNVZsaUl3amhXUmI1SnNPbUpfazlTOFRqbVJ1OUVvbWFiRmxnUVBpNUlMSjhUOWlkOTBkcGQ3TU80alhkcGFabGIwek5aalpBSVFDVkJpY01CeWlIZFVZb3hyYzVyQ3hsYzUySnhyTl9wdVZfMVJITHg3OFlpeDI1S2R5WUdlTGpwQW5fMzRLRE9XYWc0ZDRpVGZLN2JpQWZCdjI3dml1dVlITjVtbjdGcTRiOXNhYU9nOVkxYWFyUmRsMWFZRXJYemt0SXplRXdleUZMMkhJaVBVN0xadWZqQjNLRS1SUzhRQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkhNN2tvT0VaMmFxLWM5d3ZzY041dDFodngzU20wZjBiS001YWVaaUNBcTRRNV80U2RGM1Ezd1VXMFV6Q2t2SG0yamJ6TWE4aDA2Mk4yZzF6RTdyS3Q0MnUwVjhLTno3LXMtQXdqM3h4REZvM09ScXk4bm5ZZVZQVUV4UjVDckhMRk85NlN5MlB0QjVIeVNtdEU3NzBsRTVnM2Jz0gGSAUFVX3lxTFA2RHZqckNwbzIyVGN3bWhqeGQ0WXJ5LW1BTDFIN19ubzBnRlBYNkVuWko4S1hoVU5wazdfY0lZbU5fRDJJM1RTc2hSUmZoOXdpenhjQ0NwU3VucXRXYXBQQ0NoV1pfMnNjdXN6X29fUHB4cnRTb3BZeHd5RHVnS0JycTlUbjFyVkZaS3pKQTVxT3dn?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanVxX3dvVnhDbngySUhoeWxPbjFjZmxubVlDcFNjaDNMSkw4SXZ3bm9KS1RDNG45REhtSWhuRTcyTHQxdHM1M1g4dG5GbnNCQkxhVkNMcmM2LWd5a0JaT2NyWnZwalMtellvOS1RTFhhU24ta3E0ZTFZS3p2M3RIdHduUmJZdDBjTlJxQU1KNG9tOERFSDVEOTJNT1NmMUt3blByNkRvaEpfemVwejNnMlFKak9FblhmMS13?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5"
    ],
-   "last_summary": "China has released a new draft law proposing strict regulatory controls on AI systems to mitigate potential 'extreme risks.'",
+   "last_summary": "China has released a new draft law proposing strict regulatory controls on AI systems to mitigate potential extreme risks.",
    "aliases": []
   },
   "chip-supply-chain-geopolitics": {
@@ -12146,6 +12195,20 @@
    "last_summary": "Grammarly's parent company, Superhuman, has agreed to pay approximately $3.5 million to settle a class-action lawsuit regarding the unauthorized use of names for its 'Expert Review' AI feature.",
    "aliases": []
   },
+  "grok-5-launch": {
+   "event_key": "grok-5-launch",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "urls": [
+    "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic"
+   ],
+   "last_summary": "SpaceXSI has launched the Grok 5 beta model, which provides improved performance in coding and knowledge tasks while trailing top-tier models from OpenAI and Anthropic.",
+   "aliases": []
+  },
   "meta-ai-agent-social-interaction": {
    "event_key": "meta-ai-agent-social-interaction",
    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -12258,6 +12321,20 @@
     "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer"
    ],
    "last_summary": "MIT Technology Review highlights the evolving role of 'neural implant trainers,' professionals who guide patients through the technical calibration of brain-computer interfaces. This shift reflects the transition of neuro-tech from lab experiments to practical assistive tools.",
+   "aliases": []
+  },
+  "new-tech-laws-2027": {
+   "event_key": "new-tech-laws-2027",
+   "title": "Meet the new tech laws of 2027",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+   ],
+   "last_summary": "A series of new tech laws went into effect in 2027, introducing new rules for social media usage, AI transparency, and deepfake disclosure across various U.S. states.",
    "aliases": []
   },
   "nvidia-nano-code2video-launch": {
@@ -12428,6 +12505,20 @@
     "https://arxiv.org/abs/2612.39824"
    ],
    "last_summary": "A study presents a reproducible workflow for building and evaluating sub-100-million-parameter language models specifically for medical question answering.",
+   "aliases": []
+  },
+  "river-ai-river1-launch": {
+   "event_key": "river-ai-river1-launch",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "urls": [
+    "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training"
+   ],
+   "last_summary": "Startup River AI has released River-1, a 2.66-trillion-parameter model trained with a small team and $8 million in hardware costs, aiming to demonstrate high-efficiency AI training.",
    "aliases": []
   },
   "sam-altman-ai-agency-proposal": {
@@ -12680,6 +12771,7 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ]
 }

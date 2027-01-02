@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:15:06Z",
+  "headline": "Anthropic discloses multi-year user data leak as AI-driven cyberattacks surge during the holiday season.",
+  "intro": "",
+  "must_know": [
+    {
+      "cluster_id": "1ed2bd99e81dbaeb",
+      "event_key": "anthropic-data-leak",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic disclosed that it unintentionally shared Claude user chat titles and location data with a third-party fraud prevention platform for over two years.",
+      "why_it_matters": "This incident highlights ongoing data privacy risks involved in integrating third-party tools into AI platforms.",
+      "topic_ids": [
+        "foundation-models",
+        "big-tech"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5"
+        }
+      ]
+    },
+    {
+      "cluster_id": "d7cf78a88bf88962",
+      "event_key": "ai-automated-cyberattacks",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "summary": "Cyberattacks surged over the holidays as malicious actors increasingly utilized AI agents to automate exploits of known security vulnerabilities.",
+      "why_it_matters": "Low-cost AI automation is lowering the barrier for entry for bad actors, significantly scaling the potential for cyber threats.",
+      "topic_ids": [
+        "research"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate"
+        }
+      ]
+    },
+    {
+      "cluster_id": "79943101c1290f27",
+      "event_key": "river-ai-river1-launch",
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "summary": "Startup River AI has released River-1, a 2.66-trillion-parameter model trained with a small team and $8 million in hardware costs, aiming to demonstrate high-efficiency AI training.",
+      "why_it_matters": "This approach challenges the status quo of billion-dollar training budgets by focusing on efficient, capital-light development.",
+      "topic_ids": [
+        "startups-funding",
+        "foundation-models"
+      ],
+      "story_type": "news",
+      "update_delta": "",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "foundation-models": [
+      {
+        "cluster_id": "4cfb5893e5c75a3d",
+        "event_key": "grok-5-launch",
+        "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+        "summary": "SpaceXSI has launched the Grok 5 beta model, which provides improved performance in coding and knowledge tasks while trailing top-tier models from OpenAI and Anthropic.",
+        "why_it_matters": "The release demonstrates the ongoing competitive push by xAI/SpaceXSI to close the capability gap with industry leaders.",
+        "topic_ids": [
+          "foundation-models",
+          "big-tech"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic"
+          }
+        ]
+      }
+    ],
+    "policy": [
+      {
+        "cluster_id": "739a2bee42024203",
+        "event_key": "new-tech-laws-2027",
+        "title": "Meet the new tech laws of 2027",
+        "summary": "A series of new tech laws went into effect in 2027, introducing new rules for social media usage, AI transparency, and deepfake disclosure across various U.S. states.",
+        "why_it_matters": "This marks a major shift toward state-level regulatory oversight of social media and AI technologies.",
+        "topic_ids": [
+          "policy"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "cluster_id": "bd284e6c4ff1b334",
+        "event_key": "ces-2027",
+        "title": "What to expect at CES 2027",
+        "summary": "CES 2027 begins next week in Las Vegas, featuring demonstrations of the latest consumer electronics and AI-integrated hardware gadgets.",
+        "why_it_matters": "CES serves as the primary preview for industry hardware trends and consumer-facing AI product integrations for the year.",
+        "topic_ids": [
+          "tools"
+        ],
+        "story_type": "news",
+        "update_delta": "",
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+          }
+        ]
+      }
+    ]
+  },
+  "continuing": [
+    {
+      "cluster_id": "9de3eb763001b0a2",
+      "event_key": "china-ai-draft-law-risks",
+      "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+      "summary": "China has released a new draft law proposing strict regulatory controls on AI systems to mitigate potential extreme risks.",
+      "why_it_matters": "Stricter regulations in China could significantly impact the development and deployment of AI models within the region.",
+      "topic_ids": [
+        "policy"
+      ],
+      "story_type": "update",
+      "update_delta": "The draft law emphasizes the mitigation of extreme risks as a primary justification for these new controls.",
+      "sources": [
+        {
+          "name": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5"
+        },
+        {
+          "name": "The Frederick News-Post",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUWMtYm1NTndGS0dIVU14WGZ2dFBWakpQaUl2QXdKaWdiM1VmWDdmMTR5SUd0aVRDdWR0aXRBWGx4c3A2MGR3YzBhX0tOYjRKWjhnNTRkVHFaYVZzMEQ2TFItWWJKVGdWS1lEd0FBOTZqZld3V3lLSUN5ZXdMcXNqeEZHRWg4Q09tcEpOUzJzT3ZXcDRvZWh6RmhBR0xPUGNfZ2NvaWo0Z193aDAweFZqMWJ3MmtMY0sxb1EwQVIzNmhDd2pNQi1RNVFQTHNVYkxGNlRqQWJkWm1rcld1Z3pfaFlBVTFzM1FUNDgyRXBlUXlwV09va2o5VkR2MzZFLUU?oc=5"
+        },
+        {
+          "name": "Indiana Gazette Online",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS1B2R3dpYkdlSndkN2JYbDBfQ3IxT0hWckpHeUZfWlU5d2FpWGRSVFljY0xiV2RscWpDVm90Mk1jbmRsdmwyNnVycjU4bExzMldJZFVVMEZqcnlFamU1Z0J1ZkY2N1hDZjRuX0p0WERkWHIxV29mZ0o4VWxYQkpCWVRScksxMFVqOF9YY3lFYWtXWHlRYl9QdGcyYTFUSXZSMTA5TWpxMW5nQnhPVHRrR1I1WXYwZy1UekY1dll4elBIMFplV2JFMnZHYlI3ejFNNFVTdkF1R3dHbzAtdHQxcmhnb0ZHNnZGY3B5U2s4SmJ0ZVZO?oc=5"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkhNN2tvT0VaMmFxLWM5d3ZzY041dDFodngzU20wZjBiS001YWVaaUNBcTRRNV80U2RGM1Ezd1VXMFV6Q2t2SG0yamJ6TWE4aDA2Mk4yZzF6RTdyS3Q0MnUwVjhLTno3LXMtQXdqM3h4REZvM09ScXk4bm5ZZVZQVUV4UjVDckhMRk85NlN5MlB0QjVIeVNtdEU3NzBsRTVnM2Jz0gGSAUFVX3lxTFA2RHZqckNwbzIyVGN3bWhqeGQ0WXJ5LW1BTDFIN19ubzBnRlBYNkVuWko4S1hoVU5wazdfY0lZbU5fRDJJM1RTc2hSUmZoOXdpenhjQ0NwU3VucXRXYXBQQ0NoV1pfMnNjdXN6X29fUHB4cnRTb3BZeHd5RHVnS0JycTlUbjFyVkZaS3pKQTVxT3dn?oc=5"
+        },
+        {
+          "name": "Japan Today",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanVxX3dvVnhDbngySUhoeWxPbjFjZmxubVlDcFNjaDNMSkw4SXZ3bm9KS1RDNG45REhtSWhuRTcyTHQxdHM1M1g4dG5GbnNCQkxhVkNMcmM2LWd5a0JaT2NyWnZwalMtellvOS1RTFhhU24ta3E0ZTFZS3p2M3RIdHduUmJZdDBjTlJxQU1KNG9tOERFSDVEOTJNT1NmMUt3blByNkRvaEpfemVwejNnMlFKak9FblhmMS13?oc=5"
+        }
+      ]
+    }
+  ]
+}
